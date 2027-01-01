@@ -1,0 +1,428 @@
+% 生成物。編集は paper_ja.tmpl.tex
+% 数値 二重波括弧のキーは code/build_paper.py が results/ から差し込む。paper_ja.tex は生成物なので直接編集しない。
+\documentclass[a4paper,10pt]{ltjsarticle}
+\usepackage[haranoaji]{luatexja-preset}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,array,tabularx,geometry,caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\geometry{margin=23mm}
+\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small}
+\newtheorem{prop}{命題}
+\theoremstyle{definition}
+\newtheorem{defi}{定義}
+\newtheorem{ex}{反例}
+\renewcommand{\proofname}{証明}
+\newcommand{\pd}{\partial}
+\newcommand{\Mpl}{M_{\rm Pl}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\title{光円錐の拡張・余剰次元の短絡・通過可能な喉の比較\\{\large 未訪問恒星系への初回到達を許す物理的条件}}
+\author{プロジェクト・シナガワレイル　WH-02\thanks{作業稿。査読を受けていない。導出・計算・執筆は AI(Claude)が行い、人による検証は済んでいない。}}
+\date{2026年12月31日}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+10光年先の未訪問の恒星系へ、外部を進む光より先に情報や物質を届けられるのはどのような物理法則の下かを、仮定を一つずつ変えた三つのモデルで調べた。
+(A)~光子とは別の場が広い光円錐をもつ $P(X)$ 理論、(B)~曲がったブレーンの外側を進む質量零の場、(C)~反転符号のスカラー場が支える Ellis 型の喉である。
+経路が送信前から自然に存在する場合、A($y=0.05$)では1.18年、B(半円弧)では3.63年の先着が可能であり、C でも両口を同じ外部空間へ薄殻で接合した静的な厳密解では先着が起こる。
+しかし地球から経路を作る場合、A では背景の先端が衝撃波を含めて正確に光速で進み、B では目的地を動かす操作の影響が光速を超えないため、準備開始から数えた先着はどちらも起こらない。
+A の時間的な背景は細い管として維持できない。そこで静的な空間勾配に替えると側面からの流出はなくなるが、三次元の点電荷で1年の先着を得るには、非線形領域の半径が約1.7光年必要になる。
+C は時定数 $0.846\,a/c$ で動径方向に不安定である。反転符号を避ける候補として beyond Horndeski 理論の既知解を再計算し、場の方程式を喉の外で確認した。
+一方、ディスフォーマル写像で作ったこの解では、曲率項の係数が喉で零になる。係数を正に保つと喉に負エネルギーの薄殻に相当する源が残り、解析接続すると片側で重力の運動項の符号が反転する。
+初回到達を可能にする最小の変更は、目的地まで届く非ローレンツ不変な真空、または既存の非自明な幾何が自然に存在することである。通常物質の輸送は、どのモデルでも導出できていない。
+\end{abstract}
+
+\renewcommand{\abstractname}{Abstract}
+\begin{abstract}
+We ask which changes to physical law would let a signal or matter reach an unvisited star system 10 light-years away before light travelling outside. Three models each relax one assumption: (A) a $P(X)$ scalar whose causal cone is wider than that of photons, (B) a massless bulk field taking the chord of a curved brane, and (C) an Ellis-type throat supported by a ghost scalar.
+If the route exists beforehand, A (at $y=0.05$) gains 1.18 yr and B (a semicircular arc) gains 3.63 yr; C also gives an advance in an exact static solution whose two mouths are glued to one exterior by thin shells.
+If the route must be built from Earth, the advance measured from the start of preparation vanishes in A and B: the front of the background in A moves exactly at the speed of light, shocks included, and in B the destination cannot be displaced faster than light.
+The throat in C is radially unstable with time constant $0.846\,a/c$. As a ghost-free candidate we recomputed a published beyond Horndeski wormhole. It satisfies the field equations away from the throat, but the coefficient of the curvature term vanishes at the throat. Keeping that coefficient positive leaves a source there equivalent to a negative-energy thin shell, while analytic continuation reverses the sign of the gravitational kinetic term on one side.
+The minimal change that permits a first arrival is a pre-existing vacuum that breaks Lorentz invariance, or a pre-existing nontrivial geometry, along the whole route. Transport of ordinary matter remains underived in all models.
+\end{abstract}
+
+\section{問いと結論}
+プロジェクト・シナガワレイルは、地球で検証した文明の最小構成を未訪問の恒星系へ移植することを目指す。前稿 WH-01 は、両口を地球で作り片方を通常空間で運ぶ方式では、初回到達で外部の光に勝てないとした。WH-01 の原稿は作業環境になく、本稿は指示書に引用された結果だけを用いる。
+
+本稿の問いは「地球で初めて選んだ一ビットを、外部を進む光より先に目的地へ届けるには、どの仮定を外せばよいか」である。答えは次の三点に要約できる。
+\begin{enumerate}
+\item 局所的な速さや短い経路だけでは足りない。\textbf{経路が送信前から目的地まで存在すること}が必要である(命題\ref{p:front}、\ref{p:brane}、\ref{p:seq})。
+\item 経路を地球から作る場合、送信から数えた先着は二回目以降の利用で得られるが、準備開始から数えた先着は得られない。
+\item 喉を使う方式では、支持場の不安定性と、喉そのものの接続が障害になる(命題\ref{p:unst}、\ref{p:throat})。
+\end{enumerate}
+
+\section{定義と仮定}
+\subsection{事象と到着差}
+\begin{defi}
+地球 A の世界線上で、準備を始める事象を時刻0、一ビットを選んで送る事象を $t_s$ とする。目的地 B の一つの世界線上で、信号への最初の応答の時刻を $T_{\rm first}$、同時に送った外部光の到着時刻を $T_{\rm ext}$ とし、到着差を $\Delta=T_{\rm ext}-T_{\rm first}$ とする。$\Delta>0$ が先着である。
+\end{defi}
+準備開始を起点とする $\Delta_0$ では、外部光も時刻0に出たとみなす。送信を起点とする $\Delta_s$ では、外部光も $t_s$ に出たとみなす。初回到達の判定には $\Delta_0$ を使う。
+
+外部距離は $D=10$ 光年とする。$T_{\rm ext}=D/c$ は静的で平坦な外部空間だけで使う。操作によって外部の計量も変わる場合は、(i)~同じ時空の中で通路を通る信号と外部を通る光を比べる方法と、(ii)~操作をしない対照時空と比べる方法を区別する。(ii) では、操作の影響が及ばない領域で両時空の B の世界線を同一視し、固有時をそこから数える。(i) と (ii) は一般に一致しない。
+
+\subsection{速度と計量}
+光との比較に使う計量は、\textbf{物質の時計と光子が結合する計量} $g_{\mu\nu}$ である。位相速度 $\omega/k$、群速度 $d\omega/dk$、古典方程式の特性速度、信号の前線速度は別の量である。前線速度は高波数の極限で決まるため、低エネルギー有効理論の特性速度を前線速度とみなすには、その理論が全ての波数で正しいという追加の仮定が要る。
+
+\subsection{経路の条件と到達の段階}
+経路の条件は、(a)~設備も特殊な背景もない、(b)~自然に広がる背景がある、(c)~事前に建設した経路がある、の3つに分ける。到達は、\textcircled{\scriptsize 1}場の擾乱、\textcircled{\scriptsize 2}選んだ情報の受信、\textcircled{\scriptsize 3}通常物質の到着、\textcircled{\scriptsize 4}人の生存通過、\textcircled{\scriptsize 5}文明の移送、の5段階で判定する。喉の幾何学的な成立は別の軸とする。\textcircled{\scriptsize 2}は、既設の受信機を要する場合と、現地の物質に識別可能な変化を直接起こせる場合に分ける。
+
+\subsection{主張の区分}
+主張には、文献の結果〔文献〕、既知の結果を本稿で導き直したもの〔再導出〕、明示した仮定の下での推論〔条件付き〕、確かめていないもの〔仮説〕の別を付ける。特に断らない限り、三モデルの式は既知の物理からの〔再導出〕であり、新しい法則の発見ではない。符号は $(-,+,+,+)$、導出では $c=\hbar=1$、$\kappa=8\pi G/c^4$ とする。
+
+\section{先行研究}
+$P(X)$ 理論の有効計量と、単一の背景では因果律の破れが直ちには生じないことは Babichev らが論じた\cite{babichev2008}。Adams らは、超光速の擾乱を許す符号が、ローレンツ不変で解析的な散乱振幅をもつ紫外理論と両立しないことを示した\cite{adams2006}。Caldwell と Langlois は、反ド・ジッター時空のブレーン宇宙で重力信号が外側を近道することを計算した\cite{caldwell2001}。
+
+Ellis 型の解\cite{ellis1973}は、Gonz\'alez らにより動径方向の不安定モードを必ず一つもつことが示されている\cite{gonzalez2009}。Friedman らの位相検閲定理は、大域的双曲性、漸近平坦性、平均ヌルエネルギー条件(ANEC)を仮定して、喉を通る因果曲線を禁じる\cite{friedman1993,friedman1995}。訂正の対象は受動的な観測に関する副次的な結果で、能動的な探査を禁じる主定理は維持されている。Olum は、外部光に対する先着が弱エネルギー条件の破れを要することを示した\cite{olum1998}。
+
+初回到達については、Krasnikov が大域的双曲な時空では旅行者の操作が初回の到着を早めないことを示した\cite{krasnikov1998}。本稿の命題\ref{p:front}と\ref{p:brane}は、この種の結論を、場の先端や埋め込みという具体的な力学で確かめたものである。スカラーテンソル理論では、Horndeski 理論の範囲で安定な喉を作れないこと、その先の理論では禁止が外れることが知られている\cite{franciolini2019,mironov2019}。
+
+各文献を確認した範囲は再現資料 \texttt{results/refs\_check.csv} に記した。節や式の番号は、確認した arXiv 版による。
+
+\section{モデル A:普遍的な光円錐という仮定を緩める}
+\subsection{二次作用と有効領域}
+固定したミンコフスキー背景で、光子は $g$ に従い、別のスカラー場 $\phi$ は
+\begin{equation}
+S=\int\sqrt{-g}\,P(X)\,d^4x,\qquad X=-\tfrac12\nabla_\mu\phi\nabla^\mu\phi,\qquad P=X-\frac{\alpha X^2}{\Lambda^4},\quad \alpha>0
+\end{equation}
+に従うとする。運動方程式は $\nabla_\mu(P_X\nabla^\mu\phi)=0$ で、展開すると主部は
+\begin{equation}
+\bigl(P_X g^{\mu\nu}-P_{XX}\nabla^\mu\phi\nabla^\nu\phi\bigr)\nabla_\mu\nabla_\nu\phi=0
+\label{eq:princ}
+\end{equation}
+となる。$\phi=qt$ は $P_X$ が一定なので解である。$\phi=qt+\pi$ を代入すると $X=\frac{q^2}{2}+q\dot\pi+\frac12(\dot\pi^2-|\nabla\pi|^2)$ だから、二次の作用密度は
+\begin{equation}
+\mathcal L_2=\tfrac12\bigl[K\dot\pi^2-G|\nabla\pi|^2\bigr],\quad K=P_X+2XP_{XX}=1-6y,\quad G=P_X=1-2y,\quad y=\frac{\alpha X}{\Lambda^4}
+\end{equation}
+である。特性面は $Kk_0^2=G|\mathbf k|^2$、擾乱の速度は $c_s^2/c^2=G/K$ となる。$G/K>1$ と $K,G>0$ が同時に成り立つのは $0<y<1/6$ に限られる。$1/6<y<1/2$ では $K<0<G$ で勾配不安定、$y>1/2$ では両方が負でゴーストになる(図\ref{fig:A}(a))。
+
+\begin{table}[htb]\centering\small
+\caption{モデル A の数値。10光年の所要時間は、一様な背景が既に存在し、低エネルギー理論の特性速度を前線速度とみなせると仮定した値。}
+\begin{tabular}{ccccc}\toprule
+$y$ & $K$ & $G$ & $c_s/c$ & 10光年の所要(年)\\\midrule
+$0$ & $1.000$ & $1.000$ & 1.000 & 10.000\\
+$0.01$ & $0.940$ & $0.980$ & 1.021 & 9.794\\
+$0.05$ & $0.700$ & $0.900$ & 1.134 & 8.819\\
+$0.1$ & $0.400$ & $0.800$ & 1.414 & 7.071\\
+$1/6-10^{-3}$ & $0.006$ & $0.669$ & 10.557 & 0.947\\
+$1/6+10^{-3}$ & $-0.006$ & $0.665$ & --- &  勾配不安定\\
+$0.3$ & $-0.800$ & $0.400$ & --- &  勾配不安定\\
+$0.499$ & $-1.994$ & $0.002$ & --- &  勾配不安定\\
+$0.501$ & $-2.006$ & $-0.002$ & --- &  ゴースト\\
+\bottomrule\end{tabular}\end{table}
+
+$y=0.05$ で $c_s/c=\sqrt{9/7}$、所要時間は $10\sqrt{7/9}=8.819$ 年である。二次作用とは独立に、非線形方程式を1+1次元で時間発展させて測ったパルスの速度は1.1342$\,c$で、理論値との相対差は、調べた $y$ の全てで$3\times10^{-4}$以下だった。
+
+\begin{figure}[htb]\centering\includegraphics[width=.93\linewidth]{figures/fig1_modelA.pdf}
+\caption{モデル A。(a)~擾乱の速度。灰色は無効領域で、速度を定義しない。計算値。(b)~三次結合から見積もった強結合尺度。$\alpha=1$ を仮定。}\label{fig:A}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=.52\linewidth]{figures/fig2_cones.pdf}
+\caption{一様な背景が既に存在する場合の特性円錐(計算値)。灰色の領域だけが、時刻0以降の地球での操作で変えられる。}\label{fig:cone}\end{figure}
+
+\subsection{$K\to0$ の発散は利用できない}
+三次の項は $\mathcal L_3=-(\alpha q/\Lambda^4)\,\dot\pi(\dot\pi^2-|\nabla\pi|^2)$ である。空間座標を $c_s$ で縮めて正準規格化すると、強結合尺度は
+\begin{equation}
+\Lambda_3^2=\Lambda^2\,\frac{(KG)^{3/4}}{\sqrt{2\alpha y}}
+\end{equation}
+となる。$K\to0$ で速度は $K^{-1/2}$ で発散するが、理論の適用限界も $\Lambda_3\propto K^{3/8}$ で零に近づく(図\ref{fig:A}(b))。$c_s/c=129$ では $\Lambda_3/\Lambda=0.025$ しかない。したがって、この発散を利用可能な速度とは解釈できない。
+
+\subsection{エネルギーと重力}
+応力テンソルから $\varepsilon=2XP_X-P=\frac{\Lambda^4}{\alpha}y(1-3y)$、$p=\frac{\Lambda^4}{\alpha}y(1-y)$、$\varepsilon+p=2XP_X>0$ を得る。\textbf{広い光円錐は、ヌルエネルギー条件を破らずに生じる。}Olum の定理\cite{olum1998}と矛盾しないのは、$\phi$ が計量 $g$ の光円錐の外を進むためである。
+
+背景が半径5光年の球を満たすとし、$2GM/(Rc^2)\le0.1$ を課すと $\varepsilon\le6.5\times10^{8}\,\mathrm{J/m^3}$ となる。$y=0.05$、$\alpha=1$ では $\Lambda\le164$ eV である。この上限では、背景自身の重力による変化の時間尺度 $(8\pi G\varepsilon/3c^2)^{-1/2}$ が16年で、横断時間と同程度になる。静的な背景とみなすには、密度をさらに下げる必要がある。膨張宇宙では $a^3P_X\dot\phi$ が保存し、尺度因子が2倍になると $y$ は0.05から$6.3\times10^{-4}$に減る。自然な背景が今も残るには、希釈を補う機構が要る。
+
+\subsection{経路を地球から作る場合}
+\begin{prop}\label{p:front}
+$P(X)$ 理論で、$\pd_\mu\phi=0$ の真空へ入る平面状の先端は、弱い不連続でも、$\phi$ が連続な衝撃波でも、$P_X\neq0$ である限り速さ $c$ で進む。
+\end{prop}
+\begin{proof}
+弱い不連続は真空の特性速度で進み、式\eqref{eq:princ}で $\nabla\phi=0$ とすれば $c$ である。衝撃波の速さを $s$、背後の勾配を $\pd_x\phi=u\ne0$ とする。$\phi$ の連続性から $\pd_t\phi=-su$、したがって $X=\frac12u^2(s^2-1)$ である。保存則 $\pd_t(P_X\pd_t\phi)=\pd_x(P_X\pd_x\phi)$ の跳びの条件は $P_X\,(s^2-1)\,u=0$ となり、$P_X\ne0$ なら $s=1$ である。
+\end{proof}
+この証明は重力の逆反応を無視し、源も $c$ を超えて動かないとしている。片側から送り込んだ平面波 $\phi=f(t-x)$ は $X=0$ の厳密解なので、先端だけでなくその後ろでも円錐は広がらない。非線形計算でも先端の速さは $c$ と0.3\%以内で一致し、$|y|$ は$10^{-4}$未満だった。
+
+円錐が広がるのは、両側から来た波が重なる場所などである。振幅の等しい二つのヌル波が衝突すると、重なり領域の境界は $s=1/(1-2y)>1$ で広がる(導出は\ref{ap:A})。数値計算の1.155$\,c$は、この式の1.155$\,c$と一致した。ただし、向こう側から来る波は目的地側にあらかじめ置いた源を必要とする。
+
+\subsection{有限領域の背景は維持できるか}
+$\phi=q(x)t$ と切り替えると、$\pd_x\phi=q'(x)t$ が時間とともに増える。このため静的な境界は作れず、幅 $w$ の境界は時間 $w/c$ 程度で壊れる。外側を $\phi=q(t-|x|+\cdots)$ のヌル波にすると場は連続になるが、壁一枚当たり $q^2c=2Xc$ の流束が外へ流れる。これは $\varepsilon c$ の2.35倍である。源を切った幅 $L$ の台では、中心の $y$ が0.46$\,L/c$ で半分を下回り、最後は零になった(数値計算)。
+
+細い管ではさらに厳しい。半径 $a$ の表面を $\phi=qt$ に保つと、外側の線形場の表面勾配は $|\pd_r\phi|\simeq qt/[a\ln(2ct/a)]$ で増え続ける(\ref{ap:A})。$ct=300a$ で計算値は54$\,q$ だった。細い管の中だけに時間的な背景を何年も保つことは、この源の置き方ではできない。
+
+\subsection{送受信}
+試験源 $J\pi$ を加えると $K\ddot\pi-G\nabla^2\pi=J$ で、遅延グリーン関数は
+\begin{equation}
+G_{\rm ret}(t,r)=\frac{\delta(t-r/c_s)}{4\pi Gr}
+\end{equation}
+となり、台は広い円錐の上にある。\textcircled{\scriptsize 1}の擾乱は $c_s$ で届く。\textcircled{\scriptsize 2}では、二つの選択 $J_0,J_1$ に対する受信場の差が受信機の雑音を上回ることが条件である。等方放射なら、受信面積 $A_r$ に入る割合は $A_r/4\pi D^2$ で、1\,km$^2$ に対し$8.9\times10^{-30}$しかない。受信できるエネルギーが数量子 $\hbar\omega$ を超える必要がある。\textbf{源と通常物質の結合は本稿では構成していない。}未訪問の星系には受信機がないので、現地の物質に変化を起こすには、この結合が最低限必要になる。
+
+\subsection{紫外理論と因果律}
+$X^2$ の係数を $c_2$ とすると、樹木振幅は $\mathcal A=\frac{c_2}{2}(s^2+t^2+u^2)$、前方極限は $c_2s^2$ である。ローレンツ不変で解析的・ユニタリな紫外理論では、分散関係から $\mathcal A''(s)|_{s\to0}>0$、すなわち $c_2>0$ が必要になる\cite{adams2006}。ここでは $c_2=-\alpha/\Lambda^4<0$ なので、標準的な紫外理論には埋め込めない。
+
+\begin{ex}[低エネルギーの速度と前線速度の違い]
+$U(1)$ 対称な模型 $-|\pd\Phi|^2-\frac{\lambda}{4}(\rho^2-v^2)^2$ から重い動径場を消去すると $P=v^2X+X^2/\lambda$ となり、$X^2$ の符号は必ず正である。ある背景($q=v/2$, $\lambda=1$)で低波数の位相速度は0.845$\,c$ だが、全分散関係の群速度は高波数で $c$ に近づき、超えない。低エネルギー理論の音速は、前線速度を決めない。
+\end{ex}
+
+背景に対して速さ $v$ で動く観測者から見ると、$v>c^2/c_s$(0.882$\,c$)で信号の順序が逆転する。単一の背景では背景の静止時間が大域的な時間関数になるので、これだけで閉じた因果曲線は生じない\cite{babichev2008}。高速ですれ違う二つの領域では閉じた曲線を構成できる\cite{adams2006}。局所的な安定性から、大域的な因果性は推論できない。
+
+\subsection{次のモデル A$'$:静的な空間勾配}
+困難の原因は、背景が時間的で、側面から保存量が流出することにある。変更を一つだけ加え、背景を $\phi=px$($y<0$)とする。二次作用は
+\begin{equation}
+\mathcal L_2=\tfrac12\bigl[(1-2y)(\dot\pi^2-|\nabla_\perp\pi|^2)-(1-6y)(\pd_x\pi)^2\bigr]
+\end{equation}
+となり、$y<0$ の全域で $K,G$ に当たる係数が正である。勾配方向の速度は $c_\parallel^2=(1-6y)/(1-2y)>1$ で、$y=-0.05$ のとき1.087$\,c$、10光年で9.20年になる。$T^{0x}=0$ なので維持に仕事率は要らない。$y\to-\infty$ の上限は形式的に $\sqrt3\,c$ だが、$|y|\gtrsim1$ では $X^3$ 以上の項を落とせず、根拠がない。
+
+源を三次元の点電荷 $Q$ にすると、$e=\sqrt{|y|}$ は $e(1+2e^2)=(r_V/r)^2$ に従い、$r_V^2=\frac{Q}{4\pi\Lambda^2}\sqrt{\alpha/2}$ である。一つの電荷へ動径方向に向かう信号の先着は
+\begin{equation}
+\Delta_Q=\frac1c\int_0^\infty\Bigl(1-\sqrt{\tfrac{1+2e^2}{1+6e^2}}\Bigr)dr=0.583\,\frac{r_V}{c}
+\end{equation}
+となる。場のエネルギーは有限で $25.4\,r_V^3\Lambda^4/\alpha$ である。1年の先着には $r_V\simeq1.7$ 光年が必要になる。命題\ref{p:front}は A$'$ にも当てはまり、電荷を後から運ぶ場合、その場の変化は真空中を $c$ でしか広がらない。紫外理論との衝突も残る。A$'$ が解決するのは、側面からの流出だけである。
+
+\subsection{次のモデル A$''$:通常物質も広い円錐に結合させる}
+通常物質を $\tilde g_{\mu\nu}=g_{\mu\nu}+B\,\pd_\mu\phi\pd_\nu\phi$($B<0$)に結合させると、$\phi=qt$ の中で通常の光と物質の限界速度は $g$ に対し $n=\sqrt{1+|B|q^2}$ 倍になる。\textcircled{\scriptsize 3}の通常物質へ届くのは、本稿で扱う A 系の変更ではこれだけである。
+
+ただし、一様な背景が A と B を両方含むと、物質の時計も $n$ 倍速く進む。B の時計で測る所要時間は $D/c$ のままで、\textbf{利得は通常物質だけでは観測できない}。先着が意味をもつのは、背景が経路だけにあり、比較に使う光と時計がその外にある場合である。重力波との差も観測される。GW170817 の制限 $-3\times10^{-15}\le(v_{\rm GW}-v_{\rm EM})/v_{\rm EM}\le7\times10^{-16}$ \cite{abbott2017}が一様な背景に当てはまるなら、重力波に対する10光年の差は0.95マイクロ秒以下である。
+
+\section{モデル B:全ての場が同じ次元に拘束されるという仮定を緩める}
+\subsection{経路長}
+5次元平坦時空に $(X,Y)=(R\cos\frac sR,R\sin\frac sR)$ と埋め込んだブレーンを考える。残りの空間2方向 $z_1,z_2$ は平坦に延びる。埋め込みを微分すると誘導計量は $-dt^2+ds^2+dz_1^2+dz_2^2$ で、ブレーン上の光には曲がりが見えない。光子をブレーンに拘束し、仮想の質量零の場だけが外部空間を進むとすると、$D=R\theta$ に対して
+\begin{equation}
+T_{\text{光}}=\frac{R\theta}{c},\qquad T_{\text{外}}=\frac{2R}{c}\sin\frac\theta2,\qquad
+\frac{T_{\text{外}}}{T_{\text{光}}}=1-\frac{\theta^2}{24}+\frac{\theta^4}{1920}-\cdots
+\end{equation}
+となる。外部の測地線は直線である。端点を固定した折れ線の長さを数値的に最小化しても、弦の長さと一致した。$\theta=\pi$ では $20/\pi=6.366$ 年で、短縮は3.63年になる(図\ref{fig:B})。$R\to\infty$($\theta\to0$)で差は消える。
+
+外部の信号も、5次元の局所的な光円錐の内側を進む。先に着くのは速いからではなく、経路が短いからである。これは教材用の幾何であり、反ド・ジッター時空のブレーン宇宙の解\cite{caldwell2001}とは別物である。
+
+\begin{figure}[htb]\centering\includegraphics[width=.93\linewidth]{figures/fig3_modelB.pdf}
+\caption{モデル B。$D=10$ 光年。ブレーンが既に曲がっていることと、信号が損失なく出入りできることを仮定した計算値。}\label{fig:B}\end{figure}
+
+\subsection{曲がったブレーンを支える条件}
+外向き法線に対する外曲率は $K^s{}_s=1/R$ だけが零でない。重力を無視すると、法線方向の釣り合いは単位体積当たりの外力 $T^{ss}/R$ を要する。張力 $\sigma$ のブレーンなら $\sigma/R$ である。外力が不要になるのは $T^{ss}=0$ の場合に限る。
+
+重力を含め、円の内側を二枚残す対称な接合を考えると、Israel 条件から
+\begin{equation}
+\varepsilon=\frac{2}{\kappa_5^2R},\qquad p_s=0,\qquad p_{z}=-\frac{2}{\kappa_5^2R}
+\end{equation}
+となる。\textbf{この接合はヌルエネルギー条件を破らず、弦も外部空間に残る。}$p_s=0$ は、外力なしで釣り合う条件とも整合する。一方、外部空間が $R$ 程度の大きさに閉じるため、$R$ が数光年なら、それより短い距離の重力は4次元のニュートン則に従わない。安定性も未検討である。
+
+\subsection{信号の漏れと観測の制約}
+外部空間は空間4次元なので、振幅は $r^{-3/2}$ で減り、エネルギー流束は $1/(2\pi^2r^3)$ に比例する。空間が偶数次元のため、パルスの後ろに尾が残る。遅延応答を計算すると、円錐の外では零、$t=2r/c$ でも最大値の$3\times10^{-3}$倍だった。弦の先でブレーンに入る割合は、受信部のブレーン方向の広さと厚さで決まる。放出、再捕獲、変換の機構は未知なので、速度も効率も割り当てない。通常物質をブレーンから離脱させる作用も構成していない。
+
+重力波だけが外部空間を通り、一様な曲率が26\,Mpc の経路全体に続くなら、GW170817 から $\theta\le1.3\times10^{-7}$、$R\ge6.4\times10^{14}$ 光年となる。同じ $R$ を10光年に当てはめると、短縮は$3\times10^{-21}$秒にすぎない。局所的に強く曲がった経路は、この制限だけでは排除されない。
+
+\subsection{円弧を地球から作る場合}
+\begin{prop}\label{p:brane}
+初期にブレーンと外部空間が平坦で、全ての影響が5次元の光円錐内を伝わるなら、時刻0以降の地球での操作の後、B の応答は $D/c$ より前には起こらない。
+\end{prop}
+\begin{proof}
+初期のブレーンは平坦なので、A と B の5次元での距離は $D$ である。操作の影響は A を頂点とする未来光円錐の内側に限られる。その外では B の世界線は操作のない場合と同じ位置にあり、円錐がこの世界線に達するのは $t=D/c$ である。
+\end{proof}
+重力がある場合は、大域的双曲性を仮定する Krasnikov の結果\cite{krasnikov1998}がこれに当たる。ブレーンが初めから曲がっていて、出口設備だけを速さ $u$ で敷設する場合も計算した。設備のある点でしか信号が戻れないとすると、最善でもブレーン上を光速で進むのと同じで、$\Delta_0\le0$ だった。
+
+\section{モデル C:ヌルエネルギー条件という制約を緩める}
+\subsection{解の構成}
+一般相対論に反転符号のスカラー場を加え、
+\begin{equation}
+S=\int\sqrt{-g}\left[\frac{R}{2\kappa}+\frac12\nabla_\mu\varphi\nabla^\mu\varphi\right]d^4x,\qquad R_{\mu\nu}=-\kappa\,\pd_\mu\varphi\,\pd_\nu\varphi
+\end{equation}
+とする。計量 $ds^2=-dt^2+d\ell^2+r^2d\Omega^2$、$r^2=\ell^2+a^2$ では $R_{\ell\ell}=-2a^2/r^4$ だけが零でない。したがって
+\begin{equation}
+\varphi=\sqrt{\frac2\kappa}\,\arctan\frac\ell a,\qquad
+\varepsilon=p_r=-\frac{a^2}{\kappa r^4},\qquad p_\perp=+\frac{a^2}{\kappa r^4}
+\end{equation}
+である。この $\varphi$ をスカラー方程式と Einstein 方程式の全成分に戻し、残差が恒等的に零になることを記号計算で確かめた。面積 $4\pi r^2$ は $\ell=0$ で最小で、その二階微分は $8\pi>0$ である。$g_{tt}=-1$ なので地平面はなく、動径方向のヌル測地線は $\ell=\pm ct$ で両端に届く。曲率は $\mathcal R=-2a^2/r^4$、$R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=12a^4/r^8$ で、どこでも有限である。ANEC は
+\begin{equation}
+\int_{-\infty}^{\infty}(\varepsilon+p_r)\,d\ell=-\frac{\pi}{\kappa a}<0
+\end{equation}
+で破れる。$a=100$\,m では、喉で $\varepsilon+p_r=-9.63\times10^{38}\,\mathrm{J/m^3}$、ANEC の積分は $-1.51\times10^{41}\,\mathrm{J/m^2}$、密度の空間積分は太陽質量の $-0.106$ 倍に当たる。エネルギー条件の破れは喉の必要条件であって、十分条件ではない。
+
+\begin{figure}[htb]\centering\includegraphics[width=.93\linewidth]{figures/fig4_modelC.pdf}
+\caption{モデル C の面積半径とヌルエネルギー条件(無次元の厳密値)。反転符号のスカラー場を仮定。}\label{fig:C}\end{figure}
+
+\subsection{動径不安定性}
+\begin{prop}\label{p:unst}
+この解は球対称な摂動 $\propto e^{\lambda ct/a}$ に対し、$\lambda=1.1820$ の不安定モードをもつ。
+\end{prop}
+\begin{proof}[導出と数値計算]
+$\varphi'\neq0$ なので、喉でも $\delta\varphi=0$ のゲージを使える。計量を $-e^{2\delta\alpha}dt^2+e^{2\delta\gamma}d\ell^2+r^2e^{2\beta}d\Omega^2$ とすると、スカラー方程式から $\delta\gamma=\delta\alpha+2\beta$、$t\ell$ 成分から $\delta\alpha=(r^2/\ell)\beta'-\beta$ となり、残る方程式は全て
+\begin{equation}
+\ddot\beta=\beta''-\frac{2a^2}{\ell(\ell^2+a^2)}\beta'
+\label{eq:beta}
+\end{equation}
+に帰着する(記号計算で確認)。$\ell=0$ は見かけの特異点である。$\chi=(r/\ell)\beta'$ と置くと
+\begin{equation}
+\ddot\chi=\chi''+\frac{3a^2}{(\ell^2+a^2)^2}\chi
+\end{equation}
+となり、Gonz\'alez らの零質量の場合のポテンシャル\cite{gonzalez2009}と一致する。固有値を、式\eqref{eq:beta}の狙い撃ち法(1.1820)、差分行列の対角化(1.1820、負の固有値は一つ)、時間発展(1.1820)の3通りで求め、互いに一致した。
+\end{proof}
+時定数は $1/\lambda=0.846$ で、文献の0.846と一致する。$a=100$\,m では0.28マイクロ秒である。この古典的な不安定性は、反転符号の運動項による量子論的な真空の不安定性(ゴースト)とは別の問題である。前者を抑えても、後者は残る。
+
+\subsection{人の通過}
+静止時の重力加速度は零なので、横方向の潮汐 $\gamma^2\beta^2c^2\xi a^2/r^4\le g_\oplus$ が制約になる。身長 $\xi=2$\,m では、$a=100$\,m のとき速さは221\,m/s 以下、$2a$ の通過に0.9秒かかる。体重70\,kg による初期の摂動を $Gm/(ac^2)$ と見積もると、喉が崩れるまでの時間は18マイクロ秒である。両者が釣り合うのは $a\simeq4\times10^{6}$\,m で、速さは $0.03c$ 程度になる。これは線形成長を振幅1まで外挿した桁の見積もりである〔条件付き〕。
+
+\subsection{同じ外部空間への接合}
+Ellis 型の解の二つの端は別々の漸近領域で、そのままでは外部距離 $D$ が決まらない。$\pm L$ 間の光の通過時間は $2L/c$ である。
+
+同じミンコフスキー空間から、半径 $b=\sqrt{L^2+a^2}$ の球を中心間距離 $D_c$ だけ離して二つ除き、$\ell=\pm L$ の球面とそれぞれ貼り合わせる。誘導計量は両側とも $-dt^2+b^2d\Omega^2$ で一致する。外曲率は、時間成分が両側とも零、角度成分が内側で $L/b^2$、外側で $1/b$ である。したがって表面応力は
+\begin{equation}
+\sigma=-\frac{2}{\kappa b}\Bigl(1-\frac Lb\Bigr)<0,\qquad p=-\frac\sigma2
+\end{equation}
+となる。$L\gg a$ では $\sigma\simeq-a^2/(\kappa L^3)$ で小さい。内外とも $g_{tt}=-1$ だから、時計は一つの $t$ で合わせられる。口の時刻をずらす貼り方は自由だが、ここでは零とする。
+
+外側は厳密に平坦なので、口は互いに力を及ぼさず、$D_c$ と $L$ を独立に選べる。先着は
+\begin{equation}
+\Delta=\frac{(D_c-2b)-2L}{c}
+\end{equation}
+で、\textbf{静的な幾何としては先着が成り立つ}。ただし、殻は負エネルギーの物質を新たに必要とする。殻の動的安定性は未検討で、内部の不安定性も残る。静的な解の存在は、初期データからの形成、制御、安定化のどれも意味しない。初期の空間が単連結なら、この状態になるには空間の位相が変わらなければならない。大域的双曲性の下でこれは起こらない\cite{geroch1967,tipler1977}\footnote{\cite{ellis1973,geroch1967,tipler1977}は書誌だけを確認し、本文は確認していない。}。
+
+WH-01 の式 $S+M/Q+\delta$ のうち、この模型から計算できるのは $\delta=2L/(\beta c)$ である。$Q$ には、喉の内部の質量が $ac^2/G$ より十分小さいという上限、$Q\ll(ac^2/G)\,\beta c/(2L)$ だけが付く。$S$ は、既存の喉なら0、地球から口を運ぶなら $D/c$ 以上で、形成に要する時間は計算できない。
+
+\section{次のモデル C$'$:反転符号を避ける beyond Horndeski 理論}
+\subsection{変えた仮定}
+Bakopoulos らの解\cite{bakopoulos2022}を精読した。作用は、$X$ だけの関数をもつ Horndeski 理論に $F_4,F_5$ の項を加えたものである。種となるブラックホール解 $\bar g$ を
+\begin{equation}
+g_{\mu\nu}=\bar g_{\mu\nu}-D(\bar X)\,\pd_\mu\phi\,\pd_\nu\phi,\qquad g^{rr}=h\,W^{-1},\quad W^{-1}=1-\frac{r_0}{\lambda}\sqrt{-2\bar X}
+\end{equation}
+で写し、$W^{-1}(r_0)=0$ となる所を喉にする。変わった仮定は「重力の作用が Einstein--Hilbert 項である」という点である。反転符号の場も、喉の外の追加の物質もない。ただし、実効的な応力は喉で $G^r{}_r-G^t{}_t=-f'(r_0)/r_0<0$ となり、実効的なヌルエネルギー条件は破れる。これは喉の形だけから出る。通常物質は $g$ に結合すると仮定する。種の $\bar g$ に結合させれば、通常物質が見る幾何は種の時空のままである。
+
+\subsection{場の方程式の確認}
+共変な作用に静的球対称の場を代入して縮約作用を組み、4本の変分方程式を60桁の計算で調べた($\alpha=0.3M^2$、$\lambda=0.4$)。種の解の残差は最大$2\times10^{-59}$、写した解の残差は最大$3\times10^{-56}$で、喉の外では方程式を満たす。結合定数を1\%ずらすと残差は $10^{-4}$ 程度に増えるので、この検査は誤りを検出できる。
+
+arXiv 版の付録 A に印刷された $F_5$ をそのまま使うと、方程式は満たされなかった(残差$2\times10^{4}$)。本文の変換則と縮退条件 $XG_{5X}F_4=3F_5(G_4-2XG_{4X})$ からは、分母の $y^5$ は $y^3$ になる。本稿では $y^3$ を使った。出版版での表記は確認していない。
+
+\subsection{写像の可逆性}
+変換が可逆であるには $dX/d\bar X\ne0$ が要る。この解では $W^{-1}=1/3$ の半径 $r_*$ でこの条件が破れる。$W^{-1}$ は喉で0、無限遠で1なので、\textbf{$r_*$ は必ず喉の外側にある}。調べた範囲では $r_*/r_0=1.10$〜1.22 だった(図\ref{fig:Cp}(a))。理論関数は $X$ の一価関数にならない。
+
+この問題は Babichev らが一般の形で指摘しており、$D$ を $\phi$ にも依存させれば $r_*$ を喉の内側へ隠せる\cite{babichev2022}。その式で9通りの係数を試し、全てで $r_*<r_0$ となることを確かめた。
+
+\subsection{喉での接続}
+写像 $\bar g\to g$ では、曲率項の係数が $G_4=\bar G_4\sqrt{W^{-1}}$ となる。
+\begin{prop}\label{p:throat}
+種の解が $r=r_0$ で正則で、縮約作用の $N=\sqrt{-g_{tt}}$ に共役な運動量 $\pi_N(r_0)$ が零でないとする。$W^{-1}(r_0)=0$ のディスフォーマル写像で作り、喉で鏡映対称に延長した計量は、$\sqrt{W^{-1}}>0$ の枝では、喉に局在した源なしに場の方程式を満たさない。
+\end{prop}
+\begin{proof}
+写した理論の作用は、種の作用に $\bar A=A\sqrt{W^{-1}}$ を代入したものである($A$ は固有動径の係数)。$W$ は $N$ を含まないので、$N$ についての変分と運動量は種の理論と同じ形になる。鏡映 $\ell\to-\ell$ で作用密度は不変だから、一階微分に共役な $\pi_N$ は奇関数で、喉の両側で $\pm\pi_N(r_0)$ となる。$N$ の変分方程式は $-\pi_N'$ を含むので、$-2\pi_N(r_0)\,\delta(\ell)$ が残る。
+\end{proof}
+2111.09857 の解では $\pi_N(0^+)=7.54\,M$ だった。分布の計算を使わず、喉をまたぐ滑らかな試験関数に対する作用の一次変分を直接積分しても$-15.08$$\,M$ となり、$-2\pi_N(0^+)$ と一致した。$E_N=0$ を保つために必要な表面密度は $\sigma=-\pi_N/(\kappa r_0^2)<0$ である。一般相対論の極限では $-4\sqrt h/(\kappa r_0)$ となり、二つの外部領域を直接貼った薄殻の喉と同じ大きさになる。
+
+$\sqrt{W^{-1}}$ を喉で符号を変えるように解析接続すれば、源は消える。しかしその場合、片側で作用全体の符号が反転し、$G_4<0$ となる(図\ref{fig:Cp}(b))。二つの側で重力の運動項の符号が逆になり、ゴーストが戻る。つまり、\textbf{反転符号の物質を消す代わりに、負エネルギーの薄殻か、反転した重力を喉に持ち込んでいる}。
+
+\begin{figure}[htb]\centering\includegraphics[width=.93\linewidth]{figures/fig5_beyond.pdf}
+\caption{モデル C$'$($\alpha=0.3M^2$、$\lambda=0.4$ の計算値)。(a)~喉の外側に写像の非可逆点がある。(b)~曲率項の係数。実線は正の枝、破線は解析接続。}\label{fig:Cp}\end{figure}
+
+命題\ref{p:throat}は $W$ が $\phi$ に依存しても成り立つので、$r_*$ を隠した解\cite{babichev2022}にも同じ問いが生じる。その種の解は $M\gg\sqrt{|\alpha|}$ で一般相対論に近く、$\pi_N\ne0$ と予想するが、計算はしていない〔条件付き〕。この指摘が既に文献にあるかは網羅的に調べていない。結論は縮約作用の計算に基づくもので、独立の確認を要する。
+
+安定性の必要条件は、Franciolini らの表記で $Y'>a$ である。ここで $Y=ac(\Mpl^2-4M_{13}^2)/(M_3^3c+\Mpl^2c')$ は単調に増え、どこかで連続的に零を通る必要がある\cite{franciolini2019}。鏡映対称な写像解の正の枝では、$Y$ は喉で不連続に符号を変えるため、この条件を満たす形にならない。写像に頼らない Mironov らの例\cite{mironov2019}は、一部の摂動についてだけ安定性が示されており、著者らも完全な安定性は主張していない。
+
+光の通過時間も短くない。$r=20M$ から喉を通って反対側の $r=20M$ までは55.8$\,M$ で、同じ座標半径の平坦な場合の33.9$\,M$ より長い。先着を得るには、この解にも同じ外部空間への接合が必要で、それは解いていない。
+
+\subsection{定理と位相変化の区別}
+位相検閲定理は、最初から非自明な位相をもつ時空で「通り抜けられない」ことを述べる。C と C$'$ はその仮定のうち、Einstein 方程式と結びついた ANEC を外す。一方、単連結な空間に喉を作れるかは別の問題で、大域的双曲性を保つ限り空間の位相は変わらない。ANEC を破っても、この障害はなくならない。
+
+\section{共通の比較}
+\subsection{準備時間の上限}
+準備、変換、伝播が直列なら $T_{\rm first}=t_p+\tau+t_{\text{伝播}}$ である。$\Delta>0$ となる準備時間の上限は
+\begin{equation}
+t_p+\tau<\frac Dc\Bigl(1-\sqrt{\tfrac{1-6y}{1-2y}}\Bigr)\ \text{(A)},\qquad
+t_p+\tau<\frac Dc\Bigl(1-\frac{\sin(\theta/2)}{\theta/2}\Bigr)\ \text{(B)}
+\end{equation}
+で、10光年では A($y=0.05$)が1.18年、B($\theta=\pi$)が3.63年である。準備と伝播が並行する場合は、各地点で「信号の到着」と「経路の完成」の遅い方をとる。
+
+\begin{figure}[htb]\centering\includegraphics[width=.72\linewidth]{figures/fig6_phase.pdf}
+\caption{到着差の相図(計算値)。$n$ は外部光に対する平均の速度比。直列の準備を仮定した。黒線が $\Delta=0$。斜線は、経路の全体を地球から敷設し終えてから送る場合で、先着はない。}\label{fig:phase}\end{figure}
+
+\subsection{一部だけが高速な経路と逐次建設}
+\begin{prop}\label{p:seq}
+長さ $fD$ だけが速さ $nc$($n>1$)で、残りは $c$、境界の遅延の合計が $\tau$ とする。
+(i)~領域が既に存在するとき、$\Delta>0$ は $f>f_*=\dfrac{c(t_p+\tau)}{D(1-1/n)}$ と同値で、$f_*\ge1$ なら不可能である。
+(ii)~領域を近端から速さ $u\le c$ で敷設し、信号が未完成の部分では $c$ を超えないなら、準備開始を起点とする到着は $D/c+\tau$ より早くならない。
+\end{prop}
+\begin{proof}
+(i)~$\Delta=fD(1-1/n)/c-\tau-t_p$ から直ちに従う。(ii)~領域の終点 $fD$ が完成するのは $fD/u\ge fD/c$ で、信号はそれより前に高速領域を通り抜けられない。残りの $(1-f)D$ には少なくとも $(1-f)D/c$ かかる。
+\end{proof}
+境界の遅延が0.1年なら、$f_*$ は A で0.085、B で0.028である。(ii) で信号を時刻 $t_d$ に送ると、到着は $\max(t_d+fD/nc,\,fD/u)+(1-f)D/c+\tau$ となる。格子上で信号を追った計算と一致し、無作為に選んだ300通りで $\Delta_0$ は全て負だった。送信を起点にすれば、完成後の利用では $\Delta_s$ が最大1.18年になる。\textbf{逐次建設した経路は、初回ではなく二回目以降に役立つ。}
+
+(i) を光速区間で使うには、信号が光速区間の場と高速区間の場の間で変換されなければならない。A では $\pi$ と通常の場の結合、B ではブレーンへの出入りがこれに当たり、どちらも未構成である。
+
+\begin{ex}[適用限界]
+(ii) は、設備を経路に沿って事前に配り、予定時刻に作動させる場合には成り立たない。作動点の位相速度を $3c$ とすると、$y=0.05$ で作動開始から1.18年の先着になる。ただし、配布の開始を起点に取り直すと $\Delta_0\le0$ に戻る。分散があり速度が周波数で変わる場合や、$n$ が場所で変わる場合も、$n$ を一定とした $f_*$ は使えない。
+\end{ex}
+
+\subsection{到達段階の判定}
+\begin{table}[htb]\centering\footnotesize
+\caption{各モデルの判定。先着の欄は \textcircled{\scriptsize 1}場の擾乱について。「可」は明記した仮定の下での成立を表す。}
+\begin{tabularx}{\linewidth}{lLLLL}\toprule
+モデル & 設備も背景もない初期状態 & 自然な背景・幾何 & 事前に建設(準備開始/送信から) & 到達段階で未導出のもの\\\midrule
+A 時間的勾配 & 不可(命題\ref{p:front}) & 可。1.18年 & 不可/可。ただし管の維持が困難 & \textcircled{\scriptsize 2}以降(通常物質との結合)\\
+A$'$ 空間的勾配 & 不可 & 可 & 不可/可。源は両端 & \textcircled{\scriptsize 2}以降\\
+A$''$ 物質も結合 & 不可 & 経路だけが特殊なら可 & 不可/可 & \textcircled{\scriptsize 3}は形式的に可。境界通過と安定性\\
+B 曲がったブレーン & 不可(命題\ref{p:brane}) & 可。3.63年 & 不可/可 & \textcircled{\scriptsize 2}以降(出入りの機構)\\
+C 反転符号の喉 & 大域的双曲なら不可 & 接合解で可。不安定 & 運搬すれば不可/可 & \textcircled{\scriptsize 3}以降(安定化)\\
+C$'$ 重力の変更 & 未判定 & 未判定(喉の源、接合) & 未判定 & 幾何の成立から\\
+\bottomrule\end{tabularx}\end{table}
+
+どの行でも、\textcircled{\scriptsize 4}人の生存通過と\textcircled{\scriptsize 5}文明の移送は未導出である。C の接合解では、静的な計量上の測地線として通常物質の通過を書けるが、不安定な時間内に通れることは示していない。
+
+\subsection{最初に変わるのは何か}
+\begin{table}[htb]\centering\footnotesize
+\caption{「地球で何を変えると、どの方程式を通じて、遠方の何が最初に変化するか」。}
+\begin{tabularx}{\linewidth}{lL}\toprule
+方式 & 答え\\\midrule
+A & 地球の源 $J$ を変えると、$K\ddot\pi-G\nabla^2\pi=J$ を通じて、遠方では $\pi$ の値が最初に変わる。背景がなければ先端は $c$ で進む。\\
+A$'$ & 地球側の電荷を変えると、$\nabla_\mu(P_X\nabla^\mu\phi)=J$ を通じて、遠方では $\phi$ の勾配の揺らぎが最初に変わる。\\
+A$''$ & 地球の $\phi$ の源を変えると、$\tilde g=g+B\,\pd\phi\,\pd\phi$ を通じて、遠方では通常物質が感じる光円錐の開きが最初に変わる。\\
+B & 地球のブレーン上の源を変えると、5次元の波動方程式を通じて、弦の先のブレーン上で外部空間の場の値が最初に変わる。\\
+C & 地球側の口に物質や光を入れると、喉の計量上の測地線・波動方程式を通じて、反対側の口から出る光が最初に変わる。\\
+C$'$ & 地球側の口で同じ操作をすると、$g$ 上の測地線方程式を通じて反対側の光が変わる。喉の接続条件が決まらないため、通過後は未定である。\\
+ワープ時空 & 船の周りの応力を変えると、Einstein 方程式を通じて計量が変わる。泡の前縁は $v>c$ で船の光円錐の外に出るため、船からは作れない\cite{alcubierre1994,krasnikov1998,everett1997}。\\
+境界結合 & 地球側の量子系と遠方側の量子系の結合 $h\,\mathcal O_R\mathcal O_L$ を入れると、量子応力 $\int T_{UU}dU<0$ を通じて、遠方側の地平面の位置が最初に変わる。結合自体が遠方に届いていることが前提である\cite{gao2017}。\\
+往路で準備 & 船が通過しながら計量を変えると、Einstein 方程式を通じて航路上の光円錐が船の後ろで広がる。早まるのは復路と往復時間で、初回の往路ではない\cite{krasnikov1998,everett1997}。\\
+\bottomrule\end{tabularx}\end{table}
+
+量子効果で支えた喉は、物質の要件という点で C より現実に近い。Maldacena と Milekhin の例では、人が通れる条件の下で、外から見た通過時間が数千年になる\cite{maldacena2021}。Maldacena らの4次元の例は、外部の空間を通る光より速くならず、因果律の破れも起こさない\cite{maldacena2018}。安定した通過可能性と外部光に対する先着は、別の要件である。
+
+\section{議論}
+\subsection{どの仮定が何を禁じているか}
+\begin{enumerate}
+\item 「初期状態がローレンツ不変な真空である」ことが、A と A$'$ の初回到達を禁じる。真空を $y_0\neq0$ に変えると、低エネルギー理論の速度を前線速度とみなせる限り可能になる。
+\item 「A と B が外部空間でも $D$ だけ離れている」ことが、B の初回到達を禁じる。ブレーンが初めから曲がっていれば可能になる。
+\item 「通常物質がヌルエネルギー条件を満たす」ことが、喉の存在を禁じる。外すと静的な喉は書けるが、安定性と形成は残る。
+\item 「時空が大域的に双曲である」ことが、喉を新しく作ることを禁じる。
+\end{enumerate}
+1と2は、いずれも自然が用意した背景への依存である。地球での技術だけでは置き換えられない。したがって、シナガワレイルの初回到達にとって最初の課題は、装置の建設ではなく、そのような背景や幾何が実在するかを観測で調べることになる。
+
+\subsection{限界}
+\begin{itemize}
+\item A は重力の逆反応を無視した古典論で、低エネルギー理論の特性速度を前線速度とみなした。標準的な紫外理論とは両立しない。
+\item B の幾何は手で与えたもので、安定性と4次元重力の再現を確かめていない。
+\item C の安定性は球対称な線形摂動だけを調べた。殻の安定性は調べていない。
+\item C$'$ の計算は1組のパラメータ(検算ではもう1組)と、静的球対称の縮約作用に限る。
+\item 三次元の数値相対論、量子論的な安定性、実験での検出可能性は扱っていない。
+\end{itemize}
+
+\subsection{次に行う一つの計算}
+棄却の対象は「反転符号の物質を使わず、ディスフォーマル写像で作った静的な喉は、源なしで両側をつなげる」という仮説である。$r_*$ を隠した解\cite{babichev2022}の作用で $\pi_N(r_0)$ を計算し、零でなければこの仮説は棄却される。棄却された場合は、写像を使わない理論に移り、$\ell\ge0$ の全ての摂動で $Y'>a$ と角度方向の安定条件を同時に調べる。
+
+\section{結論}
+既知の物理の仮定を一つずつ外し、10光年先への初回到達が可能になる条件を計算した。経路が自然に存在すれば、広い光円錐、余剰次元の弦、接合した喉のいずれでも、場の擾乱の先着を式の上で書ける。経路を地球から作る限り、A と B では初回の先着は起こらない。
+
+各モデルに一つずつ変更を加えると、一部の障害は消えた。しかし、空間的勾配は紫外理論との衝突を残し、物質結合は境界の問題を残し、重力の変更は喉での源か重力の符号反転を残した。超光速移動や通過可能な喉が実現できるとも、原理的に不可能だとも、本稿は結論しない。通常物質の輸送に至る経路は、まだ一つも導出できていない。
+
+\appendix
+\section{モデル A の補足}\label{ap:A}
+\paragraph{衝突するヌル波}
+左から $(\pd_t\phi,\pd_x\phi)=(\omega_0,-\omega_0)$、右から $(\omega_0,\omega_0)$ のヌル波が来て、重なり領域が $(v,0)$ になるとする。右側の境界の速さを $s$ とすると、$\phi$ の連続性から $v=\omega_0(1+s)$、保存則から $(1-2y)v=\omega_0(1+1/s)$ となる。両式から $s=1/(1-2y)$ を得る。$s<c_s$ なので、重なり領域の内側の信号は境界に追いつく。
+
+\paragraph{細い管の外側}
+線形の波動方程式の円柱対称な解で、表面 $r=a$ の値を $qt$ とする。$ct\gg a$ では近くの場が準静的になり、$\phi\simeq qt\,\ln(2ct/r)/\ln(2ct/a)$ と書ける。よって $|\pd_r\phi(a)|\simeq qt/[a\ln(2ct/a)]$ である。差分計算の値は $ct/a=300$ で54、この式は47で、対数の補正の範囲で合う。
+
+\paragraph{数値計算}
+保存形 $\pd_tu=\pd_xv$、$\pd_t(P_Xv)=\pd_x(P_Xu)$($u=\pd_x\phi$, $v=\pd_t\phi$)を、二次精度の有限体積法で解いた。$v$ は保存量から $K>0$ の枝で求め、$K\le0$ に達したら計算を止める。
+
+\section{モデル C$'$ の縮約作用}
+計量を $-N^2dt^2+A^2d\ell^2+c^2d\Omega^2$、$s=\phi'/A$ とすると、$\nabla^\mu\nabla_\nu\phi$ は対角で、成分は $N's/(NA)$、$s'/A$、$c's/(cA)$(二重)である。$F_4,F_5$ の項は、$t,\theta,\varphi$ の成分の二次・三次の基本対称式 $e_2,e_3$ により $4XF_4e_2$、$12XF_5e_3$ となる。理論関数は $X=y^2(-1+\sqrt2\,b_1y)$、$b_1=r_0/\lambda$ の媒介変数 $y$ で表した。喉の運動量は $\pi_N=\pd L/\pd N'-(\pd L/\pd N'')'$ である。弱形式の試験関数は $(1-\ell^2/M^2)^4$ とした。
+
+\section{再現方法}
+\texttt{WH02/README.md} に手順を示す。\texttt{code/run\_all.py} が全計算、図、検査を実行し、記録を \texttt{results/run\_log.txt} に残す。本文の数値は計算結果から自動で差し込んだ。
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,2835 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  a4paper]{ltjsarticle}
+\usepackage{xcolor}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \ifLuaTeX
+    \usepackage[haranoaji]{luatexja-preset}
+  \fi
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{caption}\captionsetup[table]{labelformat=empty}\captionsetup{font=small}
+\usepackage{etoolbox}\AtBeginEnvironment{longtable}{\footnotesize}
+\setkeys{Gin}{width=0.94\linewidth,height=0.45\textheight,keepaspectratio}
+\AtBeginDocument{\renewcommand{\figurename}{図}\renewcommand{\contentsname}{目次}}
+\usepackage{float}\floatplacement{figure}{H}
+\emergencystretch=3em
+\usepackage{needspace}\AtBeginEnvironment{longtable}{\needspace{7\baselineskip}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={多細胞型文明における自律性と接続性の統合理論},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{多細胞型文明における自律性と接続性の統合理論}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{生物学的組織構造に着想を得た分散型高度技術文明の数理モデルと恒星間拡張可能性}
+\author{}
+\date{作業稿 0.1(査読前) 2026年12月31日}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\section*{要旨}\label{ux8981ux65e8}
+\addcontentsline{toc}{section}{要旨}
+
+高度技術文明を複数の自律的な単位に分けることは、どのような条件で合理的か。本論文は、この単位を「文明細胞」と呼び、分割、自律性、接続性、維持コスト、障害時の機能を一つの枠組みで計算する。生物の組織構造は仮説を作るためだけに使い、結論の根拠にはしない。
+
+方法は二つのモデルからなる。静的モデルは、第000論文の混合整数計画 MVC-R1
+を分割数と輸送距離へ拡張し、一人当たり必要労働を維持コストとする。動的モデルは、日本の2014年産業連関表から作った8つの資源層を合成ネットワーク上で週ごとに計算し、接続構造、細胞数、障害を変えて機能維持率
+\(\Phi\)
+を比べる。仮説8件の判定基準は、2乱数の試行計算の後、本計算の前に固定した。
+
+モデルと仮定の範囲で、次の結果を得た。
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  一人当たりの維持コストを最小にする供給圏の人口は機能ごとに異なり、農業の約1.16百万人から研究開発の約90.9百万人まで約78倍の幅がある。すべての機能を同時に閉じる一つの最適な単位は存在しない。ただし一律の分割でも、分割数を最適に選べば費用の増加は1.6\%にとどまる。
+\item
+  分割は、独立な局所障害による全体喪失の確率を下げる(H1
+  支持)。過度な分割は維持コストを増やす(H2
+  支持)。複製を伴わない機能分化は、細胞数が少ないうちは危険を下げない。
+\item
+  \textbf{モジュール型が完全統合型と完全独立型の両方に勝つという仮説は、あらかじめ指定した4種類の障害では支持されなかった(H5)。}
+  広域災害と独立障害では統合型が、交易を通じて伝播する障害では独立型が勝った。
+\item
+  設備の更新能力には閾値があり、下回ると生産能力の余裕があっても長期の機能は失われる(H6
+  支持)。
+\item
+  障害率を変えたときの機能低下は、細胞数を増やしても急峻にならなかった。臨界現象(相転移)が存在する証拠は得られていない。
+\item
+  恒星間のように供給に数十年かかる場合、人口1,000万人規模では96\%の標本で全機能の自給が有利になるが、100万人規模では64\%にとどまる(H7
+  部分的に支持)。
+\end{enumerate}
+
+これらは実測の投入係数と、多数の仮定、合成ネットワークの組み合わせから得た条件つきの結果であり、特定の都市圏や人口を最適と示すものではない。最も結論を左右する仮定は、規模の経済が有限の生産規模で尽きるという仮定である。これを外すと最適供給圏は150〜1,300百万人へ拡大し、多くの機能で全球統合が有利になる。
+
+\section{序論}\label{ux5e8fux8ad6}
+
+\subsection{研究背景}\label{ux7814ux7a76ux80ccux666f}
+
+現代の産業文明は、部品、燃料、食料、知識を地球規模で交換して成り立つ。この接続は規模の経済と資源の補完をもたらす一方、離れた場所の障害を伝える経路にもなる。食料貿易の接続は増え、多くの国の自給率は低い(\citeproc{ref-L140}{Puma
+et al.
+2015})。東日本大震災では、被災企業の取引先を通じて被災地の外の生産も落ちた(\citeproc{ref-L039}{Carvalho
+et al. 2020})。
+
+第000論文(v0.1)は、一つの閉じた文明圏が成立する最小の人口、面積、エネルギーを調べた。そこで残った問いは、文明を複数の圏に分けたとき何が変わるかである。圏の数、圏どうしの接続、圏ごとの機能の分担は、第000論文のモデルには含まれない。
+
+\subsection{都市文明の脆弱性}\label{ux90fdux5e02ux6587ux660eux306eux8106ux5f31ux6027}
+
+脆弱性には性質の異なる三つがある。第一は\textbf{集中}で、代替のない拠点が止まると全体が止まる。第二は\textbf{連鎖}で、ある資源の不足が、それを投入とする生産を止める。第三は\textbf{伝播}で、障害そのものが接続を通って移る。分割は第一に効くが、第二と第三に効くかは接続の作り方で決まる。本論文はこの三つを別々の障害として与える(第10章)。
+
+\subsection{単一文明圏の限界}\label{ux5358ux4e00ux6587ux660eux570fux306eux9650ux754c}
+
+単一の圏には、すべての設備を一か所に集めて規模の経済を使い切れる利点がある。一方で、圏が広がるほど輸送距離が延びる。平均輸送距離は面積の平方根に比例するため、総人口が一定密度で増えると、一人当たりの輸送負担は人口の平方根に比例して増える。加えて、圏全体を襲う障害に対する予備を持たない。
+
+\subsection{分散型文明の必要性}\label{ux5206ux6563ux578bux6587ux660eux306eux5fc5ux8981ux6027}
+
+「分散すれば強くなる」という主張は自明ではない。分ければ設備は重複し、小さな圏は大きな設備を使い切れない。圏どうしを強く結べば互いに助け合えるが、障害も伝わる。分散の必要性は前提ではなく、計算の結果として判断する。グローバル統合の方が合理的という結果も、本論文では同じ重みで報告する。
+
+\subsection{本研究の問い}\label{ux672cux7814ux7a76ux306eux554fux3044}
+
+\begin{itemize}
+\tightlist
+\item
+  RQ1 文明を複数の単位に分けることは、どの条件で維持コストを下げるか。
+\item
+  RQ2 何を各単位で自給し、何を共有すると、障害時の機能が高くなるか。
+\item
+  RQ3 自律性と接続性は、一方を増やすと他方が減る関係か。
+\item
+  RQ4 最適な分割の規模は何で決まるか。
+\item
+  RQ5 長期の存続には、生産能力のほかに何が要るか。
+\item
+  RQ6 供給の届かない恒星間では、文明の最小構成はどう変わるか。
+\end{itemize}
+
+次の表は、本計算の前に固定した仮説と判定基準である。対立仮説、帰無仮説、必要なデータは付録Aに示す。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0473}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3784}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3784}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1959}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+仮説
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+内容
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+支持の条件
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+棄却の条件
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+H1 &
+文明の分散は、一定の条件下で局所的障害による文明全体の機能喪失リスクを低減する。
+& N=32 の確率が N=1
+より低く、差の95\%区間が0を含まない構造が1つ以上ある。 &
+すべての構造で差の95\%区間が0以上。 \\
+H2 &
+分散を過度に進めると、設備重複と規模の経済の喪失によって維持コストが増大する。
+&
+全機能を一律に分割したとき、最適数の16倍で必要労働が5\%以上増える標本が95\%以上。
+& 同じ標本の割合が50\%未満。 \\
+H3 &
+自律性と接続性の間には、単純なトレードオフでは表現できない関係が存在する。
+& 1年自律性≥0.9
+かつ接続容量が統合型の平常時必要量以上の設計が存在し、かつ接続の限界効果が自律性の水準で有意に異なる。
+& そのような設計が存在しない。 \\
+H4 &
+文明の最適分割規模は、エネルギー価格、輸送コスト、自動化率、資源分布、障害発生条件によって変化する。
+& 5条件すべてで最適分割数が1.5倍以上変わる。 &
+どの条件でも1.5倍未満。一部だけなら部分的支持とする。 \\
+H5 &
+適度なモジュール性を持つネットワークは、特定の障害条件下で完全接続型および完全分離型よりも高い機能維持能力を持つ。
+& D3, D8, D12, D13 のいずれかで、最悪時Φの差がどちらも95\%区間で正。 &
+4条件すべてで少なくとも一方の差の区間が0以下を含む。 \\
+H6 &
+文明の長期的な存続には、生産能力に加えて生産設備の再生産能力が必要である。
+&
+生産能力の余裕を最大にしても、更新能力が閾値を下回ると100年後のΦが0.5未満になる。
+& 余裕の範囲内で機能が維持される。 \\
+H7 &
+恒星間移住を想定した文明では、外部供給からの独立性の価値が高くなる。 &
+恒星間の最短所要時間(4.2光年を光速の1割で42年)が、人口100万人以上のすべての機能で
+L* を超える標本が95\%以上。 & 同じ割合が50\%未満。 \\
+H8 & 輸送可能な文明の最小構成は、定常状態の文明の最小構成と異なる。 &
+標本の95\%以上で、初期人口が定常の最小人口の半分未満または2倍超。 &
+同じ割合が50\%未満。 \\
+\end{longtable}
+}
+
+「支持」はこのモデルと仮定の範囲での判定を指し、現実の文明で実証されたことを意味しない。
+
+\subsection{本論文の貢献}\label{ux672cux8ad6ux6587ux306eux8ca2ux732e}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  閉鎖系の最小規模モデル MVC-R1
+  を、機能ごとの分割数を変数とするモデルへ拡張し、分割数1で元のモデルと一致することを示した(命題1)。
+\item
+  機能を複製しても費用が増えない条件と、最適供給圏が総人口によらない条件を示した(命題2)。
+\item
+  物質収支を満たす8層の動的モデルで、9種類の接続構造と14種類の条件を、人口、設備予算、輸送予算をそろえて比べた。
+\item
+  仮説と判定基準を先に固定し、支持されなかった仮説をそのまま報告した。
+\end{enumerate}
+
+次の点は\textbf{新規性を主張しない}。都市を細胞に見立てること(\citeproc{ref-L087}{Chang
+et al.
+2021})、接続に中間的な最適値があること(\citeproc{ref-L111}{Brummitt et
+al.
+2012})、モジュール性が擾乱を緩和しうること(\citeproc{ref-L125}{Gilarranz
+et al.
+2017})、分割の利益と規模の経済の均衡で管轄の数が決まること(\citeproc{ref-L133}{Alesina
+and Spolaore 1995})は、いずれも先行研究がある。
+
+\section{先行研究}\label{ux5148ux884cux7814ux7a76}
+
+本章で引用する文献は62件である。内訳は、本文の一部を読んだもの4件、抄録を読んだもの43件、書誌情報だけを確認したもの15件である。書誌だけの文献には†を付け、内容には立ち入らない。全文を通読した文献はまだなく、以下の比較は暫定である。
+
+\subsection{都市システム理論}\label{ux90fdux5e02ux30b7ux30b9ux30c6ux30e0ux7406ux8ad6}
+
+都市を物質とエネルギーの流れで捉える都市代謝の研究がある(\citeproc{ref-L001}{Wolman
+1965}; \citeproc{ref-L002}{Kennedy et al.
+2007})†。巨大都市27か所の比較(\citeproc{ref-L004}{Kennedy et al.
+2015})もこの系譜にある。都市の諸量は人口のべき乗で変わり(\citeproc{ref-L061}{Bettencourt
+et al.
+2007})、少数の原理からこの規則を導く理論もある(\citeproc{ref-L127}{Bettencourt
+2013})。規模が大きいほど一人当たりの生産が増えるなら、分割は不利になる。本モデルはこの効果を含まないため、分割に有利な方向へ偏っている可能性がある。多極都市圏(\citeproc{ref-L134}{Kloosterman
+and Musterd 2001})と多中心的な統治(\citeproc{ref-L135}{Ostrom et al.
+1961}; \citeproc{ref-L136}{Ostrom
+2010})の研究は、機能や公共財ごとに適切な範囲が異なるという見方を示しており、本論文の結果1に近い。
+
+\subsection{複雑系科学}\label{ux8907ux96d1ux7cfbux79d1ux5b66}
+
+階層的な系の構造を論じた Simon の論文(\citeproc{ref-L100}{Simon
+1991})†、要素の集まりが新しい性質を示すという Anderson
+の論文(\citeproc{ref-L099}{Anderson
+1972})†、大規模で複雑な系の安定性を問うた May
+の論文(\citeproc{ref-L123}{MAY
+1972})†が出発点となる。開いた系の理論(\citeproc{ref-L141}{Bertalanffy
+1950})†、サイバネティクス(\citeproc{ref-L142}{Wiener
+2019})†、必要多様性(\citeproc{ref-L143}{Ashby
+1991})†は、系の境界と制御を扱う古典である。無作為に結んだ遺伝子網の研究(\citeproc{ref-L098}{Kauffman
+1969})†と複雑ネットワークの総説(\citeproc{ref-L107}{Strogatz 2001};
+\citeproc{ref-L106}{Newman
+2003})†は、要素の結び方と全体の振る舞いの関係を主題とする。自律的な単位が入れ子になる組織の理論には
+Beer の生存可能システムモデル(\citeproc{ref-L144}{Beer
+1984})がある。想定した擾乱に強く設計した系は、想定外の擾乱に弱くなりうる(\citeproc{ref-L102}{Carlson
+and Doyle
+2000})。この知見は、本論文で最適化した構造(S9)を評価するときの注意点になる。
+
+\subsection{ネットワーク科学}\label{ux30cdux30c3ux30c8ux30efux30fcux30afux79d1ux5b66}
+
+スモールワールド網(\citeproc{ref-L104}{Watts and Strogatz
+1998})†、スケールフリー網(\citeproc{ref-L103}{Barabási and Albert
+1999})、モジュール性の測り方(\citeproc{ref-L105}{Newman
+2006})、多層ネットワークの定式化(\citeproc{ref-L108}{Kivela et al.
+2014})を使う。ランダムな故障と意図的な攻撃で壊れ方が異なること(\citeproc{ref-L034}{Albert
+et al. 2000})†、一般の次数分布での頑健性(\citeproc{ref-L036}{Callaway et
+al.
+2000})が知られている。相互に依存する網では、単独の網より高い接続がないと全体の連結が保てない(\citeproc{ref-L035}{Buldyrev
+et al. 2010})。
+
+モジュール性の効果は一方向ではない。微小な節足動物の実験ではモジュール型の生息地が擾乱を緩衝し(\citeproc{ref-L125}{Gilarranz
+et al.
+2017})、食物網では区画化が持続性を高めた(\citeproc{ref-L124}{Stouffer
+and Bascompte
+2011})。一方、モジュール構造は網を分断されやすくすることもある(\citeproc{ref-L114}{BAGROW
+et al. 2015})。Brummitt
+らは、二つの網を結ぶ確率に最適値があり、少なすぎても多すぎても大きな連鎖が増えることを示した(\citeproc{ref-L111}{Brummitt
+et al. 2012})。
+
+\subsection{システム生物学}\label{ux30b7ux30b9ux30c6ux30e0ux751fux7269ux5b66}
+
+生物側の参照点は、個体性の進化(\citeproc{ref-L083}{West et al. 2015};
+\citeproc{ref-L086}{Michod
+2007})、多細胞性の起源(\citeproc{ref-L085}{Grosberg and Strathmann
+2007})、代謝の規模則(\citeproc{ref-L089}{West et al.
+1997})、細胞の大きさ(\citeproc{ref-L091}{Marshall et al.
+2012})である。細胞の大きさを決める仕組みは生物でも解明されていない(\citeproc{ref-L091}{Marshall
+et al.
+2012})。最適な単位の大きさを生物から借りることはできない。モジュール性は、変化する目標(\citeproc{ref-L096}{Kashtan
+and Alon 2005})や接続費用(\citeproc{ref-L097}{Clune et al.
+2013})のもとで進化しうる。
+
+\subsection{分散システム工学}\label{ux5206ux6563ux30b7ux30b9ux30c6ux30e0ux5de5ux5b66}
+
+計算機科学では、通信が分断されたとき、一貫性と可用性を同時には保てない(\citeproc{ref-L146}{Gilbert
+and Lynch
+2002})。矛盾した情報を送る故障があると、合意には3分の2を超える正常な要素が要る(\citeproc{ref-L145}{Lamport
+et al. 1982})。複製による耐故障の設計法(\citeproc{ref-L147}{Schneider
+1990})と、多主体の合意の収束解析(\citeproc{ref-L148}{Olfati-Saber et al.
+2007})もある。これらの定理は情報を複製できることを前提とする。設備や燃料は複製に費用がかかるため、本論文はこれらを文明へ直接あてはめない。
+
+\subsection{産業連関分析}\label{ux7523ux696dux9023ux95a2ux5206ux6790}
+
+産業連関分析(\citeproc{ref-L007}{Leontief 1936};
+\citeproc{ref-L009}{Miller and Blair
+2009})†は、部門間の投入関係から必要な産出を求める。相互依存するインフラの機能低下を同じ形式で扱う研究(\citeproc{ref-L070}{Haimes
+and Jiang
+2001})と、災害後の回復を能力制約つきで追うモデル(\citeproc{ref-L038}{Hallegatte
+2008})がある。本論文の動的モデルは後者に近いが、短期の回復に加えて設備の更新と百年規模の持続を扱う。
+
+\subsection{レジリエンス研究}\label{ux30ecux30b8ux30eaux30a8ux30f3ux30b9ux7814ux7a76}
+
+Holling
+は、平衡からのずれに耐えて関係を保つ性質を、平衡へ戻る速さとしての安定性と区別した(\citeproc{ref-L041}{Holling
+1973})。本論文も、最悪時の機能、復旧時間、長期に残る機能を別々に測る。危機の際に複雑さを保てる国を選ぶ研究(\citeproc{ref-L071}{King
+and Jones
+2021})や、日照が減る災害で存続できる島を選ぶ研究(\citeproc{ref-L072}{Boyd
+and Wilson 2022})は、現実の国を対象に自立の条件を論じている。
+
+\subsection{先行研究との差異}\label{ux5148ux884cux7814ux7a76ux3068ux306eux5deeux7570}
+
+最も近い概念は、Chang らの super-cell
+都市である。彼らは都市と生物の15の形質を比べ、都市は多細胞生物よりも一つの真核細胞に近く、都市どうしは財と情報を交換すると論じた(\citeproc{ref-L087}{Chang
+et al.
+2021})。「文明細胞」はこの見方の延長にあり、都市を細胞とみる発想自体は新しくない。社会を超個体とみる議論(\citeproc{ref-L088}{Anonymous
+2002})†も古くからある。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1818}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1273}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1273}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1455}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1273}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1182}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1727}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+先行研究
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+目的
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+主な式・モデル
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+前提
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+結果
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+限界
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+本研究との差分
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Chang ら(\citeproc{ref-L087}{Chang et al. 2021}) &
+都市と生物の類似を測る & 15形質のクラスター分析 & 形質の選択 &
+都市は真核細胞に近い & 動的モデルではない &
+分割数、障害、更新を数理化 \\
+Brummitt ら(\citeproc{ref-L111}{Brummitt et al. 2012}) &
+網間の接続の最適値 & 砂山モデル、分枝過程 & 負荷が閾値を超えると崩れる &
+中間に最適値 & 物資の収支はない & 物資と設備の収支を含む \\
+Buldyrev ら(\citeproc{ref-L035}{Buldyrev et al. 2010}) &
+相互依存網の頑健性 & 相互連結巨大成分 & 1対1の依存、二値の機能 &
+臨界次数が上がる & 備蓄と量的不足がない & 充足率と備蓄を扱う \\
+Motter と Lai(\citeproc{ref-L109}{Motter and Lai 2002}) & 過負荷の連鎖 &
+容量 \((1+\alpha)L\) & 最短路の負荷 & 高負荷点1つで大域的連鎖 &
+修復がない & 物資不足の伝播と修復 \\
+Alesina と Spolaore(\citeproc{ref-L133}{Alesina and Spolaore 1995}) &
+国の数を決める要因 & 政治経済の均衡 & 規模の経済と選好の多様性 &
+両者の均衡で決まる & 物的生産はない & 機能別の供給圏を実係数で計算 \\
+Krugman(\citeproc{ref-L128}{Krugman 1991}) & 産業の集積と分散 &
+2地域の一般均衡 & 収穫逓増と輸送費 & 輸送費と規模で分岐 & 2地域 &
+総人口を固定した多地域の費用計算 \\
+\end{longtable}
+}
+
+2026年12月31日に ``civilization cell''、``multicellular
+civilization''、``civilization seed''
+を検索した範囲では、本論文と同じ意味で使う学術文献は見つからなかった。検索は一度だけであり、存在しないことの証明にはならない。
+
+\section{多細胞型文明の定義}\label{ux591aux7d30ux80deux578bux6587ux660eux306eux5b9aux7fa9}
+
+\subsection{文明細胞}\label{ux6587ux660eux7d30ux80de}
+
+\textbf{定義1(文明細胞)}
+地理的な領域、人口、設備、備蓄、知識をもち、次の12機能のそれぞれについて、域内で満たす割合と外部に頼る割合が定まる単位を文明細胞と呼ぶ。12機能は、人口再生産、エネルギー、水、食料、資源取得、工業生産、生産設備の更新、医療、教育、情報・知識、再資源化、意思決定である。
+
+細胞は完全自給である必要はない。自給の程度は第4章の自律性で連続的に測る。「細胞かどうか」を二択で決めないのは、第11章で示すとおり、機能ごとに適切な範囲が異なるからである。
+
+境界には、地理、経済、政治、エネルギー、情報の5種類がある。これらは一致しない。電力網の範囲、通貨圏、行政区域、水系を考えれば、食い違うのが普通である。本モデルは\textbf{地理的境界}だけで細胞を定義し、残りの境界は層ごとの接続として表す。政治的境界の効果は扱わない。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={文明細胞の内部構造}]{figures/fig03_cell.pdf}}
+\caption{文明細胞の内部構造}
+\end{figure}
+
+\subsection{文明細胞・組織・器官・文明体の階層}\label{ux6587ux660eux7d30ux80deux7d44ux7e54ux5668ux5b98ux6587ux660eux4f53ux306eux968eux5c64}
+
+次の表に7段階の作業仮説を示す。空間と時間の目安は仮定(根拠区分C)である。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0805}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0805}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.1264}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.1034}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0805}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0920}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0920}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0805}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0805}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0920}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 20\tabcolsep) * \real{0.0920}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+単位
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+内部状態
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+入出力
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+内部制御
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+外部接続
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+自律性の目安
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+時間
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+空間
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+障害の影響
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+上位への寄与
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0 & 設備 & 稼働、劣化 & 原料→製品 & 制御装置 & 配管、道路 & 分〜日 &
+秒〜年 & 〜1 km & 単一工程 & 生産 \\
+1 & 自治セル & 住民、住宅 & 水、電力、食料 & 自治 & 配電、上下水 & 日 &
+日〜年 & 1〜5 km & 近隣 & 労働、消費 \\
+2 & 生活圏 & 医療、食料加工 & 食料、燃料 & 行政 & 幹線 & 週〜月 &
+月〜10年 & 10〜50 km & 都市 & 技能 \\
+3 & 文明細胞 & 産業、備蓄、設備 & 資源、専門品 & 配分規則 & 交易、知識 &
+月〜年 & 年〜100年 & 50〜300 km & 地域 & 専門品 \\
+4 & 文明組織 & 細胞間の分業 & 域外資源 & 相互協定 & 長距離輸送 &
+年〜10年 & 10〜100年 & 〜1,000 km & 複数地域 & 設備更新 \\
+5 & 文明器官 & 特定機能の拠点群 & 全細胞へ供給 & 専門組織 & 全域 &
+単独では低い & 10〜100年 & 分散 & 全体の一機能 & 半導体、研究 \\
+6 & 文明体 & 全体 & 太陽光、排熱 & 統治の集合 & 天体間 & 全機能 &
+100年〜 & 惑星 & 文明 & ― \\
+\end{longtable}
+}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={文明の階層(作業仮説)}]{figures/fig02_hierarchy.pdf}}
+\caption{文明の階層(作業仮説)}
+\end{figure}
+
+この階層には弱点がある。Level 4(地域でまとまる組織)と Level
+5(機能でまとまる器官)は入れ子にならず、同じ細胞が両方に属する。木構造の階層よりも、機能ごとの層を重ねた多層ネットワークの方が正確である。以後の計算で使うのは
+Level 3 の細胞、Level 4 にあたるモジュール、Level 5
+にあたる専門細胞だけで、7段階が必要だという証拠は得ていない。
+
+\subsection{生物と文明の対応関係}\label{ux751fux7269ux3068ux6587ux660eux306eux5bfeux5fdcux95a2ux4fc2}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={生物の機能と文明の機能の対応}]{figures/fig01_bio_mapping.pdf}}
+\caption{生物の機能と文明の機能の対応}
+\end{figure}
+
+図3では対応を三つに分けた。\textbf{生物学的類似}は見た目や役割が似ているだけのもの、\textbf{数学的同型}は同じ形の式に従うもの、\textbf{工学的有効性}はその仕組みを文明に入れると計算上の利益があるものである。類似から有効性は導けない。たとえば細胞膜にならって接続を遮断すれば障害の伝播は弱まるが、同時に必要な物資も止まる。
+
+\subsection{生物学的モデルの適用範囲}\label{ux751fux7269ux5b66ux7684ux30e2ux30c7ux30ebux306eux9069ux7528ux7bc4ux56f2}
+
+文明が生物と異なる点は、結果に影響する。
+
+\begin{itemize}
+\tightlist
+\item
+  多細胞生物の細胞は遺伝的にほぼ同一で、利害の対立が抑えられている(\citeproc{ref-L085}{Grosberg
+  and Strathmann
+  2007})。文明細胞どうしの協力は保証されない。本モデルは配分規則への協力を\textbf{仮定}しており、導いていない。
+\item
+  生物の知識(遺伝情報)は分裂のたびに写される。文明の知識は離れた細胞へも写せるが、使うには技能を持つ人が要る。
+\item
+  細胞は個体のために死ぬことがある。人の暮らす細胞に同じ論理を適用してはならない。本論文は「停止した人口」を常に損失として数える。
+\item
+  生物の構造は選択の結果であり、設計の最適解とは限らない。
+\end{itemize}
+
+\subsection{本研究で採用する定義}\label{ux672cux7814ux7a76ux3067ux63a1ux7528ux3059ux308bux5b9aux7fa9}
+
+\textbf{定義2(多細胞型文明)} 総人口 \(\Pi\) を \(N\)
+個の細胞に分け、各細胞が域内生産比率 \(s\)
+で共通の機能を持ち、残りを専門細胞に集約し、細胞間を容量のある接続で結んだ文明を、多細胞型文明
+\(\mathcal C(N,s,G)\) とする。\(G\) は接続構造である。
+
+この定義は極端な場合を含む。\(N=1\) は単一文明圏、\(s=0\)
+で全細胞を互いに結べば全球完全統合、\(s=1\)
+で接続をなくせば完全独立になる。多細胞型は両者の間の全域を指し、それが最良だとは定義しない。
+
+\section{自律性と接続性}\label{ux81eaux5f8bux6027ux3068ux63a5ux7d9aux6027}
+
+\subsection{自律性の定義}\label{ux81eaux5f8bux6027ux306eux5b9aux7fa9}
+
+\textbf{知りたいこと。}
+外部との接続をすべて失ったとき、ある機能をどれだけの期間、どの水準で保てるか。\textbf{なぜ問題か。}
+自給率(平常時の生産÷消費)は備蓄と設備の劣化を含まず、期間によって答えが変わることを表せない。
+
+\textbf{定義3(自律性)} 時刻0に全接続を失った細胞 \(i\) の機能 \(k\)
+について、
+\[A(i,k,T)=\min_{0\le t\le T}\ \min\!\left(1,\ \frac{S_{\rm iso}(i,k,t)}{D(i,k,t)}\right),\qquad D(i,k,t)>0 \tag{4.1}\]
+\(S_{\rm iso}\) は孤立時に供給できる量、\(D\)
+は必要量で、単位は同じである。
+
+\textbf{意味。} \(A=1\) は期間中ずっと足りること、\(A=0.3\)
+は最悪の時点で必要量の3割しか得られないことを表す。期間内の最小値なので、\(A\)
+は \(T\)
+について増えない。\textbf{需要が0の機能}は「該当なし」とし、1とは数えない。必要としない機能を自律的とみなすと、機能を捨てた細胞ほど自律的になってしまうからである。
+
+\textbf{命題4(一定条件での閉形式)} 供給 \(p\)、需要 \(d\) が一定で備蓄が
+\(B\) のとき、
+\[A(T)=\begin{cases}1 & p\ge d\ \text{または}\ T\le B/(d-p)\\ p/d & \text{それ以外}\end{cases} \tag{4.2}\]
+\textbf{証明。} 不足 \(d-p\) を備蓄で埋めると、備蓄は \(B/(d-p)\)
+で尽きる。それまでは全需要を満たし、以後は \(p\)
+だけが供給される。\(\square\)
+
+この式から、備蓄は\textbf{期間}を延ばし、域内生産は尽きた後の\textbf{水準}を決めることが分かる。役割が違うため互いに代わりにならない。\textbf{成り立たない場合。}
+設備が劣化して \(p\)
+が下がるときや、ある資源の不足が別の生産を止めるときは、閉形式は使えず、第6章の動的モデルで計算する。
+
+\subsection{接続性の定義}\label{ux63a5ux7d9aux6027ux306eux5b9aux7fa9}
+
+接続性は一つの数にまとめず、8つの側面を測る。物資の交換量、外部依存率、取引相手の多様性(取引割合の二乗和の逆数)、独立経路の数、輸送容量、平均リンク長、接続の維持量(総延長)、代数的連結度
+\(\lambda_2\) である。
+
+まとめない理由は、互いに逆の動きをするからである。次の表で、完全統合型
+S0 は経路の数で最大だが、自律性は最も低い。ハブ型 S1
+は辺が少なく維持しやすいが、中心が止まれば分断される。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1884}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1014}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1014}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1159}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1159}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1739}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1014}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1014}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+構造
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+辺の数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+平均次数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\lambda_2\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+モジュール性
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+平均リンク長 {[}km{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+独立経路数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+1年自律性
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S0 全球完全統合 & 496 & 31.0 & 32.00 & -0.02 & 990 & 31.0 & 0.26 \\
+S1 中央集権ハブ & 31 & 1.9 & 1.00 & -0.18 & 739 & 1.0 & 0.80 \\
+S2 分散(ランダム幾何) & 65 & 4.1 & 0.39 & 0.26 & 584 & 1.0 & 0.80 \\
+S3 格子 & 52 & 3.2 & 0.23 & 0.53 & 332 & 2.0 & 0.80 \\
+S4 スモールワールド & 52 & 3.2 & 0.26 & 0.47 & 400 & 1.4 & 0.80 \\
+S5 スケールフリー & 60 & 3.8 & 0.72 & -0.02 & 968 & 1.9 & 0.80 \\
+S6 階層 & 31 & 1.9 & 0.11 & 0.64 & 454 & 1.0 & 0.80 \\
+S7 モジュール & 82 & 5.1 & 0.17 & 0.70 & 430 & 2.0 & 0.80 \\
+S8 完全独立 & 0 & 0.0 & 0.00 & 0.00 & 0 & 0.0 & 1.00 \\
+\end{longtable}
+}
+
+輸送と通信の\textbf{遅延}は、地球規模の物資輸送でも1週から数週で、本モデルの刻み(1週)と同程度である。このため動的計算には入れず、遅延が支配的になる恒星間の場合だけを第12章で別に解く。
+
+\subsection{局所性と全球性}\label{ux5c40ux6240ux6027ux3068ux5168ux7403ux6027}
+
+機能は、近くで閉じるほうがよいものと、広く共有するほうがよいものに分かれる。境目を決めるのは輸送費と規模の経済の比で、その計算は第11章で行う。知識は例外で、複製の費用が小さいため、物資とは別に扱う。
+
+\subsection{機能分化と冗長性}\label{ux6a5fux80fdux5206ux5316ux3068ux5197ux9577ux6027}
+
+機能分化は、少数の専門細胞に生産を集めて規模の経済を使うことをいう。冗長性は、同じ機能を複数の細胞が持つことをいう。両者は同じ設備予算を取り合う。域内生産比率
+\(s\) はこの配分を表す変数で、\(s=0\) は完全な分化、\(s=1\)
+は全細胞での複製である。
+
+\subsection{自律性と接続性の統合指標}\label{ux81eaux5f8bux6027ux3068ux63a5ux7d9aux6027ux306eux7d71ux5408ux6307ux6a19}
+
+自律性と接続性を掛けたり足したりした単一指標は採用しない。結果を先に決める重みを持ち込むからである。代わりに両者を\textbf{設計変数の結果}として並べ、障害時の機能
+\(\Phi\) を縦軸とする(図4)。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={設計標本の自律性と接続性}]{figures/fig05_quadrant.pdf}}
+\caption{設計標本の自律性と接続性}
+\end{figure}
+
+図4の右上には、高い自律性と十分な輸送容量をあわせ持つ設計が多数ある。輸送網を持つことは、自給能力を捨てることを意味しない。両者が対立するのは、設備予算と輸送予算が固定され、かつ輸送網を専門化のために使うときである。食料の自給を貿易の反対語とみなさない見方(\citeproc{ref-L139}{Clapp
+2017})とも整合する。
+
+\section{文明の代謝と恒常性}\label{ux6587ux660eux306eux4ee3ux8b1dux3068ux6052ux5e38ux6027}
+
+\subsection{物質収支}\label{ux7269ux8ceaux53ceux652f}
+
+\textbf{知りたいこと。}
+細胞の中の物資が、いつ、何の不足で足りなくなるか。\textbf{現象。}
+物資は生産、消費、輸送、廃棄のどれかでしか増減しない。この保存則を細胞
+\(i\)、資源 \(k\)、週 \(t\) について書く。
+\[S_{ik}(t{+}1)=S_{ik}+P_{ik}-\sum_{l}a_{kl}P_{il}-c_kn_i\,r_{ik}-b_kI_i\,r_{ik}+\sum_j\bigl[(1-\ell_{ji,k})F_{ji,k}-F_{ij,k}\bigr]-L_{ik} \tag{5.1}\]
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2157}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4706}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3137}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+記号
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+意味
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+単位
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(S_{ik}\) & 在庫 & 十億ドル \\
+\(P_{ik}\) & 生産 & 十億ドル/週 \\
+\(a_{kl}\) & 資源 \(l\) を1単位作るのに要る \(k\)(投入係数) & ― \\
+\(c_k,\ n_i\) & 一人当たり最終消費、人口 & 十億ドル/週/百万人、百万人 \\
+\(b_k,\ I_i\) & 投資の構成、設備投資 & ―、十億ドル/週 \\
+\(r_{ik}\) & 充足率(0〜1) & ― \\
+\(F_{ji,k},\ \ell\) & \(j\) から \(i\) への輸送、途中の損失率 &
+十億ドル/週、― \\
+\(L_{ik}\) & 貯蔵の上限を超えた分 & 十億ドル/週 \\
+\end{longtable}
+}
+
+\textbf{仮定。}
+量は2014年価格の金額で測った実質量とする。層の中の品目の違いは無視する。\textbf{各項の意味。}
+右辺は順に、手持ち、生産、生産のための投入、生活のための消費、設備のための投資、輸入と輸出、溢れである。
+
+\textbf{再資源化の項がない理由。} 産業連関表では、再生材の購入は投入係数
+\(a_{kl}\)
+に含まれる。独立の項を加えると二重に数えるため、入れていない。この結果、再資源化率を独立に動かす分析はできない(限界)。
+
+\textbf{確認。}
+全層の合計で両辺の差は在庫の3e-16倍以下である(EXP-112)。\textbf{成り立たない場合。}
+知識と情報は写しても元が減らないため、この式に従わない。
+
+\subsection{エネルギー収支}\label{ux30a8ux30cdux30ebux30aeux30fcux53ceux652f}
+
+電力と燃料は式(5.1)の二つの層として扱う。発電所の燃料、輸送の損失、産業の電力需要は投入係数に現れる。金額で測るため、エネルギー保存則そのものを課してはいない。物理量(GW)の収支は第000論文の
+MVC-R1 が扱い、静的モデル(第6章)がそれを引き継ぐ。
+
+\subsection{人口と設備の再生産}\label{ux4ebaux53e3ux3068ux8a2dux5099ux306eux518dux751fux7523}
+
+設備は年に \(\delta=0.073\)
+の割合で失われ、投資で補う。投資財は設備・建設の層が作り、その層自身も設備を要する。人口は年齢構造を持たず、長期の自律性を測るときだけ、出生率が人口置換水準を下回る場合の減少を
+\(({\rm TFR}/2.07)^{T/30}\) で近似する。
+
+\subsection{知識と情報の代謝}\label{ux77e5ux8b58ux3068ux60c5ux5831ux306eux4ee3ux8b1d}
+
+知識 \(H\)
+は、研究と教育に携わる人が一定数を下回ると、世代交代で失われると仮定する。必要な人数は仮定(根拠区分C)である。集団が小さくなると技能が失われうるという文化進化の議論(\citeproc{ref-L062}{Henrich
+2004})を背景とするが、近代産業の知識について較正した値はない。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={細胞内の資源循環}]{figures/fig06_metabolism.pdf}}
+\caption{細胞内の資源循環}
+\end{figure}
+
+\subsection{文明の恒常性}\label{ux6587ux660eux306eux6052ux5e38ux6027}
+
+生物の恒常性に似た働きは、モデルでは三つの仕組みで生じる。備蓄が短期の変動を吸収し、稼働率の調整が中期の不足を埋め、投資が長期の損耗を直す。図6に状態の移り方を示す。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={状態遷移の概念図}]{figures/fig07_states.pdf}}
+\caption{状態遷移の概念図}
+\end{figure}
+
+恒常性には限界がある。投資財を作る設備そのものが失われると、直す力も失われる。この条件を第8章で導く。
+
+\section{多層ネットワークモデル}\label{ux591aux5c64ux30cdux30c3ux30c8ux30efux30fcux30afux30e2ux30c7ux30eb}
+
+\subsection{文明細胞の動的状態}\label{ux6587ux660eux7d30ux80deux306eux52d5ux7684ux72b6ux614b}
+
+細胞 \(i\) の状態は、8層の在庫 \(S_{ik}\) と設備の健全度
+\(h_{ik}\in[0,1]\)
+である。8層は電力、燃料、水、食料、鉱物・金属、工業製品、設備・建設、サービスで、日本の2014年表の56部門(\citeproc{ref-D001}{Groningen
+Growth and Development Centre 2016})を集約した。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={多層ネットワーク(合成配置)}]{figures/fig04_multilayer.pdf}}
+\caption{多層ネットワーク(合成配置)}
+\end{figure}
+
+研究計画では人間、情報、知識の網も層として扱う予定だったが、流れの実測値がなく、式(5.1)の保存則にも従わない。本版では\textbf{計算に含めず}、長期の自律性を評価するときに、知識の維持と人口の再生産をネットワークを使わない式で加えた。人の移動と医療を除いた結果である点に注意が要る。
+
+\subsection{細胞間の接続}\label{ux7d30ux80deux9593ux306eux63a5ux7d9a}
+
+細胞を面積の等しい準格子に置き、接続構造 \(G\)
+を与える。領域の一辺は約1,950 km である。総人口 \(\Pi=1,000\)
+百万人と密度264人/km²から決まり、特定の地域を表さない。辺の容量は平常時の設計流に比例させ、容量×距離の総和(輸送予算)を全構造で等しくする。
+
+比べる構造は S0 全球完全統合、S1 ハブ、S2 分散、S3 格子、S4
+スモールワールド、S5 スケールフリー、S6 階層、S7 モジュール、S8
+完全独立、S9 最適化の10種である。S8b は、S8
+で余った輸送予算を備蓄に回し、備蓄を2倍にした変種である。S9 は S7
+から辺を付け替える山登り法で作り、訓練と評価に別の乱数を使った。最適である保証はない。
+
+\subsection{多資源フロー}\label{ux591aux8cc7ux6e90ux30d5ux30edux30fc}
+
+\textbf{何を計算するか。}
+どの細胞からどの細胞へ、どれだけ運ぶか。\textbf{仮定。}
+つながった細胞どうしは「手持ち÷必要量」をそろえるように融通する。市場価格や対立は扱わない。必要な移動量
+\(q_i\) から、距離を抵抗とする最小二乗流を求める。
+\[F=W B\,(B^{\!\top}WB)^{+}q,\qquad W=\mathrm{diag}(1/d_e),\qquad |F_e|\le U_e \tag{6.1}\]
+\(B\) は接続行列(辺×細胞)、\(d_e\) は距離、\(U_e\) は容量、\(^{+}\)
+は擬似逆行列である。\textbf{導出。} 保存則 \(B^{\!\top}F=q\) のもとで
+\(\sum_e d_eF_e^2\) を最小にする条件から得る(付録B)。\textbf{意味。}
+近い経路ほど多く流れ、並行する経路に分散する。\textbf{限界。}
+容量を超えた分は切り捨て、別の経路へ回し直さない。最大流を求める方法より、輸送の能力を低く見積もる。
+
+\subsection{障害伝播}\label{ux969cux5bb3ux4f1dux64ad}
+
+不足は三つの経路で広がる。第一に、投入係数が \(\tau=0.02\)
+以上の資源を不可欠とし、その充足率の最小値で生産を縛る。
+\[P_{il}=\hat P_{il}\min_{k:\,a_{kl}\ge\tau} r_{ik} \tag{6.2}\]
+第二に、不足した細胞への融通を通じて、他の細胞の備蓄が減る。第三に、障害
+D13
+では、取引量に比例する確率で障害そのものが移る。停止する期間は8週、生産の低下は7割と仮定した。
+
+\(\tau\)
+は結果を左右する。代替のきく投入まで不可欠とみなすと連鎖は過大になる。中心値と範囲は仮定であり、感度を第10章に示す。
+
+\subsection{復旧過程}\label{ux5fa9ux65e7ux904eux7a0b}
+
+投資は、除却の補填と、失われた設備の復旧(年率0.5)に向ける。投資財が足りなければ復旧は遅れる。復旧時間は、障害後の最低点から平常値の95\%へ戻るまでの週数とする。
+
+\section{統合数理モデル}\label{ux7d71ux5408ux6570ux7406ux30e2ux30c7ux30eb}
+
+\subsection{目的関数}\label{ux76eeux7684ux95a2ux6570}
+
+\textbf{維持コスト。}
+静的モデルの目的は一人当たり必要労働である。総人口を固定し、部門 \(s\)
+を \(m_s\) か所で生産する。
+\[C(\mathbf m)=\min_{x,\bar x,\dots}\ \frac{1}{\Pi}\Bigl(\sum_s l_s\bigl[(1-\sigma)x_s+\sigma \tfrac{\bar x_s}{1+r}\bigr]+L_E+L_R\Bigr) \tag{7.1}\]
+制約は MVC-R1(第000論文 6章)と同じで、係数を次のように置き換える。
+\[\bar x_s\ \ge\ m_s\,\kappa M_s,\qquad a_{{\rm tr},s}(m_s)=a_{{\rm tr},s}\,\frac{g\sqrt{\Pi/(\rho\,m_s)}}{d_0} \tag{7.2}\]
+左は、各拠点が最小規模 \(\kappa M_s\)
+以上でなければならないことを表す。右は、拠点を増やすほど平均輸送距離が短くなり、運輸の投入が減ることを表す。\(g=0.38\)
+は正六角形の圏の中心までの平均距離の係数、\(d_0=100\) km
+は基準の距離(仮定)である。
+
+\textbf{命題1(整合性)} すべての \(m_s=1\)
+で輸送の補正をしなければ、式(7.1)の制約は MVC-R1
+と同一である。したがって MVC-R1
+の最小人口では、必要労働が供給可能な労働と等しくなる。計算での差は1e-14である(EXP-112)。
+
+\textbf{命題2(複製が無償になる条件)} 輸送を除くと、機能 \(s\)
+の拠点数を増やしても、1拠点当たりの供給人口が
+\[P_s=\kappa M_s/\xi_s \tag{7.3}\]
+以上である限り費用は増えない。\(\xi_s\)
+は規模の制約がないときの一人当たり産出である。 \textbf{証明。}
+\(\Pi/m_s\ge P_s\) なら \(m_s\kappa M_s\le\Pi\xi_s\)
+で、規模の制約は、もともと必要な能力の範囲で満たされる。費用を変える制約が加わらない。\(\square\)
+
+\textbf{系(最適供給圏は総人口によらない)} 輸送費は供給圏 \(\Pi/m_s\)
+が小さいほど下がるので、輸送費が正なら、供給圏は \(P_s\)
+まで縮めるほうがよい。それより小さくすると規模の制約が効き始める。境目
+\(P_s\) は \(\Pi\) を含まない。
+
+\textbf{この系が成り立たない場合。}
+式(7.3)は、最小規模に達すると規模の経済が尽きることを前提とする。費用が能力の
+\(a\) 乗(\(a<1\))で増え続けるなら、最適供給圏は
+\[P_s^\ast=\left[\frac{2(1-a)\,l_s\,P_s^{\,1-a}\,d_0\sqrt{\rho}}{g\,a_{{\rm tr},s}l_{\rm tr}}\right]^{1/(3/2-a)} \tag{7.4}\]
+となる(付録B)。やはり \(\Pi\)
+によらないが、値は大きくなる。二つの前提の差は第11章で数値にする。
+
+\subsection{制約条件}\label{ux5236ux7d04ux6761ux4ef6}
+
+比較の公平のため、次の三つを全構造で等しくする。総人口、設備予算(規模の経済を使い切った場合の1.3倍)、輸送予算である。小さな拠点の設備費は能力の0.7乗に従うと仮定するので、同じ予算で得られる能力は、分割するほど減る。
+
+\subsection{文明機能維持率}\label{ux6587ux660eux6a5fux80fdux7dadux6301ux7387}
+
+細胞 \(i\) の層 \(k\) の充足率を \(r_{ik}\)、人口の割合を \(w_i\) とし、
+\[\Phi(t)=\sum_i w_i\sum_k \omega_k\, r_{ik}(t),\qquad \sum_k\omega_k=1 \tag{7.5}\]
+とする。主な計算では全層の重みを等しくした(\(\omega_k=1/8\))。重みに客観的な根拠はないため、支出に比例した重みと、電力・水・食料だけの重みでも計算し、結論が変わる箇所を明記する。平均は一部の崩壊を隠すので、最小の層、幾何平均、必需が満たされた人口、停止した人口、復旧時間も併記する。
+
+\textbf{この指標の欠点。} 等加重の \(\Phi\)
+は、文明が崩壊しても0にならない。鉱物を使う産業が先に止まると、鉱物は在庫に残り「足りている」と数えられるためである。全生産能力を0にした検査では、鉱物の層だけが1のまま残り、\(\Phi\)
+は約1/8で止まった。鉱物の支出は0.3\%にすぎないため、支出加重ではこの影響は小さい。一方、支出加重ではサービスが83\%を占め、物資の不足が見えにくい。
+
+\subsection{最適分割問題}\label{ux6700ux9069ux5206ux5272ux554fux984c}
+
+\[\min_{N,s,G,\,\text{予算}}\ \bigl(\text{費用},\ -\Phi_{\text{障害時}},\ -A(1\text{年})\bigr) \tag{7.6}\]
+三つの目的を足し合わせず、どれか一つを良くすると他のどれかが悪くなる設計(非劣解)を求める。分割を有利にする項は目的に入れない。
+
+\subsection{接続構造の最適化}\label{ux63a5ux7d9aux69cbux9020ux306eux6700ux9069ux5316}
+
+構造 \(G\) の候補は離散的で、組み合わせは膨大である。9種の型を比べ、S9
+だけは局所探索で改善した。S9
+が他の型を大きく上回らないことは、型の選び方が結果を決めていないことの弱い証拠になるが、より良い構造がないことの証明ではない。
+
+\subsection{動的進化方程式}\label{ux52d5ux7684ux9032ux5316ux65b9ux7a0bux5f0f}
+
+状態の更新は、式(5.1)、(6.1)、(6.2)と、設備の式
+\[h_{ik}(t{+}1)=h_{ik}+\frac{I_{ik}}{K_{ik}}-\frac{\delta}{52}\,h_{ik} \tag{7.7}\]
+からなる。\(K_{ik}\)
+は設備の価値である。計算の順序は、障害の適用、投資の決定、生産計画、輸送、利用と生産、設備の更新である。擬似コードを付録Dに示す。
+
+\section{安定性と臨界現象}\label{ux5b89ux5b9aux6027ux3068ux81e8ux754cux73feux8c61}
+
+本章では、\textbf{証明したこと}と\textbf{数値で観察したこと}を分けて書く。8層モデルは不連続な最小値の演算を含むため、その全体の安定性は証明していない。
+
+\subsection{文明の平衡点}\label{ux6587ux660eux306eux5e73ux8861ux70b9}
+
+設備の更新だけを取り出した縮約モデルを考える。\textbf{知りたいこと。}
+更新能力がどこまで下がると、文明は設備を保てなくなるか。健全な設備の割合を
+\(h\)、能力の余裕を \(m\)、更新能力を \(\eta\)(1が正常)とする。
+\[\frac{dh}{dt}=\min\{1,(1+m)h\}\;\eta\,[\delta+\rho(1-h)]-\delta h \tag{8.1}\]
+第1項は投資で、需要(除却の補填と復旧)に更新能力を掛け、設備が不足すれば比例して減る。第2項は除却である。
+
+\textbf{命題5(更新能力の閾値)} \(\eta\le1\) とし、
+\[\eta_c=\frac{\delta}{(1+m)(\delta+\rho)} \tag{8.2}\]
+とおく。\(\eta<\eta_c\) なら平衡点は \(h=0\)
+だけで、設備は失われる。\(\eta>\eta_c\) なら \(h=0\)
+は不安定になり、正の安定な平衡点が一つ現れる。
+
+\textbf{証明の要点。} \(h\) が小さいとき右辺は
+\([(1+m)\eta(\delta+\rho(1-h))-\delta]h\) となる。括弧の中は \(h\)
+について減少し、\(h\to0\) での符号が \(\eta-\eta_c\)
+の符号と一致する。不足のない領域でも右辺は \(h\)
+の減少関数なので、正の零点は高々一つである。詳細は付録Bに示す。\(\square\)
+
+0.5/年という復旧率(仮定)では、余裕10\%、30\%、80\%で \(\eta_c\)
+は0.116、0.098、0.071となる。\textbf{余裕を増やしても閾値は0にならない。}
+更新能力がなければ、どれほど余裕があっても設備は失われる。
+
+\subsection{固有値解析}\label{ux56faux6709ux5024ux89e3ux6790}
+
+平衡点での線形化の固有値は、不足のない領域で \(-(\delta+\eta\rho)\)
+である。閾値に近づくと固有値は0に近づき、回復にかかる時間が延びる。閾値から離れた範囲で、解析解と数値積分の差は0.0033以下だった。閾値の近くでは収束が遅く、有限時間の積分では差が残る。
+
+\subsection{縮約モデルと8層モデルの違い}\label{ux7e2eux7d04ux30e2ux30c7ux30ebux30688ux5c64ux30e2ux30c7ux30ebux306eux9055ux3044}
+
+8層モデルでも閾値は現れたが、位置と形が異なる。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={設備更新の閾値: 縮約モデルと8層モデル}]{figures/fig19_renewal.pdf}}
+\caption{設備更新の閾値: 縮約モデルと8層モデル}
+\end{figure}
+
+設備予算1.1、1.3、1.8のとき、100年後の機能が失われる境目は \(\eta\)
+がそれぞれ0.35〜0.4、0.225〜0.25、0.1〜0.125の間にある。縮約モデルの0.116、0.098、0.071より高い。しかも縮約モデルでは
+\(h\) が0から連続的に増えるのに対し、8層モデルでは境目で \(\Phi\)
+が0.00から0.83へ跳ぶ(設備予算1.3)。投資財の生産が他の層の投入に依存し、不足が連鎖するためと考えられるが、分岐の型は証明していない。\textbf{実務上の含意は、縮約モデルの閾値は楽観的で、必要な更新能力はその数倍になりうる}ことである。
+
+\subsection{臨界閾値}\label{ux81e8ux754cux95beux5024}
+
+「臨界」という語は、次の四つを区別して使う。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+種類 & 意味 & 本論文での該当 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+離散的な状態変化 & 整数の拠点が一つ減って値が跳ぶ & 分割数の最適値 \\
+可能領域の境界 & 制約を満たす解がなくなる & 最小人口、式(8.2) \\
+パーコレーション & 大きな連結成分が消える & 細胞の除去(下記) \\
+相転移 & 無限に大きい系で特異性が生じる & \textbf{確認していない} \\
+\end{longtable}
+}
+
+\subsection{文明の相図}\label{ux6587ux660eux306eux76f8ux56f3}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={自律性と接続性の相図}]{figures/fig11_phase.pdf}}
+\caption{自律性と接続性の相図}
+\end{figure}
+
+図9は、域内生産比率 \(s\) と輸送予算を動かしたときの最悪時 \(\Phi\)
+である。色の変化は連続的で、はっきりした境界線はない。ここでの「相図」は状態の分布図という意味で、熱力学の相を意味しない。
+
+\subsection{有限サイズ効果}\label{ux6709ux9650ux30b5ux30a4ux30baux52b9ux679c}
+
+細胞を無作為に除いたとき、残りがつながっているかを調べた。平均次数4のランダム網では、理論上の臨界点は
+\(f_c=1-1/4=0.75\) で(\citeproc{ref-L036}{Callaway et al.
+2000})、有限サイズスケーリング(\citeproc{ref-L118}{Fisher and Barber
+1972})による曲線の交点は0.76となった。解析の手順は正しく働いている。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={接続のパーコレーションと文明機能}]{figures/fig20_critical.pdf}}
+\caption{接続のパーコレーションと文明機能}
+\end{figure}
+
+同じ割合の細胞を\textbf{停止}させ、文明の機能を測ると様子が違う。相転移があるなら、\(N\)
+を増やすほど曲線は急になる。モジュール型の最大の傾きは \(N=16,32,128\)
+で2.1、3.3、2.1、統合型で2.4、2.9、3.1であり、一貫して急になる傾向はない。\textbf{文明機能の相転移を示す証拠は得られなかった。}
+調べた \(N\) は3点だけで、総人口を固定したため \(N\)
+とともに細胞が小さくなる影響も混ざる。「ない」と証明したわけでもない。自己組織化臨界性(\citeproc{ref-L116}{Bak
+et al. 1987})のような機構を文明に仮定する根拠は、本研究にはない。
+
+\section{データと研究方法}\label{ux30c7ux30fcux30bfux3068ux7814ux7a76ux65b9ux6cd5}
+
+\subsection{データ}\label{ux30c7ux30fcux30bf}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.4643}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1250}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+データ
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+用途
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+根拠区分
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+D001 & WIOD 2016年版、日本2014年、56部門(\citeproc{ref-D001}{Groningen
+Growth and Development Centre 2016}) & 投入係数、消費、投資、設備 & A \\
+D004 & WIOD 環境勘定(\citeproc{ref-D004}{Groningen Growth and
+Development Centre 2013}) & エネルギー投入 & A \\
+D010 & 世界銀行 WDI(\citeproc{ref-D010}{World Bank 2026}) & 人口 & A \\
+― & 細胞の配置、接続、障害 & 合成データ & C \\
+\end{longtable}
+}
+
+実データは\textbf{一国の一時点の係数}だけである。細胞の配置、接続、障害はすべて合成で、実在のインフラを表さない。実在施設の脆弱な箇所の特定には使えず、そのような分析は行っていない。
+
+\subsection{パラメータ}\label{ux30d1ux30e9ux30e1ux30fcux30bf}
+
+動的モデルの13パラメータのうち、実測は一つもない。11個が仮定(C)、2個が導出(D)である(付録C)。層ごとの備蓄量、損失率、規模の閾値の一部、資源の偏りも仮定である。障害の大きさと期間もすべて仮定で、発生確率の実測に基づかない。
+
+\subsection{手順}\label{ux624bux9806}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  2乱数の試行計算で誤りを直し、仮説の判定基準をファイルに固定した。
+\item
+  EXP-101〜112を実行した。固定後に、H4の「資源分布」を評価する手段がないことに気づき、EXP-113を加えて
+  H4 の検証方法に追記した。\textbf{支持と棄却の条件は変えていない。}
+\item
+  判定はプログラムが固定した条件で行い、本文の表現と食い違うと論文の生成が止まる。
+\end{enumerate}
+
+\subsection{検証}\label{ux691cux8a3c}
+
+分割数1での MVC-R1
+との一致(差1e-14)、整数条件を緩めた影響(差6e-05)、質量収支(差3e-16)を確かめた。自動試験では、孤立した細胞の独立性、接続容量0と孤立の一致、能力0での機能停止、同じ乱数での再現を調べた。\textbf{実データとの照合(妥当性の確認)は行っていない。}
+モデルが式どおりに動くことは確かめたが、現実の文明をよく表すかは分からない。
+
+\subsection{統計}\label{ux7d71ux8a08}
+
+構造の比較では、同じ乱数で配置と障害をそろえ、差の95\%区間をブートストラップで求めた。乱数は48組で、最悪時
+\(\Phi\)
+の標準誤差は、最も大きいもので0.0085である。区間が表すのは合成データの乱数によるばらつきだけで、仮定の誤りは含まない。
+
+\section{数値実験と比較分析}\label{ux6570ux5024ux5b9fux9a13ux3068ux6bd4ux8f03ux5206ux6790}
+
+\subsection{接続構造の比較}\label{ux63a5ux7d9aux69cbux9020ux306eux6bd4ux8f03}
+
+細胞数32で、10種類の構造(と S8b)に14種類の条件を与えた(EXP-103)。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={構造と障害ごとの最悪時機能維持率}]{figures/fig08_structures.pdf}}
+\caption{構造と障害ごとの最悪時機能維持率}
+\end{figure}
+
+読み取れることは四つある。
+
+\textbf{(1)接続の「形」より「有無」と「域内生産比率」が効く。} \(s=0.5\)
+の構造 S1〜S7 と S9
+は、多くの条件で差が0.01以内である。差が大きく開くのは、伝播する障害 D13
+だけだった。D13 ではハブ型 S1 が0.749、階層型 S6 が0.770と低く、格子型
+S3 が0.873と高い。中心への集中が伝播を速めるためである。モジュール型 S7
+は0.846で、格子型を下回った。
+
+\textbf{(2)完全統合型は、接続が生きていれば強い。} 広域災害 D3
+では0.945で最も高い。全細胞が互いに直接つながり、残った細胞の生産を融通できるためである。ただし接続が12週止まると(D1)0.734に落ち、支出加重では0.39になる。
+
+\textbf{(3)完全独立型は、平常時から低い。} 平常時 D0
+でも0.893である。規模の小さな設備は割高で、同じ予算では全需要を賄えない。一方
+D13 では0.892で、伝播しない利点が現れる。
+
+\textbf{(4)最適化した S9 は S7 とほぼ同じだった。}
+40回の局所探索で得た改善は、訓練に使わなかった障害では現れなかった。
+
+\subsection{仮説H5の判定}\label{ux4eeeux8aach5ux306eux5224ux5b9a}
+
+H5は「モジュール型 S7
+が、完全統合型と完全独立型の\textbf{両方}を上回る障害条件がある」という仮説である。対象の条件は
+D3、D8、D12、D13 と事前に決めた。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3750}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3750}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+条件
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S7 − S0
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S7 − S8
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+D3 広域災害 & -0.078(95\%区間 -0.085〜-0.071) & +0.174(95\%区間
++0.165〜+0.181) \\
+D8 単一資源の障害 & -0.016(95\%区間 -0.021〜-0.012) & +0.104(95\%区間
++0.099〜+0.109) \\
+D12 独立な局所障害 & -0.014(95\%区間 -0.020〜-0.008) & +0.179(95\%区間
++0.172〜+0.187) \\
+D13 伝播する障害 & +0.130(95\%区間 +0.117〜+0.142) & -0.047(95\%区間
+-0.061〜-0.033) \\
+\end{longtable}
+}
+
+どの条件でも、少なくとも一方に負けている。\textbf{H5は支持されない。}
+
+事前に指定しなかった条件では、D1、D2、D4で S7
+が両方を上回った(支出加重ではD1、D2、D4、D5、D6)。接続の停止、長期の物流制限、エネルギー不足である。しかしこれらの条件では
+S1〜S6
+もほぼ同じ値を示しており、効いたのは「モジュール性」ではなく「半分を域内で作ること」だと読むのが妥当である。この所見は計算後に見つけたもので、新しい仮説として別の乱数と条件で検証する必要がある。
+
+\subsection{指標の選び方への依存}\label{ux6307ux6a19ux306eux9078ux3073ux65b9ux3078ux306eux4f9dux5b58}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+障害
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+重み
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S0
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S1
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S3
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S7
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S9
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S8
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S8b
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+D3 & 層の等加重 & 0.95 & 0.87 & 0.87 & 0.87 & 0.87 & 0.69 & 0.72 \\
+D3 & 支出加重 & 0.77 & 0.74 & 0.74 & 0.74 & 0.74 & 0.72 & 0.73 \\
+D3 & 必需加重 & 0.96 & 0.79 & 0.80 & 0.80 & 0.80 & 0.66 & 0.66 \\
+D12 & 層の等加重 & 0.93 & 0.92 & 0.92 & 0.92 & 0.92 & 0.74 & 0.79 \\
+D12 & 支出加重 & 0.82 & 0.81 & 0.81 & 0.81 & 0.81 & 0.77 & 0.78 \\
+D12 & 必需加重 & 0.90 & 0.88 & 0.89 & 0.89 & 0.89 & 0.71 & 0.71 \\
+D13 & 層の等加重 & 0.72 & 0.75 & 0.87 & 0.85 & 0.84 & 0.89 & 0.92 \\
+D13 & 支出加重 & 0.25 & 0.29 & 0.49 & 0.45 & 0.44 & 0.95 & 0.95 \\
+D13 & 必需加重 & 0.52 & 0.59 & 0.83 & 0.77 & 0.77 & 0.89 & 0.88 \\
+\end{longtable}
+}
+
+D13
+での順位は重みで大きく変わる。支出加重では統合型が0.25、独立型が0.95で、差は等加重より広がる。統合型では、障害が広がった週にほぼ全人口で必需品が半分未満になる(停止人口の最大100\%)。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1964}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1786}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1250}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+構造
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+平均Φ
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+最小の層
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+幾何平均
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+必需を満たす人口
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+停止人口の最大
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+復旧 {[}週{]}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S0 & 0.98 & 0.12 & 0.98 & 0.94 & 1.00 & 11 \\
+S1 & 0.98 & 0.15 & 0.98 & 0.96 & 1.00 & 8 \\
+S3 & 0.98 & 0.39 & 0.98 & 0.97 & 0.18 & 7 \\
+S7 & 0.98 & 0.35 & 0.98 & 0.96 & 0.44 & 8 \\
+S9 & 0.98 & 0.33 & 0.98 & 0.96 & 0.43 & 7 \\
+S8 & 0.93 & 0.66 & 0.93 & 0.29 & 0.06 & 1 \\
+S8b & 0.96 & 0.65 & 0.96 & 0.63 & 0.06 & 1 \\
+\end{longtable}
+}
+
+平均 \(\Phi\) だけを見ると D13
+での差は小さい。障害が短く、復旧が速いためである。平均、最悪値、停止人口のどれを重んじるかは価値判断であり、計算では決まらない。
+
+\subsection{細胞数と危険}\label{ux7d30ux80deux6570ux3068ux5371ux967a}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={細胞数と最悪時の機能維持率}]{figures/fig10_phi_N.pdf}}
+\caption{細胞数と最悪時の機能維持率}
+\end{figure}
+
+最悪時の \(\Phi\)
+は、細胞数を8〜64に増やすまで上がり、その先で下がる。下がる理由は設備の重複で、S7
+では同じ能力に要る設備が \(N=32\) で1.09倍、\(N=1024\)
+で1.45倍になる。\(N=1024\) では平常時の \(\Phi\) も0.96に落ちる。
+
+\textbf{危険分散の理論(命題3)。} 各細胞が独立に確率 \(p\)
+で止まるとき、動いている細胞の割合の期待値は \(1-p\) で、\(N\)
+によらない。分割で変わるのはばらつきで、分散は
+\(p(1-p)/N\)、全細胞が止まる確率は \(p^N\)
+になる。\textbf{分割は平均的な損失を減らさない。減らすのは最悪の事態の確率である。}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={独立障害で機能の半分を失う確率}]{figures/fig23_risk.pdf}}
+\caption{独立障害で機能の半分を失う確率}
+\end{figure}
+
+\(\Phi\) が半分を割る確率は、\(N=1\) の0.198から、S7 では \(N=4\)
+で0.030、\(N=16\) で0.000に下がった。\textbf{H1は支持と判定した。}
+
+例外が重要である。完全統合型 S0 は \(N=4\)
+で0.265となり、分割しない場合の0.198より下がっていない。4細胞がそれぞれ違う機能に特化すると、どれか一つが止まるだけで全体が止まる。\textbf{分けただけで複製しなければ、安全にはならない。}
+細胞が増えて同じ機能を持つ細胞が複数になると、危険は下がる。
+
+\subsection{自律性と接続性}\label{ux81eaux5f8bux6027ux3068ux63a5ux7d9aux6027-1}
+
+域内生産比率 \(s\) と輸送予算を9段階ずつ動かした(EXP-105、図9)。
+
+\begin{itemize}
+\tightlist
+\item
+  1年自律性0.9以上で、統合型が平常時に使う輸送量(予算の0.35倍)以上の輸送能力も備えた設計が存在する。自律性と接続性は両立する。
+\item
+  輸送予算を最小から最大へ増やす効果は、\(s\)
+  で大きく変わる。独立障害では \(s=0\) で0.53、\(s=0.5\) で0.22、\(s=1\)
+  で0.02だった。自給する文明ほど、接続から得るものが少ない。
+\item
+  最もよい \(s\)
+  は障害で変わる。広域災害では0.00、独立障害では0.38、伝播する障害では0.75だった。
+\end{itemize}
+
+自律性と接続性は、単純に一方を減らして他方を得る関係ではなく、互いに\textbf{代わりになる}手段である。どちらを選ぶかは想定する障害で決まる。\textbf{H3は支持と判定した。}
+
+\subsection{期間別の自律性}\label{ux671fux9593ux5225ux306eux81eaux5f8bux6027}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={機能と期間ごとの自律性}]{figures/fig22_autonomy.pdf}}
+\caption{機能と期間ごとの自律性}
+\end{figure}
+
+\(s=0.5\)、人口31.2百万人の細胞では、1か月まで全機能が保たれる。1年で最初に下がるのは設備更新(0.59)で、10年では0.26になる。食料は10年で0.71である。備蓄が切れた後の水準は域内生産で決まり、設備を作る能力が最も早く失われる。
+
+不確実性を次の表に示す(120標本の中央値と5〜95\%)。1日と1週はすべて1.00なので省いた。50年より先は準定常の値を延ばした外挿で、予測ではない。100年以上では範囲が0から1近くまで広がる機能が多く、\textbf{千年の自律性について意味のある数値は得られていない。}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0972}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0972}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1528}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1528}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0972}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1528}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0972}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1528}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+機能
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+1か月
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+1年
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+10年
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+50年
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+100年
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+500年
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+1000年
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+エネルギー & 1.00 & 0.90 (0.65--1.00) & 0.69 (0.18--1.00) & 0.26 & 0.26
+(0.00--0.88) & 0.26 & 0.26 (0.00--0.88) \\
+人口再生産 & 1.00 & 0.99 (0.98--1.00) & 0.95 (0.85--1.00) & 0.77 & 0.59
+(0.19--1.00) & 0.07 & 0.00 (0.00--1.00) \\
+医療 & 1.00 & 0.73 (0.24--1.00) & 0.49 (0.01--0.84) & 0.10 & 0.10
+(0.00--0.81) & 0.10 & 0.10 (0.00--0.81) \\
+工業 & 1.00 & 0.75 (0.24--1.00) & 0.53 (0.01--1.00) & 0.14 & 0.14
+(0.00--0.90) & 0.14 & 0.14 (0.00--0.90) \\
+情報 & 1.00 & 0.90 (0.65--1.00) & 0.58 (0.15--0.88) & 0.14 & 0.14
+(0.00--0.81) & 0.14 & 0.14 (0.00--0.81) \\
+水 & 1.00 & 1.00 (0.87--1.00) & 0.88 (0.33--1.00) & 0.39 & 0.39
+(0.00--1.00) & 0.39 & 0.39 (0.00--1.00) \\
+知識 & 1.00 & 0.99 (0.97--1.00) & 0.87 (0.75--1.00) & 0.62 & 0.55
+(0.17--1.00) & 0.53 & 0.53 (0.14--1.00) \\
+設備更新 & 1.00 & 0.71 (0.34--1.00) & 0.33 (0.03--0.69) & 0.09 & 0.09
+(0.00--0.64) & 0.09 & 0.09 (0.00--0.64) \\
+食料 & 1.00 & 1.00 (0.64--1.00) & 1.00 (0.24--1.00) & 0.24 & 0.24
+(0.00--1.00) & 0.24 & 0.24 (0.00--1.00) \\
+\end{longtable}
+}
+
+\subsection{復旧と能力の余裕}\label{ux5fa9ux65e7ux3068ux80fdux529bux306eux4f59ux88d5}
+
+全細胞の設備の25\%が一度に失われた場合(EXP-107)、予算の余裕が15\%以下では約28年の計算期間内に復旧しなかった。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+設備予算 & 復旧した割合 & 復旧までの週数 & 最悪時Φ \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1.02 & 0\% & 期間内に全例は復旧せず & 0.60 \\
+1.05 & 0\% & 期間内に全例は復旧せず & 0.62 \\
+1.1 & 0\% & 期間内に全例は復旧せず & 0.65 \\
+1.15 & 0\% & 期間内に全例は復旧せず & 0.68 \\
+1.2 & 25\% & 期間内に全例は復旧せず & 0.71 \\
+1.3 & 100\% & 289 & 0.77 \\
+1.5 & 100\% & 136 & 0.83 \\
+1.8 & 100\% & 152 & 0.87 \\
+\end{longtable}
+}
+
+復旧には投資財が要るが、投資財を作る設備も同時に失われている。余裕は、平常時には無駄に見えるが、復旧の速さを決めている。
+
+\subsection{感度分析}\label{ux611fux5ea6ux5206ux6790}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={パラメータの感度}]{figures/fig14_sensitivity.pdf}}
+\caption{パラメータの感度}
+\end{figure}
+
+480組の標本で、S7 の最悪時 \(\Phi\)
+に最も強く関係したのは、資源を持たない細胞の設備費倍率、設備予算、総人口、備蓄だった。いずれも仮定(C)である。伝播する障害では、伝播の強さ
+\(\beta\)
+の偏順位相関が-0.58と大きい。障害を受ける細胞の割合は、最悪時の値にほとんど関係しなかった(D12で-0.00)。乱数ごとの偶然の差に埋もれた可能性がある。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llllll@{}}
+\toprule\noalign{}
+障害 & 重み & S0が最良 & S7が最良 & S8が最良 & 差0.01以内 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+D3 & 層の等加重 & 61\% & 16\% & 4\% & 19\% \\
+D3 & 支出加重 & 50\% & 7\% & 15\% & 28\% \\
+D3 & 必需加重 & 61\% & 18\% & 6\% & 15\% \\
+D12 & 層の等加重 & 44\% & 19\% & 4\% & 33\% \\
+D12 & 支出加重 & 35\% & 11\% & 10\% & 43\% \\
+D12 & 必需加重 & 39\% & 29\% & 5\% & 27\% \\
+D13 & 層の等加重 & 22\% & 20\% & 32\% & 25\% \\
+D13 & 支出加重 & 8\% & 10\% & 67\% & 15\% \\
+D13 & 必需加重 & 16\% & 28\% & 35\% & 21\% \\
+\end{longtable}
+}
+
+パラメータを同時に動かすと、どの構造も常に最良にはならない。広域災害では61\%の標本で統合型が、支出加重の伝播障害では独立型が多く勝つ。構造の優劣は、中心値での順位だけで語れない。
+
+不可欠投入の閾値 \(\tau\) の影響も大きい。細胞の4割が止まったときの
+\(\Phi\) は、\(\tau=0.005\)
+で0.49、0.02で0.81、0.1で0.81だった。少量の投入まで不可欠とみなすと、機能の低下は大きくなる。
+
+\section{文明の最適構成}\label{ux6587ux660eux306eux6700ux9069ux69cbux6210}
+
+\subsection{最適分割規模}\label{ux6700ux9069ux5206ux5272ux898fux6a21}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={分割数と維持コスト、機能ごとの最適供給圏}]{figures/fig09_cost.pdf}}
+\caption{分割数と維持コスト、機能ごとの最適供給圏}
+\end{figure}
+
+全機能を同じ数に分けると、費用は分割数に対してU字形になる。総人口1,000百万人では、\(N=1\)
+で0.423、\(N=16\) で最小の0.370、\(N=1024\)
+で1.62である(一人当たりFTE)。分けなさすぎると輸送が、分けすぎると規模の制約が費用を上げる。
+
+最適な供給圏の人口は、総人口100、1,000、8,000百万人で50、62.5、62.5百万人と、ほぼ一定だった。命題2の系と一致する。\textbf{文明が大きくなるとき、細胞を大きくするのではなく、細胞の数を増やすほうが費用は低い。}
+
+240組の標本では、最適供給圏は12.3〜167百万人(5〜95\%、中央値50)に広がった。最適数の16倍に分けると、100\%の標本で費用が5\%以上増えた。\textbf{H2は支持と判定した。}
+一方、分けないことが5\%以上不利になる標本は62\%で、残りでは統合と分割の費用にほとんど差がない。
+
+順位相関では、最小規模の倍率
+\(\kappa\)(+0.76)と輸送費(-0.40)が最適供給圏を決めていた。\(\kappa\)
+は第000論文で「同定できない」とされた値である。\textbf{分割規模の数値は、この未知数の上に立っている。}
+関東圏を含むどの実在の都市圏についても、最適とも最適でないとも言えない。
+
+\subsection{最適接続構造}\label{ux6700ux9069ux63a5ux7d9aux69cbux9020}
+
+第10章の結果から、すべての障害に最適な構造はない。相対的な位置づけは次のとおりである。
+
+\begin{itemize}
+\tightlist
+\item
+  接続が確実に保てるなら、統合型が広域災害と独立障害に強い。
+\item
+  接続が長く切れる恐れがあるなら、半分程度の域内生産を持つ構造が強い。形の違いは小さい。
+\item
+  障害が接続を伝わるなら、独立型か、中心のない格子型が強い。
+\end{itemize}
+
+\subsection{機能分化}\label{ux6a5fux80fdux5206ux5316}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0886}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2025}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1899}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1139}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1139}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2911}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+機能
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+閾値人口 \(P_s\) {[}百万人{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+最適供給圏(100百万人)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+(1,000百万人)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+(8,000百万人)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+規模の経済が尽きない場合(\(a=0.7\))
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+農業 & 1 & 1.1 & 1.16 & 1.95 & 1,340 \\
+食品 & 2.57 & 2.63 & 2.76 & 2.76 & 201 \\
+軽工業 & 40.1 & 50 & 43.5 & 44.2 & 942 \\
+化学 & 72.8 & 100 & 76.9 & 74.1 & 312 \\
+窯業 & 5.51 & 6.25 & 5.52 & 5.52 & 147 \\
+金属 & 23.2 & 25 & 26.3 & 26.3 & 209 \\
+電子・電機 & 23.1 & 25 & 26.3 & 26.3 & 820 \\
+機械 & 67.6 & 100 & 76.9 & 74.1 & 685 \\
+研究開発 & 88 & 100 & 90.9 & 87.9 & ― \\
+\end{longtable}
+}
+
+78倍という供給圏の幅は、「一つの細胞に全機能を収める」という考えと合わない。農業や食品は小さく分け、機械、化学、研究は広く共有するのが、このモデルでの費用最小の形である。\textbf{文明細胞は、単一の境界を持つ単位ではなく、機能ごとに大きさの違う圏の重なりとして捉えるほうがよい。}
+これは生物の細胞との大きな違いである。
+
+ただし、一律の分割でも最適な数を選べば、機能別に最適化した場合との費用差は1.6\%にすぎない。圏をそろえることで得られる統治の簡単さや障害時の自律が、この差を上回る可能性はある。その価値は計算していない。
+
+\textbf{規模の経済が尽きない場合。}
+表の右端は、設備費が能力の0.7乗で増え続けるとしたときの最適供給圏(式7.4)である。150〜1,300百万人となり、総人口がこれより小さければ分割しないほうがよい。\textbf{分割が有利という結論は、規模の経済が有限の規模で尽きるという仮定に依存する。}
+式(7.4)と格子探索の差は0.2\%以下で、計算の誤りによるものではない。
+
+\subsection{自律性と経済効率}\label{ux81eaux5f8bux6027ux3068ux7d4cux6e08ux52b9ux7387}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={設計標本の非劣解}]{figures/fig13_pareto.pdf}}
+\caption{設計標本の非劣解}
+\end{figure}
+
+1,200組の設計のうち、平常時に機能するものは792組、非劣解は8組だった。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1127}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.0986}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+番号
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+構造
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+細胞数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+域内生産比率
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+輸送予算
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+備蓄倍率
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+設備予算
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+費用指数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+障害時Φ
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+1年自律性
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & S0 & 8 & 0.92 & 0.27 & 1.3 & 1.06 & 0.34 & 0.83 & 0.34 \\
+2 & S1 & 2 & 0.42 & 0.13 & 1.0 & 1.10 & 0.35 & 0.77 & 0.75 \\
+3 & S7 & 32 & 0.17 & 0.29 & 1.5 & 1.07 & 0.35 & 0.82 & 0.50 \\
+4 & S4 & 16 & 0.85 & 0.24 & 3.1 & 1.06 & 0.36 & 0.96 & 1.00 \\
+5 & S6 & 4 & 0.77 & 1.04 & 3.1 & 1.22 & 0.47 & 0.97 & 1.00 \\
+6 & S3 & 8 & 0.82 & 1.31 & 3.2 & 1.21 & 0.49 & 0.97 & 1.00 \\
+7 & S4 & 8 & 0.94 & 0.25 & 2.3 & 1.39 & 0.49 & 0.98 & 1.00 \\
+8 & S4 & 8 & 0.89 & 1.46 & 2.1 & 1.31 & 0.53 & 0.98 & 1.00 \\
+\end{longtable}
+}
+
+非劣解にはS0、S1、S3、S4、S6、S7が混在し、細胞数は2〜32に散らばる。構造や細胞数の決まった「正解」はない。番号1〜4では、域内生産と備蓄を増やすことで、費用をほとんど変えずに障害時の
+\(\Phi\)
+と自律性が上がっている。備蓄の保有費を年5\%、輸送網の維持費を予算1で交易財の5\%とした仮定によるもので、保有費が高ければ変わる。標本は無作為で、非劣解の数や構造の内訳には偶然が含まれる。
+
+\subsection{成立可能領域}\label{ux6210ux7acbux53efux80fdux9818ux57df}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={成立可能領域}]{figures/fig12_feasible.pdf}}
+\caption{成立可能領域}
+\end{figure}
+
+図18の左は設備の更新、右は障害への耐性で見た領域である。右の図で5条件すべてに
+\(\Phi\ge0.8\) を保つのは、\(s\)
+が0.4〜0.9で輸送予算がある程度以上の範囲だった。両端(\(s=0\) と
+\(s=1\))と、輸送能力の小さい設計は外れる。閾値0.8は説明のために選んだ値である。
+
+\subsection{最適分割規模の条件依存性}\label{ux6700ux9069ux5206ux5272ux898fux6a21ux306eux6761ux4ef6ux4f9dux5b58ux6027}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+条件 & 値(低→高) & 最適な一律分割数 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+基準 & - & 16 \\
+輸送費用 & 0.1 / 0.3 / 3 & 13 / 13 / 25 \\
+人口密度 & 100 / 1000 & 16 / 13 \\
+基準輸送距離 & 50 / 300 & 20 / 13 \\
+エネルギー原単位 & 0.7 / 1.3 & 13 / 16 \\
+電化係数(エネルギー費用) & 0.4 / 1.5 & 16 / 16 \\
+太陽光費用(エネルギー費用) & 0.8 / 2.5 & 13 / 16 \\
+自動化率 & 0.3 / 0.6 / 0.9 & 16 / 20 / 20 \\
+最小規模倍率 & 0.1 / 0.3 / 3 & 64 / 40 / 6 \\
+固定労働比率 & 0.1 / 0.6 & 16 / 16 \\
+研究要員 & 0.03 / 0.6 & 16 / 16 \\
+\end{longtable}
+}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+条件 & 値 & 最適な細胞数 & 95\%区間 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+総人口 & 100 & 4 & 1--4 \\
+総人口 & 1000 & 32 & 16--32 \\
+総人口 & 8000 & 128 & 16--128 \\
+資源偏在(設備費倍率) & 1 & 32 & 16--64 \\
+資源偏在(設備費倍率) & 2 & 32 & 16--32 \\
+資源偏在(設備費倍率) & 5 & 1 & 1--1 \\
+障害率 & 0.05 & 32 & 1--32 \\
+障害率 & 0.2 & 32 & 16--32 \\
+障害率 & 0.4 & 32 & 2--32 \\
+\end{longtable}
+}
+
+上の表は費用だけ、下の表は動的モデルの最悪時 \(\Phi\)
+で選んだ細胞数である。最大と最小の比は、輸送費1.92、エネルギー費用1.23、自動化率1.25、資源の偏り32.00、障害率1.00だった。基準の1.5倍を超えたのは輸送費と資源の偏りだけである。\textbf{H4は部分的に支持と判定した。}
+資源の偏りが強いと、分けないほうがよくなる。各細胞が割高な代替生産を抱えるためである。障害率で変わらなかったのは、選べる細胞数を2のべき乗に限ったことと、区間が広いことの影響もあり、「影響しない」とまでは言えない。
+
+\section{文明の増殖と恒星間拡張}\label{ux6587ux660eux306eux5897ux6b96ux3068ux6052ux661fux9593ux62e1ux5f35}
+
+本章の計算は、第10章までより仮定が多い。推進、減速、放射線、医学、長期の閉鎖生命維持は評価していない。\textbf{恒星間移住が実現できるという主張ではない。}
+光速を超える移動や通信は仮定しない。
+
+\subsection{文明種子}\label{ux6587ux660eux7a2eux5b50}
+
+\textbf{定義4(文明種子)}
+移住先の資源とエネルギーを使い、目標とする文明細胞を有限の時間で再構築できる、人口、知識、設備、備蓄の組を文明種子と呼ぶ。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={文明種子の構成}]{figures/fig15_seed.pdf}}
+\caption{文明種子の構成}
+\end{figure}
+
+完成した都市を運ぶ必要はない。必要なのは「作る能力」である。ロボットの自己複製の研究(\citeproc{ref-L154}{Moses
+and Chirikjian
+2020})と、小さな設備から宇宙産業を立ち上げる試算(\citeproc{ref-L051}{Metzger
+et al. 2013})が近い。
+
+\subsection{最小移植可能構成}\label{ux6700ux5c0fux79fbux690dux53efux80fdux69cbux6210}
+
+三つの「最小」を区別する。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3125}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5625}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+種類
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+問い
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+本論文の値
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+定常文明 & 外部なしで維持できる最小人口 & S1 で8.6百万人、宇宙の閉鎖居住
+S8b で2.9百万人(MVC-R1、生活水準0.7) \\
+移動中 & 供給のない期間を生き延びる最小構成 &
+\textbf{未算出}(生命維持と医学のデータがない) \\
+再構築の開始 & 目標人口へ増えるための初期人口 &
+0.16万〜430万人(5〜95\%)、中央値16万人 \\
+\end{longtable}
+}
+
+再構築の初期人口は \(P_0=\max(P^\ast e^{-rT},P_{\rm floor})\)
+で求めた。\(P^\ast\) は定常の最小人口、\(r\) は人口増加率、\(T\)
+は再構築の年数、\(P_{\rm floor}\)
+は遺伝と技能の下限(仮定)である。範囲が3桁に及ぶのは \(r\) と \(T\)
+が決まらないためで、値そのものに意味を持たせてはならない。言えるのは、\textbf{定常の最小人口と、再構築の開始に要る人口は、別の量だ}ということである。初期人口が定常の最小値の半分未満か2倍超になった標本は92.7\%で、固定した基準の95\%には届かない。\textbf{H8は部分的に支持と判定した。}
+
+\subsection{恒星間での自律性}\label{ux6052ux661fux9593ux3067ux306eux81eaux5f8bux6027}
+
+\textbf{知りたいこと。} 供給に \(L\)
+年かかるとき、輸入と自給のどちらが安いか。輸入すると、注文から到着まで
+\(L\) 年分の在庫を抱える。単位費用は約 \(1+iL\) となる(\(i\)
+は年間の保有費率)。自給すると、規模の小ささのぶん
+\(\max(1,P_s/P)^{1-a}\) 倍の費用がかかる。等しくなる時間は
+\[L^\ast=\frac{(P_s/P)^{1-a}-1}{i} \tag{12.1}\]
+で、供給がこれより遅ければ自給が有利になる。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={供給所要時間と自給の損益分岐}]{figures/fig21_delay.pdf}}
+\caption{供給所要時間と自給の損益分岐}
+\end{figure}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lllllll@{}}
+\toprule\noalign{}
+資源 & 0.1万人 & 1万人 & 10万人 & 100万人 & 1,000万人 & 1億人 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+電力 & 139 & 60 & 20 & 0 & 0 & 0 \\
+燃料 & 237 & 109 & 45 & 12 & 0 & 0 \\
+水 & 60 & 20 & 0 & 0 & 0 & 0 \\
+食料 & 191 & 86 & 33 & 7 & 0 & 0 \\
+鉱物・金属 & 388 & 184 & 82 & 31 & 6 & 0 \\
+工業製品 & 555 & 268 & 124 & 52 & 16 & 0 \\
+設備・建設 & 542 & 262 & 121 & 51 & 15 & 0 \\
+\end{longtable}
+}
+
+表の単位は年である(\(a=0.7\)、\(i\)=年5\%)。4.2光年を光速の1割で進むと42年かかる。人口1,000万人なら96\%の標本で、全機能の
+\(L^\ast\)
+が42年を下回った。100万人では64\%、1,000人では5\%である。\textbf{恒星間で独立性の価値が上がるのは確かだが、小さな移住地では、費用だけを見ると工業製品は自給より輸入が安い場合が残る。}
+この場合の輸入は、42年前に注文した品を使うことを意味し、故障や需要の変化に応じられない。式(12.1)はこの危険を含まないため、自給の価値を低く見積もっている。\textbf{H7は部分的に支持と判定した。}
+
+\subsection{文明の自己増殖}\label{ux6587ux660eux306eux81eaux5df1ux5897ux6b96}
+
+外部からの投入なしに、設備と人口が同じ率 \(g\)
+で増える最大の速さは、家計を含めた投入行列の最大固有値が1になる条件から決まる(付録B)。
+\[\lambda_{\max}\bigl(A+(\delta+g)\,b\,k^{\!\top}+q\,c\,l^{\!\top}/\lambda\bigr)=1 \tag{12.2}\]
+\(q\) は生活水準、\(\lambda\) は就業率である。均斉成長を扱った von
+Neumann の論文(\citeproc{ref-L138}{Neumann
+1945})†と同じ考え方に立つ。現代の技術で生活水準0.7なら \(g\)
+は年0.086、日本の消費水準(1.0)では0.001でほぼ増えられない。自動化率0.6なら0.212に上がる。これは労働と設備だけで決まる上限で、人口がこの速さで増えることを意味しない。規模の制約と資源の探査も含まない。
+
+設備の一部を現地で作れない場合を考える。現地で作れる割合を \(\psi\)
+とすると、持参する設備は目標の
+\[M_0=e^{-(g-\delta)T}+(1-\psi)\Bigl[\tfrac{g}{g-\delta}\bigl(1-e^{-(g-\delta)T}\bigr)+\delta H\Bigr] \tag{12.3}\]
+倍になる。\(H\) は完成後に持参した部品で維持する年数である。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2381}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3095}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+組立比率 \(\psi\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+完成時まで
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+完成後100年を含む
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+完成後1,000年を含む
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0.5 & 0.789 & 4.45 & 37.4 \\
+0.8 & 0.317 & 1.78 & 15 \\
+0.9 & 0.159 & 0.891 & 7.48 \\
+0.95 & 0.0805 & 0.447 & 3.74 \\
+0.99 & 0.0175 & 0.0907 & 0.75 \\
+1 & 0.00176 & 0.00176 & 0.00176 \\
+\end{longtable}
+}
+
+\(T=50\)年、\(g=0.2\)の例では、\(\psi=0.9\)でも、完成後100年を維持するだけで目標設備の0.89倍、つまり完成品をほぼ丸ごと運ぶのと同じ量が要る。\textbf{自己増殖の利点は、現地で作れない部品がわずかに残るだけで失われる。}
+\(\psi<1\) のままでは、持参した部品が尽きた時点で文明は維持できない。
+
+\subsection{恒星間多細胞文明}\label{ux6052ux661fux9593ux591aux7d30ux80deux6587ux660e}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={恒星間拡張の過程}]{figures/fig16_expansion.pdf}}
+\caption{恒星間拡張の過程}
+\end{figure}
+
+恒星間では、物資の接続は実質的に失われ、知識の接続だけが残る。4.2光年なら質問と返事に8.4年以上かかる。即時の統治や共同の意思決定はできない。各恒星系は物質的に完全な自律を要し、多細胞型というより「知識だけを共有する別々の文明体」に近い。知識の共有が長期にどれだけ役立つかは計算していない。
+
+\section{シナガワレイルへの適用}\label{ux30b7ux30caux30acux30efux30ecux30a4ux30ebux3078ux306eux9069ux7528}
+
+シナガワレイルは、高密度の都市と多層の輸送網で構成する未来都市文明の構想である。本章は構想の設計ではなく、本論文の結果が構想に求める\textbf{検証項目}をまとめる。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={第000論文と本論文の関係}]{figures/fig17_relation000.pdf}}
+\caption{第000論文と本論文の関係}
+\end{figure}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2714}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1857}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+本論文の結果
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+構想への含意
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+検証に必要なもの
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+最適供給圏は機能ごとに異なる &
+1都市に全機能を収めない。食料と水は小さな圏、機械と半導体は広い圏で考える
+& 品目別の最小効率規模 \\
+形より域内生産比率が効く & 路線網の形より先に、何を域内で作るかを決める
+& 域内生産の費用 \\
+複製のない分化は危険を下げない & 重要な機能は2か所以上に置く &
+障害の頻度と空間相関 \\
+更新能力に閾値がある & 建設能力だけでなく、設備を作り直す能力を維持する
+& 母機と部品の構成 \\
+伝播する障害では接続が弱点になる &
+物流と制御の網を分け、片方だけを切れるようにする & 遮断の効果と費用 \\
+\end{longtable}
+}
+
+最後の行は推論であり、計算していない。網を分ける効果は後続研究で調べる。
+
+第000論文への影響は、変更候補として別の文書に記録した。候補は、最小人口の解釈(単一圏の値であり、文明全体の最適規模ではない)、余裕率の扱い(需要変動への備えと復旧能力を分ける)、設備更新の条件の追加である。\textbf{第000論文の本文と数値は変更していない。}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={研究全体の依存関係}]{figures/fig18_dependencies.pdf}}
+\caption{研究全体の依存関係}
+\end{figure}
+
+\section{考察}\label{ux8003ux5bdf}
+
+\subsection{問いへの答え}\label{ux554fux3044ux3078ux306eux7b54ux3048}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{RQ1}
+  輸送費が無視できず、規模の経済が有限の規模で尽きるなら、分割は費用を下げる。どちらかが崩れれば、統合のほうがよい。
+\item
+  \textbf{RQ2}
+  供給圏の小さい機能(農業、食品、水)は自給し、大きい機能(機械、化学、研究)は共有するのが費用の面でよい。障害に備える自給の量は、想定する障害で変わる。
+\item
+  \textbf{RQ3}
+  単純な引き換えではない。両立する設計があり、自律性が高いほど接続の効果は小さくなる。
+\item
+  \textbf{RQ4} 総人口ではなく、最小規模、輸送費、資源の偏りで決まる。
+\item
+  \textbf{RQ5}
+  設備の更新能力が要る。閾値を下回ると、能力の余裕では補えない。
+\item
+  \textbf{RQ6}
+  物資の自律がほぼ必須になり、知識だけが共有できる。必要な初期構成は決められなかった。
+\end{itemize}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.0986}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1127}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.7887}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+仮説
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+判定
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+根拠
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+H1 & \textbf{支持} & D12で P(最悪Φ\textless0.5) は N=1 で 0.198、N=32 で
+S0 0.000、S3 0.000、S7 0.000、S8 0.000。差の95\%区間が正の構造: S0, S3,
+S7, S8(EXP-104) \\
+H2 & \textbf{支持} & 最適数の16倍で必要労働が5\%以上増える標本は
+100\%(EXP-102, 240標本) \\
+H3 & \textbf{支持} &
+A≥0.9かつ輸送予算≥0.35(統合型の平常時必要量)の設計が 16
+点ある。輸送予算の効果(D12)は s=0 で 0.53、s=1 で 0.02(EXP-105) \\
+H4 & \textbf{部分的に支持} & 最適分割数の最大/最小比: 輸送コスト
+1.92、エネルギー価格 1.23、自動化率 1.25、資源分布 32.00、障害発生条件
+1.00(EXP-102, 113) \\
+H5 & \textbf{支持されない} &
+指定した4条件のうちS7がS0とS8の両方を有意に上回るもの: なし。D3: 対S0
+-0.078, 対S8 +0.174、D8: 対S0 -0.016, 対S8 +0.104、D12: 対S0 -0.014,
+対S8 +0.179、D13: 対S0 +0.130, 対S8 -0.047(EXP-103) \\
+H6 & \textbf{支持} & 設備予算1.8(最大)でも、更新能力が閾値 η\_c=0.071
+未満では100年後のΦの最大値が 0.000(EXP-107) \\
+H7 & \textbf{部分的に支持} & 人口100万人で全機能の L*\textless42年
+となる標本は 64\%、1,000万人で 96\%(EXP-110) \\
+H8 & \textbf{部分的に支持} &
+初期人口が定常の最小人口の0.5〜2倍の外にある標本は 92.7\%(EXP-110) \\
+\end{longtable}
+}
+
+\subsection{多細胞という見方は役に立ったか}\label{ux591aux7d30ux80deux3068ux3044ux3046ux898bux65b9ux306fux5f79ux306bux7acbux3063ux305fux304b}
+
+役に立った点は、境界、代謝、分化、増殖を一つのモデルで扱うきっかけになったことである。一方、計算結果は比喩と合わない点が多い。文明の機能は一つの細胞に収まらず、モジュール構造は優位を示さず、細胞の協力は保証されない。\textbf{「文明は多細胞生物のようなものだ」という主張は、本研究では支持されない。}
+今後は、機能ごとの圏を重ねた多層ネットワークとして記述するほうが正確である。
+
+\subsection{統合型が有利になる条件}\label{ux7d71ux5408ux578bux304cux6709ux5229ux306bux306aux308bux6761ux4ef6}
+
+統合が合理的になるのは、次の場合である。接続が切れる恐れが小さい。障害が接続を通じて伝わらない。資源の偏りが大きい。規模の経済が大きな規模でも尽きない。総人口が数千万人以下である。現実の世界がこのどれに当たるかは、実データで調べる必要がある。
+
+\subsection{結果の確からしさ}\label{ux7d50ux679cux306eux78baux304bux3089ux3057ux3055}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+区分 & 内容 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+数学的に証明 & 命題1〜5(縮約した仮定のもとで) \\
+計算で確認 & 構造の比較、分割数のU字形、8層モデルの更新の閾値 \\
+実データで実証 & \textbf{なし}(投入係数だけが実測) \\
+未検証 & 障害の頻度、協力の成立、知識の維持、恒星間の全項目 \\
+\end{longtable}
+}
+
+\subsection{限界}\label{ux9650ux754c}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{規模の経済の形が分からない。}
+  分割の利益はこの仮定で決まる。最小規模は国の産出額から作った代理指標で、品目の違いを捉えない。
+\item
+  \textbf{実データによる妥当性の確認がない。}
+  過去の災害や貿易停止を再現できるかを調べていない。
+\item
+  \textbf{人の移動、医療、情報、知識の流れを網として計算していない。}
+  計画した10の網のうち、動的に計算したのは物資、設備、エネルギーに関わるものだけである。
+\item
+  \textbf{協力を仮定している。}
+  不足時に物資を融通しない細胞や、輸出を止める細胞を扱わない。実際には、接続の利益はこの結果より小さくなりうる。
+\item
+  \textbf{都市の集積の利益を含まない。}
+  人口が増えると一人当たりの生産が増える効果(\citeproc{ref-L061}{Bettencourt
+  et al. 2007})を入れれば、分割は不利になる。
+\item
+  \textbf{等加重の \(\Phi\) は崩壊時に機能を高く見せる。}
+  使われずに残った資源を充足と数えるためである(7.3節)。H5の判定は支出加重と必需加重でも変わらなかったが、H1は等加重の値だけで判定した。
+\item
+  \textbf{流れの計算が最適ではない。}
+  容量を超えた分を別経路へ回さないため、経路の多い構造の利点を低く見積もる。
+\item
+  \textbf{障害の大きさは仮定である。}
+  頻度や相関の実測値を使っていないため、どの構造が望ましいかを確率で重み付けできない。
+\item
+  \textbf{判定基準は、小さな試行計算を見た後に固定した。}
+  完全に結果を知らずに決めたものではない。
+\item
+  \textbf{統合型は域内生産比率も異なる。} S0 は \(s=0\)、S7 は \(s=0.5\)
+  なので、両者の差は接続の形だけによるものではない。
+\item
+  \textbf{先行研究の全文を読んでいない。} 新規性の判断は暫定である。
+\item
+  \textbf{輸送の遅延を含まない。}
+  数週間の遅れが在庫の振動を起こす可能性は調べていない。
+\end{enumerate}
+
+\subsection{今後の研究}\label{ux4ecaux5f8cux306eux7814ux7a76}
+
+最も優先するのは、機能ごとの供給圏と最小効率規模を実データで推定する研究(050)である。結論を左右する仮定を直接確かめられる。次に、障害の頻度と相関(051)、文明種子の物質の閉包(052)が続く。
+
+\section{結論}\label{ux7d50ux8ad6}
+
+文明を分けることは、それ自体では良くも悪くもない。本論文のモデルでは、次の条件が合理性を決めた。
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{費用の面}では、規模の経済が尽きる人口まで供給圏を縮めるのがよい。その人口は機能によって約78倍違う。
+\item
+  \textbf{安全の面}では、分割は最悪の事態の確率を下げるが、平均的な損失は減らさない。重要な機能を複製しない分割は、細胞が少ないうちは安全にならない。
+\item
+  \textbf{構造の面}では、すべての障害に強い形はない。モジュール型が統合型と独立型の両方に勝つという仮説は支持されなかった。
+\item
+  \textbf{長期の面}では、設備を作り直す能力が閾値を下回ると、生産の余裕があっても機能を失う。
+\item
+  \textbf{恒星間}では物資の自律がほぼ必須になるが、必要な最小構成は、今のデータでは決められない。
+\end{enumerate}
+
+「文明細胞」は、すべてを内側に持つ一つの単位としてではなく、大きさの違う機能圏の重なりとして定義し直すべきである。この結論は規模の経済の形という未検証の仮定に依存する。次の研究は、その仮定を実データで確かめることから始める。
+
+\section*{付録}\label{ux4ed8ux9332}
+\addcontentsline{toc}{section}{付録}
+
+\subsection*{付録A
+仮説の詳細}\label{ux4ed8ux9332a-ux4eeeux8aacux306eux8a73ux7d30}
+\addcontentsline{toc}{subsection}{付録A 仮説の詳細}
+
+\textbf{H1}
+文明の分散は、一定の条件下で局所的障害による文明全体の機能喪失リスクを低減する。
+
+\begin{itemize}
+\tightlist
+\item
+  対立仮説:
+  分割によって、全体機能が半分未満になる確率が下がる条件がある。
+\item
+  帰無仮説:
+  分割数を増やしても、全体機能が半分未満になる確率は変わらない。
+\item
+  検証方法: 独立な局所障害(D12)を与え、N=1 と N=32 で
+  P(最悪時Φ\textless0.5) を比較(EXP-104)。独立障害の二項分布と照合。
+\item
+  必要データ: 細胞単位の障害頻度と空間相関の実測(未取得)
+\end{itemize}
+
+\textbf{H2}
+分散を過度に進めると、設備重複と規模の経済の喪失によって維持コストが増大する。
+
+\begin{itemize}
+\tightlist
+\item
+  対立仮説: ある分割数を超えると一人当たり必要労働が増える。
+\item
+  帰無仮説: 分割数を増やしても一人当たり必要労働は増えない。
+\item
+  検証方法:
+  MVC-R1の係数で分割数を掃引し、パラメータ標本で頑健性を確認(EXP-101,
+  102)。
+\item
+  必要データ: 品目別の最小効率規模(未取得)
+\end{itemize}
+
+\textbf{H3}
+自律性と接続性の間には、単純なトレードオフでは表現できない関係が存在する。
+
+\begin{itemize}
+\tightlist
+\item
+  対立仮説:
+  両方が高い設計が存在し、接続の効果は自律性の水準によって変わる。
+\item
+  帰無仮説: 同一予算では自律性と接続性は常に一方が上がれば他方が下がる。
+\item
+  検証方法: 域内生産比率×輸送予算の格子で A と Φ を評価(EXP-105)。
+\item
+  必要データ: 地域別の自給率と交易容量の実測
+\end{itemize}
+
+\textbf{H4}
+文明の最適分割規模は、エネルギー価格、輸送コスト、自動化率、資源分布、障害発生条件によって変化する。
+
+\begin{itemize}
+\tightlist
+\item
+  対立仮説: 条件により最適分割規模が変わる。
+\item
+  帰無仮説: 最適分割規模はこれらの条件に依存しない。
+\item
+  検証方法:
+  各条件を一因子ずつ範囲の下限と上限へ動かし、最適分割数の比を測る(EXP-102,
+  104。資源分布は基準固定後に追加したEXP-113)。
+\item
+  必要データ: 輸送費用関数、資源分布の実測
+\end{itemize}
+
+\textbf{H5}
+適度なモジュール性を持つネットワークは、特定の障害条件下で完全接続型および完全分離型よりも高い機能維持能力を持つ。
+
+\begin{itemize}
+\tightlist
+\item
+  対立仮説: S7が両者を上回る障害条件がある。
+\item
+  帰無仮説:
+  モジュール型(S7)は完全統合型(S0)と完全独立型(S8)の少なくとも一方を上回らない。
+\item
+  検証方法:
+  同一の配置・乱数でS7−S0、S7−S8の対応のある差を評価(EXP-103)。
+\item
+  必要データ: 実ネットワークの障害伝播記録
+\end{itemize}
+
+\textbf{H6}
+文明の長期的な存続には、生産能力に加えて生産設備の再生産能力が必要である。
+
+\begin{itemize}
+\tightlist
+\item
+  対立仮説: 更新能力に閾値があり、下回ると余裕に関係なく機能を失う。
+\item
+  帰無仮説:
+  設備更新能力が低くても生産能力の余裕があれば長期の機能は保たれる。
+\item
+  検証方法:
+  縮約モデルの分岐(命題5)と、更新能力を掃引した100年計算(EXP-107)。
+\item
+  必要データ: 設備別の寿命と母機の構成
+\end{itemize}
+
+\textbf{H7}
+恒星間移住を想定した文明では、外部供給からの独立性の価値が高くなる。
+
+\begin{itemize}
+\tightlist
+\item
+  対立仮説:
+  所要時間が閾値を超えると自給が有利になり、恒星間の所要時間は閾値を超える。
+\item
+  帰無仮説: 自給と外部供給の費用の優劣は供給所要時間に依存しない。
+\item
+  検証方法: 供給遅延に対する自給の損益分岐 L* を計算(EXP-110)。
+\item
+  必要データ: 備蓄の保有費用、実証された推進性能
+\end{itemize}
+
+\textbf{H8}
+輸送可能な文明の最小構成は、定常状態の文明の最小構成と異なる。
+
+\begin{itemize}
+\tightlist
+\item
+  対立仮説: 異なる。
+\item
+  帰無仮説: 移動・再構築の最小人口と設備は定常状態の最小値に等しい。
+\item
+  検証方法:
+  定常(MVC-R1)、移動期間、再構築開始時の最小規模を個別に計算(EXP-110)。
+\item
+  必要データ: 閉鎖生命維持、人口増加率、現地製造比率の実証
+\end{itemize}
+
+\subsection*{付録B
+数式の導出と証明}\label{ux4ed8ux9332b-ux6570ux5f0fux306eux5c0eux51faux3068ux8a3cux660e}
+\addcontentsline{toc}{subsection}{付録B 数式の導出と証明}
+
+\textbf{式(6.1)の導出。} \(B^{\!\top}F=q\) のもとで
+\(\tfrac12\sum_e d_eF_e^2\) を最小にする。未定乗数を \(\phi\) とすると
+\(d_eF_e=(B\phi)_e\)、すなわち \(F=WB\phi\) となる。保存則に代入して
+\(B^{\!\top}WB\,\phi=q\)。左辺の行列は重み付きラプラシアンで、連結成分ごとに定数ベクトルを核に持つ。成分ごとに
+\(q\) の和が0なら解があり、\(F\) は \(\phi\)
+の定数の不定性によらない。\(\square\)
+
+\textbf{命題3の証明。} 細胞 \(i\) の稼働を
+\(X_i\in\{0,1\}\)、\(\Pr(X_i=0)=p\) とする。独立なら
+\(\bar X=\frac1N\sum X_i\) の期待値は \(1-p\)、分散は
+\(p(1-p)/N\)、\(\Pr(\bar X=0)=p^N\)。細胞どうしが融通できず、各細胞が自給することが前提である。障害に相関があると分散は
+\(p(1-p)[1/N+(1-1/N)\varrho]\) となり、\(N\) を増やしても相関
+\(\varrho\) のぶんは消えない。\(\square\)
+
+\textbf{式(7.4)の導出。} 供給圏の人口を \(C\) とすると、機能 \(s\)
+の産出1単位当たりの労働は、生産に \(l_s(P_s/C)^{1-a}\)、輸送に
+\(a_{{\rm tr},s}l_{\rm tr}\,g\sqrt{C/\rho}/d_0\) かかる。\(C\)
+で微分して0とおくと
+\[(1-a)\,l_sP_s^{1-a}C^{a-2}=\tfrac12\,\frac{a_{{\rm tr},s}l_{\rm tr}\,g}{d_0\sqrt\rho}\,C^{-1/2}\]
+となり、\(C\) について解くと式(7.4)を得る。右辺に \(\Pi\)
+は現れない。\(C<P_s\) の範囲で最小規模の制約がある場合は、折れ点
+\(C=P_s\) が最適になる。\(\square\)
+
+\textbf{命題5の証明。} \(f(h)\) を式(8.1)の右辺とする。不足のある領域
+\((1+m)h<1\) では
+\(f(h)=h\,\{(1+m)\eta[\delta+\rho(1-h)]-\delta\}\)。波括弧の中は \(h\)
+の狭義減少関数で、\(h\to0\) の値は
+\((1+m)\eta(\delta+\rho)-\delta\)、その符号は \(\eta-\eta_c\)
+と同じである。不足のない領域では
+\(f(h)=\eta(\delta+\rho)-(\delta+\eta\rho)h\)
+で、これも狭義減少である。\(\eta<\eta_c\) のとき、不足のある領域で
+\(f<0\) となり、境界で連続なので不足のない領域でも \(f<0\)。よって \(h\)
+は0へ減る。\(\eta>\eta_c\) のとき、\(h\) が小さいところで
+\(f>0\)、\(h=1\) で \(f=(\eta-1)\delta\le0\)。\(f(h)/h\)
+は全域で狭義減少なので、正の零点は一つで、その前後で \(f\)
+の符号は正から負に変わる。よって安定である。\(\square\)
+
+平衡点は、不足のない場合
+\(h^\ast=\eta(\delta+\rho)/(\delta+\eta\rho)\)、不足のある場合
+\(h^\ast=1+\frac{\delta}{\rho}\bigl(1-\frac1{(1+m)\eta}\bigr)\) である。
+
+\textbf{式(12.2)の導出。} 産出 \(x\) が率 \(g\) で増えるには、中間投入
+\(Ax\)、設備の更新と増設
+\((\delta+g)b\,k^{\!\top}x\)、働く人とその家族の消費
+\(q\,c\,(l^{\!\top}x)/\lambda\) を産出で賄う必要がある。余りがない場合
+\(x=M(g)x\)、すなわち \(M(g)\) は固有値1を持つ。\(M(g)\) は非負で \(g\)
+について増加するので、最大固有値も増加し、\(g\) は一つに定まる。
+
+\textbf{式(12.3)の導出。} 設備 \(K\) は \(\dot K=(g-\delta)K\)
+に従い、\(T\) 年で目標1に達するには \(K_0=e^{-(g-\delta)T}\)
+が要る。その間に作る設備の総量は
+\(\int_0^T gK\,dt=\frac{g}{g-\delta}(1-K_0)\) で、\((1-\psi)\)
+は持参品である。完成後の年々の更新は \(\delta\) なので、\(H\)
+年分の持参品 \((1-\psi)\delta H\) を加える。
+
+\subsection*{付録C
+パラメータ一覧}\label{ux4ed8ux9332c-ux30d1ux30e9ux30e1ux30fcux30bfux4e00ux89a7}
+\addcontentsline{toc}{subsection}{付録C パラメータ一覧}
+
+根拠区分は A 実データ、B 文献、C 本研究の仮定、D
+導出である。範囲は探索範囲で、信頼区間ではない。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1875}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0729}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0729}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0729}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0729}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0729}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.4479}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+パラメータ
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+中心値
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+範囲
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+単位
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+根拠
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+備考
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+総人口 Π & 1000 & 100--8000 & 百万人 & C & 5 &
+比較のため固定する量。特定の都市圏を表さない \\
+人口密度 & 264 & 100--1000 & 人/km2 & D & 1 & MVC-R1
+S1(q=0.7)の一人当たり面積3792m2の逆数 \\
+基準輸送距離 & 100 & 50--300 & km & C & 1 &
+日本2014年の運輸投入係数に対応する平均輸送距離の仮定。出典未取得 \\
+平均距離の幾何係数 & 0.38 & 0.33--0.6 & - & D & 0 &
+正六角形の商圏の中心までの平均距離 0.377√(面積)。道路の迂回は未考慮 \\
+設備費の規模指数 a & 0.7 & 0.6--0.9 & - & C & 2 &
+設備費∝能力\^{}a。文献の代表値の範囲を想定した仮定(L131,
+L132は原文未確認) \\
+生産設備予算 & 1.3 & 1.05--1.8 & - & C & 5 &
+規模の経済を完全に使った場合の必要設備に対する比 \\
+輸送インフラ予算 & 1.0 & 0.2--5.0 & - & C & 5 &
+全交易可能財の総産出を無作為な2点間の平均距離(領域の一辺の0.52倍)運ぶ能力に対する比 \\
+域内生産比率 s & 0.5 & 0.0--1.0 & - & C & 5 &
+需要に比例して各細胞に配置する生産能力の割合。残りは専門細胞に置く \\
+備蓄倍率 & 1.0 & 0.25--4.0 & - & C & 5 &
+資源別の基準備蓄週数に対する倍率 \\
+不可欠投入の閾値 τ & 0.02 & 0.005--0.1 & - & C & 5 &
+投入係数がこれ以上の投入を不足すると生産が比例的に止まる \\
+輸送損失倍率 & 1.0 & 0.3--3.0 & - & C & 2 &
+資源別の基準損失率に対する倍率 \\
+資源を持たない細胞の設備費倍率 & 2.0 & 1.0--5.0 & - & C & 4 &
+燃料・鉱物・食料を資源のない細胞で生産するときの設備費 \\
+障害を受ける細胞の割合 & 0.2 & 0.05--0.4 & - & C & 5 & ― \\
+\end{longtable}
+}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1148}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1148}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1639}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1967}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2295}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1803}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+層
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+備蓄 {[}週{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+損失 {[}/1,000km{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+閾値人口 {[}百万人{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+資源をもつ細胞の割合
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+最終消費の構成比
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+電力 & 0.1 & 0.05 & 1(仮定) & 1.0 & 1.6\% \\
+燃料 & 10 & 0.01 & 5(仮定) & 0.25 & 1.7\% \\
+水 & 0.5 & 0.1 & 0.1(仮定) & 1.0 & 0.3\% \\
+食料 & 8 & 0.03 & 2.57(算出) & 0.5 & 7.9\% \\
+鉱物・金属 & 8 & 0.005 & 23.2(算出) & 0.25 & 0.3\% \\
+工業製品 & 6 & 0.005 & 72.8(算出) & 1.0 & 3.3\% \\
+設備・建設 & 8 & 0.005 & 67.6(算出) & 1.0 & 2.0\% \\
+サービス & 0.1 & 0.0 & 0.2(仮定) & 1.0 & 82.9\% \\
+\end{longtable}
+}
+
+第000論文から引き継いだ72パラメータは、第000論文の付録と管理表に示す。
+
+\subsection*{付録D
+アルゴリズム}\label{ux4ed8ux9332d-ux30a2ux30ebux30b4ux30eaux30baux30e0}
+\addcontentsline{toc}{subsection}{付録D アルゴリズム}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{入力: 接続 G, 細胞数 N, 域内生産比率 s, 各予算, 障害 d(t)}
+\NormalTok{設計: 生産能力を s と専門細胞へ配分 → 設備予算を満たす能力倍率を二分法で決定}
+\NormalTok{      平常時の流れを式(6.1)で計算 → 輸送予算を設計流に比例して辺へ配分}
+\NormalTok{各週 t:}
+\NormalTok{  1. 障害を能力、辺、労働、需要、更新能力へ適用}
+\NormalTok{  2. 必要な投資 = 除却 + 損耗の復旧}
+\NormalTok{  3. 連結成分ごとに稼働率をそろえ、需要と備蓄の補充を計画}
+\NormalTok{  4. 手持ち÷必要量をそろえる流れを計算し、容量で切り、在庫を超える搬出を削る}
+\NormalTok{  5. 充足率 r を求め、不可欠投入の最小値で生産を縛る(式6.2)}
+\NormalTok{  6. 在庫(式5.1)と設備(式7.7)を更新し、Φ ほかを記録}
+\end{Highlighting}
+\end{Shaded}
+
+1週当たりの計算量は、細胞数 \(N\)、辺数 \(E\) に対し \(O(N^2+E)\)
+で、最初の擬似逆行列に \(O(N^3)\) かかる。
+
+\subsection*{付録E
+実験の設定}\label{ux4ed8ux9332e-ux5b9fux9a13ux306eux8a2dux5b9a}
+\addcontentsline{toc}{subsection}{付録E 実験の設定}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0897}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2564}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2692}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3846}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+内容
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+データ種別
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+主な設定
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+EXP-101 & 文明の分割数と維持コスト & 仮定+実測係数 & q=0.7 \\
+EXP-102 & 最適分割規模の条件依存性 & 仮定+実測係数 &
+n=240、seed=20261231、population\_m=1000 \\
+EXP-103 & 接続構造の比較 & 合成データ(接続・配置)+実測係数+仮定 &
+seeds=48、weeks=280 \\
+EXP-104 & 文明細胞数と機能維持 & 合成データ(接続・配置)+実測係数+仮定 &
+excluded=S0 の N≥512(辺数が13万を超え計算負荷が大きい) \\
+EXP-105 & 自律性と接続性の相図 & 合成データ(接続・配置)+実測係数+仮定 &
+structure=S7、seeds=8 \\
+EXP-106 & 自律性の時間依存 & 合成データ(接続・配置)+実測係数+仮定 &
+samples=120、seed=20261231、weekly\_years=50 \\
+EXP-107 & 設備更新の分岐と復旧 & 合成データ(接続・配置)+実測係数+仮定 &
+weeks=5200 \\
+EXP-108 & 臨界現象と有限サイズ効果 & 合成データ(ネットワーク) &
+er\_mean\_degree=4、seeds\_percolation=60 \\
+EXP-109 & 大域感度と順位の頑健性 & 合成データ(接続・配置)+実測係数+仮定
+& n=480、seed=20261231 \\
+EXP-110 & 供給遅延・三つの最小規模・文明種子 & 解析+仮定 &
+n=4000、seed=20261231 \\
+EXP-111 & 多目的設計の非劣解 & 合成データ(接続・配置)+実測係数+仮定 &
+n=1200、seed=20261231 \\
+EXP-112 & 検証 & 検証 & ― \\
+EXP-113 & 最適な細胞数の条件依存(動的) &
+合成データ(接続・配置)+実測係数+仮定 &
+seeds=24、structure=S7、weeks=90 \\
+\end{longtable}
+}
+
+障害の内容は次のとおりである。規模と期間はすべて仮定である。
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+記号 & 内容 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+D0 & 平常 \\
+D1 & 外部供給の一時停止(12週) \\
+D2 & 長期の物流制限(容量0.3倍, 3年) \\
+D3 & 広域災害(近接25\%の細胞) \\
+D4 & エネルギー供給3割減(2年) \\
+D5 & 輸送費用の増大(恒久) \\
+D6 & 人口減少(5年で生産者15\%減, 需要8\%減) \\
+D7 & 設備更新能力の低下(0.3倍, 5年) \\
+D8 & 空間的に相関する単一資源の供給障害(26週) \\
+D9 & 技術進歩(能力+2\%/年) \\
+D10 & 高度自動化(能力+20\%, 電力需要増) \\
+D11 & 大規模エネルギー供給(能力2倍) \\
+D12 & 独立な局所障害(26週) \\
+D13 & 交易を通じて伝播する障害 \\
+\end{longtable}
+}
+
+\subsection*{付録F
+データと再現方法}\label{ux4ed8ux9332f-ux30c7ux30fcux30bfux3068ux518dux73feux65b9ux6cd5}
+\addcontentsline{toc}{subsection}{付録F データと再現方法}
+
+データの出典、取得日、ライセンスはリポジトリの
+\texttt{data/data\_catalog.csv} にある。結果は次の手順で再現できる。
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{uv sync}
+\NormalTok{uv run python experiments/run\_multicell.py}
+\NormalTok{uv run python scripts/make\_figures\_001.py}
+\NormalTok{uv run python scripts/build\_paper\_001.py}
+\end{Highlighting}
+\end{Shaded}
+
+各実験の設定、乱数、データのハッシュ値は
+\texttt{results/EXP-1xx/run.json} に記録した。
+
+\section*{参考文献}\label{ux53c2ux8003ux6587ux732e}
+\addcontentsline{toc}{section}{参考文献}
+
+†は書誌情報だけを確認した文献を示す。
+
+\protect\phantomsection\label{refs}
+\begin{CSLReferences}{1}{1}
+\bibitem[\citeproctext]{ref-L034}
+Albert, Réka, Hawoong Jeong, and Albert-László Barabási. 2000. {``{Error
+and attack tolerance of complex networks}.''} \emph{Nature} 406 (6794):
+378--82. \url{https://doi.org/10.1038/35019019}.
+
+\bibitem[\citeproctext]{ref-L133}
+Alesina, Alberto, and Enrico Spolaore. 1995. {``{On the Number and Size
+of Nations}.''} \emph{National Bureau of Economic Research}, ahead of
+print. \url{https://doi.org/10.3386/w5050}.
+
+\bibitem[\citeproctext]{ref-L099}
+Anderson, P. W. 1972. {``{More Is Different}.''} \emph{Science} 177
+(4047): 393--96. \url{https://doi.org/10.1126/science.177.4047.393}.
+
+\bibitem[\citeproctext]{ref-L088}
+Anonymous. 2002. {``{Human society as an emerging global superorganism:
+A biological perspective}.''} In \emph{Evolution, Order and Complexity}.
+Routledge. \url{https://doi.org/10.4324/9780203013151-11}.
+
+\bibitem[\citeproctext]{ref-L143}
+Ashby, W. Ross. 1991. {``{Requisite Variety and Its Implications for the
+Control of Complex Systems}.''} In \emph{Facets of Systems Science}.
+Springer US. \url{https://doi.org/10.1007/978-1-4899-0718-9_28}.
+
+\bibitem[\citeproctext]{ref-L114}
+BAGROW, JAMES P., SUNE LEHMANN, and YONG-YEOL AHN. 2015. {``{Robustness
+and modular structure in networks}.''} \emph{Network Science} 3 (4):
+509--25. \url{https://doi.org/10.1017/nws.2015.21}.
+
+\bibitem[\citeproctext]{ref-L116}
+Bak, Per, Chao Tang, and Kurt Wiesenfeld. 1987. {``{Self-organized
+criticality: An explanation of the 1/ f noise}.''} \emph{Physical Review
+Letters} 59 (4): 381--84.
+\url{https://doi.org/10.1103/PhysRevLett.59.381}.
+
+\bibitem[\citeproctext]{ref-L103}
+Barabási, Albert-László, and Réka Albert. 1999. {``{Emergence of Scaling
+in Random Networks}.''} \emph{Science} 286 (5439): 509--12.
+\url{https://doi.org/10.1126/science.286.5439.509}.
+
+\bibitem[\citeproctext]{ref-L144}
+Beer, Stafford. 1984. {``{The Viable System Model: Its Provenance,
+Development, Methodology and Pathology}.''} \emph{Journal of the
+Operational Research Society} 35 (1): 7--25.
+\url{https://doi.org/10.1057/jors.1984.2}.
+
+\bibitem[\citeproctext]{ref-L141}
+Bertalanffy, Ludwig von. 1950. {``{The Theory of Open Systems in Physics
+and Biology}.''} \emph{Science} 111 (2872): 23--29.
+\url{https://doi.org/10.1126/science.111.2872.23}.
+
+\bibitem[\citeproctext]{ref-L127}
+Bettencourt, Luís M. A. 2013. {``{The Origins of Scaling in Cities}.''}
+\emph{Science} 340 (6139): 1438--41.
+\url{https://doi.org/10.1126/science.1235823}.
+
+\bibitem[\citeproctext]{ref-L061}
+Bettencourt, Luís M. A., José Lobo, Dirk Helbing, Christian Kühnert, and
+Geoffrey B. West. 2007. {``{Growth, innovation, scaling, and the pace of
+life in cities}.''} \emph{Proceedings of the National Academy of
+Sciences} 104 (17): 7301--6.
+\url{https://doi.org/10.1073/pnas.0610172104}.
+
+\bibitem[\citeproctext]{ref-L072}
+Boyd, Matt, and Nick Wilson. 2022. {``{Island refuges for surviving
+nuclear winter and other abrupt sunlight‐reducing catastrophes}.''}
+\emph{Risk Analysis} 43 (9): 1824--42.
+\url{https://doi.org/10.1111/risa.14072}.
+
+\bibitem[\citeproctext]{ref-L111}
+Brummitt, Charles D., Raissa M. D'Souza, and E. A. Leicht. 2012.
+{``{Suppressing cascades of load in interdependent networks}.''}
+\emph{Proceedings of the National Academy of Sciences} 109 (12).
+\url{https://doi.org/10.1073/pnas.1110586109}.
+
+\bibitem[\citeproctext]{ref-L035}
+Buldyrev, Sergey V., Roni Parshani, Gerald Paul, H. Eugene Stanley, and
+Shlomo Havlin. 2010. {``{Catastrophic cascade of failures in
+interdependent networks}.''} \emph{Nature} 464 (7291): 1025--28.
+\url{https://doi.org/10.1038/nature08932}.
+
+\bibitem[\citeproctext]{ref-L036}
+Callaway, Duncan S., M. E. J. Newman, Steven H. Strogatz, and Duncan J.
+Watts. 2000. {``{Network Robustness and Fragility: Percolation on Random
+Graphs}.''} \emph{Physical Review Letters} 85 (25): 5468--71.
+\url{https://doi.org/10.1103/PhysRevLett.85.5468}.
+
+\bibitem[\citeproctext]{ref-L102}
+Carlson, J. M., and John Doyle. 2000. {``{Highly Optimized Tolerance:
+Robustness and Design in Complex Systems}.''} \emph{Physical Review
+Letters} 84 (11): 2529--32.
+\url{https://doi.org/10.1103/PhysRevLett.84.2529}.
+
+\bibitem[\citeproctext]{ref-L039}
+Carvalho, Vasco M, Makoto Nirei, Yukiko U Saito, and Alireza
+Tahbaz-Salehi. 2020. {``{Supply Chain Disruptions: Evidence from the
+Great East Japan Earthquake*}.''} \emph{The Quarterly Journal of
+Economics} 136 (2): 1255--321.
+\url{https://doi.org/10.1093/qje/qjaa044}.
+
+\bibitem[\citeproctext]{ref-L087}
+Chang, Jie, Ying Ge, Zhaoping Wu, et al. 2021. {``{Modern cities
+modelled as {`super‐cells'} rather than multicellular organisms:
+Implications for industry, goods and services}.''} \emph{BioEssays} 43
+(7): 2100041. \url{https://doi.org/10.1002/bies.202100041}.
+
+\bibitem[\citeproctext]{ref-L139}
+Clapp, Jennifer. 2017. {``{Food self-sufficiency: Making sense of it,
+and when it makes sense}.''} \emph{Food Policy} 66: 88--96.
+\url{https://doi.org/10.1016/j.foodpol.2016.12.001}.
+
+\bibitem[\citeproctext]{ref-L097}
+Clune, Jeff, Jean-Baptiste Mouret, and Hod Lipson. 2013. {``{The
+evolutionary origins of modularity}.''} \emph{Proceedings of the Royal
+Society B: Biological Sciences} 280 (1755): 20122863.
+\url{https://doi.org/10.1098/rspb.2012.2863}.
+
+\bibitem[\citeproctext]{ref-L118}
+Fisher, Michael E., and Michael N. Barber. 1972. {``{Scaling Theory for
+Finite-Size Effects in the Critical Region}.''} \emph{Physical Review
+Letters} 28 (23): 1516--19.
+\url{https://doi.org/10.1103/PhysRevLett.28.1516}.
+
+\bibitem[\citeproctext]{ref-L125}
+Gilarranz, Luis J., Bronwyn Rayfield, Gustavo Liñán-Cembrano, Jordi
+Bascompte, and Andrew Gonzalez. 2017. {``{Effects of network modularity
+on the spread of perturbation impact in experimental
+metapopulations}.''} \emph{Science} 357 (6347): 199--201.
+\url{https://doi.org/10.1126/science.aal4122}.
+
+\bibitem[\citeproctext]{ref-L146}
+Gilbert, Seth, and Nancy Lynch. 2002. {``{Brewer's conjecture and the
+feasibility of consistent, available, partition-tolerant web
+services}.''} \emph{ACM SIGACT News} 33 (2): 51--59.
+\url{https://doi.org/10.1145/564585.564601}.
+
+\bibitem[\citeproctext]{ref-D004}
+Groningen Growth and Development Centre. 2013. \emph{{World Input-Output
+Database 2013 Release, 1995--2011 (Environmental Accounts)}}.
+DataverseNL. \url{https://doi.org/10.34894/XDTAUZ}.
+
+\bibitem[\citeproctext]{ref-D001}
+Groningen Growth and Development Centre. 2016. \emph{{World Input-Output
+Database 2016 Release, 2000--2014}}. DataverseNL.
+\url{https://doi.org/10.34894/PJ2M1C}.
+
+\bibitem[\citeproctext]{ref-L085}
+Grosberg, Richard K., and Richard R. Strathmann. 2007. {``{The Evolution
+of Multicellularity: A Minor Major Transition?}''} \emph{Annual Review
+of Ecology, Evolution, and Systematics} 38 (1): 621--54.
+\url{https://doi.org/10.1146/annurev.ecolsys.36.102403.114735}.
+
+\bibitem[\citeproctext]{ref-L070}
+Haimes, Yacov Y., and Pu Jiang. 2001. {``{Leontief-Based Model of Risk
+in Complex Interconnected Infrastructures}.''} \emph{Journal of
+Infrastructure Systems} 7 (1): 1--12.
+\url{https://doi.org/10.1061/(ASCE)1076-0342(2001)7:1(1)}.
+
+\bibitem[\citeproctext]{ref-L038}
+Hallegatte, Stéphane. 2008. {``{An Adaptive Regional Input‐Output Model
+and its Application to the Assessment of the Economic Cost of
+Katrina}.''} \emph{Risk Analysis} 28 (3): 779--99.
+\url{https://doi.org/10.1111/j.1539-6924.2008.01046.x}.
+
+\bibitem[\citeproctext]{ref-L062}
+Henrich, Joseph. 2004. {``{Demography and Cultural Evolution: How
+Adaptive Cultural Processes Can Produce Maladaptive Losses---The
+Tasmanian Case}.''} \emph{American Antiquity} 69 (2): 197--214.
+\url{https://doi.org/10.2307/4128416}.
+
+\bibitem[\citeproctext]{ref-L041}
+Holling, C S. 1973. {``{Resilience and Stability of Ecological
+Systems}.''} \emph{Annual Review of Ecology and Systematics} 4 (1):
+1--23. \url{https://doi.org/10.1146/annurev.es.04.110173.000245}.
+
+\bibitem[\citeproctext]{ref-L096}
+Kashtan, Nadav, and Uri Alon. 2005. {``{Spontaneous evolution of
+modularity and network motifs}.''} \emph{Proceedings of the National
+Academy of Sciences} 102 (39): 13773--78.
+\url{https://doi.org/10.1073/pnas.0503610102}.
+
+\bibitem[\citeproctext]{ref-L098}
+Kauffman, S. A. 1969. {``{Metabolic stability and epigenesis in randomly
+constructed genetic nets}.''} \emph{Journal of Theoretical Biology} 22
+(3): 437--67. \url{https://doi.org/10.1016/0022-5193(69)90015-0}.
+
+\bibitem[\citeproctext]{ref-L004}
+Kennedy, Christopher A., Iain Stewart, Angelo Facchini, et al. 2015.
+{``{Energy and material flows of megacities}.''} \emph{Proceedings of
+the National Academy of Sciences} 112 (19): 5985--90.
+\url{https://doi.org/10.1073/pnas.1504315112}.
+
+\bibitem[\citeproctext]{ref-L002}
+Kennedy, Christopher, John Cuddihy, and Joshua Engel‐Yan. 2007. {``{The
+Changing Metabolism of Cities}.''} \emph{Journal of Industrial Ecology}
+11 (2): 43--59. \url{https://doi.org/10.1162/jie.2007.1107}.
+
+\bibitem[\citeproctext]{ref-L071}
+King, Nick, and Aled Jones. 2021. {``{An Analysis of the Potential for
+the Formation of {`Nodes of Persisting Complexity'}}.''}
+\emph{Sustainability} 13 (15): 8161.
+\url{https://doi.org/10.3390/su13158161}.
+
+\bibitem[\citeproctext]{ref-L108}
+Kivela, M., A. Arenas, M. Barthelemy, J. P. Gleeson, Y. Moreno, and M.
+A. Porter. 2014. {``{Multilayer networks}.''} \emph{Journal of Complex
+Networks} 2 (3): 203--71. \url{https://doi.org/10.1093/comnet/cnu016}.
+
+\bibitem[\citeproctext]{ref-L134}
+Kloosterman, Robert C., and Sako Musterd. 2001. {``{The Polycentric
+Urban Region: Towards a Research Agenda}.''} \emph{Urban Studies} 38
+(4): 623--33. \url{https://doi.org/10.1080/00420980120035259}.
+
+\bibitem[\citeproctext]{ref-L128}
+Krugman, Paul. 1991. {``{Increasing Returns and Economic Geography}.''}
+\emph{Journal of Political Economy} 99 (3): 483--99.
+\url{https://doi.org/10.1086/261763}.
+
+\bibitem[\citeproctext]{ref-L145}
+Lamport, Leslie, Robert Shostak, and Marshall Pease. 1982. {``{The
+Byzantine Generals Problem}.''} \emph{ACM Transactions on Programming
+Languages and Systems} 4 (3): 382--401.
+\url{https://doi.org/10.1145/357172.357176}.
+
+\bibitem[\citeproctext]{ref-L007}
+Leontief, Wassily W. 1936. {``{Quantitative Input and Output Relations
+in the Economic Systems of the United States}.''} \emph{The Review of
+Economics and Statistics} 18 (3): 105.
+\url{https://doi.org/10.2307/1927837}.
+
+\bibitem[\citeproctext]{ref-L091}
+Marshall, Wallace F, Kevin D Young, Matthew Swaffer, et al. 2012.
+{``{What determines cell size?}''} \emph{BMC Biology} 10 (1): 101.
+\url{https://doi.org/10.1186/1741-7007-10-101}.
+
+\bibitem[\citeproctext]{ref-L123}
+MAY, ROBERT M. 1972. {``{Will a Large Complex System be Stable?}''}
+\emph{Nature} 238 (5364): 413--14.
+\url{https://doi.org/10.1038/238413a0}.
+
+\bibitem[\citeproctext]{ref-L051}
+Metzger, Philip T., Anthony Muscatello, Robert P. Mueller, and James
+Mantovani. 2013. {``{Affordable, Rapid Bootstrapping of the Space
+Industry and Solar System Civilization}.''} \emph{Journal of Aerospace
+Engineering} 26 (1): 18--29.
+\url{https://doi.org/10.1061/(ASCE)AS.1943-5525.0000236}.
+
+\bibitem[\citeproctext]{ref-L086}
+Michod, Richard E. 2007. {``{Evolution of individuality during the
+transition from unicellular to multicellular life}.''} \emph{Proceedings
+of the National Academy of Sciences} 104 (suppl\_1): 8613--18.
+\url{https://doi.org/10.1073/pnas.0701489104}.
+
+\bibitem[\citeproctext]{ref-L009}
+Miller, Ronald E., and Peter D. Blair. 2009. \emph{{Input-Output
+Analysis}}. Cambridge University Press.
+\url{https://doi.org/10.1017/CBO9780511626982}.
+
+\bibitem[\citeproctext]{ref-L154}
+Moses, Matthew S., and Gregory S. Chirikjian. 2020. {``{Robotic
+Self-Replication}.''} \emph{Annual Review of Control, Robotics, and
+Autonomous Systems} 3 (1): 1--24.
+\url{https://doi.org/10.1146/annurev-control-071819-010010}.
+
+\bibitem[\citeproctext]{ref-L109}
+Motter, Adilson E., and Ying-Cheng Lai. 2002. {``{Cascade-based attacks
+on complex networks}.''} \emph{Physical Review E} 66 (6): 065102.
+\url{https://doi.org/10.1103/PhysRevE.66.065102}.
+
+\bibitem[\citeproctext]{ref-L138}
+Neumann, J. V. 1945. {``{A Model of General Economic Equilibrium}.''}
+\emph{The Review of Economic Studies} 13 (1): 1.
+\url{https://doi.org/10.2307/2296111}.
+
+\bibitem[\citeproctext]{ref-L106}
+Newman, M. E. J. 2003. {``{The Structure and Function of Complex
+Networks}.''} \emph{SIAM Review} 45 (2): 167--256.
+\url{https://doi.org/10.1137/S003614450342480}.
+
+\bibitem[\citeproctext]{ref-L105}
+Newman, M. E. J. 2006. {``{Modularity and community structure in
+networks}.''} \emph{Proceedings of the National Academy of Sciences} 103
+(23): 8577--82. \url{https://doi.org/10.1073/pnas.0601602103}.
+
+\bibitem[\citeproctext]{ref-L148}
+Olfati-Saber, Reza, J. Alex Fax, and Richard M. Murray. 2007.
+{``{Consensus and Cooperation in Networked Multi-Agent Systems}.''}
+\emph{Proceedings of the IEEE} 95 (1): 215--33.
+\url{https://doi.org/10.1109/JPROC.2006.887293}.
+
+\bibitem[\citeproctext]{ref-L136}
+Ostrom, Elinor. 2010. {``{Beyond Markets and States: Polycentric
+Governance of Complex Economic Systems}.''} \emph{American Economic
+Review} 100 (3): 641--72. \url{https://doi.org/10.1257/aer.100.3.641}.
+
+\bibitem[\citeproctext]{ref-L135}
+Ostrom, Vincent, Charles M. Tiebout, and Robert Warren. 1961. {``{The
+Organization of Government in Metropolitan Areas: A Theoretical
+Inquiry}.''} \emph{American Political Science Review} 55 (4): 831--42.
+\url{https://doi.org/10.2307/1952530}.
+
+\bibitem[\citeproctext]{ref-L140}
+Puma, Michael J, Satyajit Bose, So Young Chon, and Benjamin I Cook.
+2015. {``{Assessing the evolving fragility of the global food
+system}.''} \emph{Environmental Research Letters} 10 (2): 024007.
+\url{https://doi.org/10.1088/1748-9326/10/2/024007}.
+
+\bibitem[\citeproctext]{ref-L147}
+Schneider, Fred B. 1990. {``{Implementing fault-tolerant services using
+the state machine approach: a tutorial}.''} \emph{ACM Computing Surveys}
+22 (4): 299--319. \url{https://doi.org/10.1145/98163.98167}.
+
+\bibitem[\citeproctext]{ref-L100}
+Simon, Herbert A. 1991. {``{The Architecture of Complexity}.''} In
+\emph{Facets of Systems Science}. Springer US.
+\url{https://doi.org/10.1007/978-1-4899-0718-9_31}.
+
+\bibitem[\citeproctext]{ref-L124}
+Stouffer, Daniel B., and Jordi Bascompte. 2011. {``{Compartmentalization
+increases food-web persistence}.''} \emph{Proceedings of the National
+Academy of Sciences} 108 (9): 3648--52.
+\url{https://doi.org/10.1073/pnas.1014353108}.
+
+\bibitem[\citeproctext]{ref-L107}
+Strogatz, Steven H. 2001. {``{Exploring complex networks}.''}
+\emph{Nature} 410 (6825): 268--76.
+\url{https://doi.org/10.1038/35065725}.
+
+\bibitem[\citeproctext]{ref-L104}
+Watts, Duncan J., and Steven H. Strogatz. 1998. {``{Collective dynamics
+of {`small-world'} networks}.''} \emph{Nature} 393 (6684): 440--42.
+\url{https://doi.org/10.1038/30918}.
+
+\bibitem[\citeproctext]{ref-L089}
+West, Geoffrey B., James H. Brown, and Brian J. Enquist. 1997. {``{A
+General Model for the Origin of Allometric Scaling Laws in Biology}.''}
+\emph{Science} 276 (5309): 122--26.
+\url{https://doi.org/10.1126/science.276.5309.122}.
+
+\bibitem[\citeproctext]{ref-L083}
+West, Stuart A., Roberta M. Fisher, Andy Gardner, and E. Toby Kiers.
+2015. {``{Major evolutionary transitions in individuality}.''}
+\emph{Proceedings of the National Academy of Sciences} 112 (33):
+10112--19. \url{https://doi.org/10.1073/pnas.1421402112}.
+
+\bibitem[\citeproctext]{ref-L142}
+Wiener, Norbert. 2019. \emph{{Cybernetics or Control and Communication
+in the Animal and the Machine}}. The MIT Press.
+\url{https://doi.org/10.7551/mitpress/11810.001.0001}.
+
+\bibitem[\citeproctext]{ref-L001}
+Wolman, Abel. 1965. {``{The Metabolism of Cities}.''} \emph{Scientific
+American} 213 (3): 178--90.
+\url{https://doi.org/10.1038/scientificamerican0965-178}.
+
+\bibitem[\citeproctext]{ref-D010}
+World Bank. 2026. \emph{{World Development Indicators}}.
+\href{https://api.worldbank.org/v2/}{Https://api.worldbank.org/v2/}.
+
+\end{CSLReferences}
+
+\end{document}

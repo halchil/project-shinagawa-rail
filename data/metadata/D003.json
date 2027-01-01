@@ -1,0 +1,11 @@
+{
+  "id": "D003",
+  "file": "wiod2016_exchange_rates.xlsx",
+  "url": "https://dataverse.nl/api/access/datafile/199097",
+  "license": "CC BY 4.0",
+  "title": "WIOD 2016 Release: Exchange Rates",
+  "doi": "10.34894/PJ2M1C",
+  "retrieved_at": "2026-12-31T03:15:16+00:00",
+  "bytes": 19308,
+  "sha256": "0d5b270867d604f484b44f75768f4e22c5cc1c0292f6a06f8eabd1ab20e4c3cc"
+}

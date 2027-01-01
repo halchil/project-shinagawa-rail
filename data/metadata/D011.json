@@ -1,0 +1,11 @@
+{
+  "id": "D011",
+  "file": "wb_AG.LND.TOTL.K2.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: AG.LND.TOTL.K2 陸地面積 [km2]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:26+00:00",
+  "bytes": 1355037,
+  "sha256": "5830bca1ae6df9ec85b29307aed6a391ac6c09b8f4911d26f29c0df57d0d9b4f"
+}

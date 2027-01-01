@@ -1,0 +1,285 @@
+% 生成物。編集は paper_ja.tmpl.tex
+\documentclass[a4paper,10pt]{ltjsarticle}
+\usepackage[haranoaji]{luatexja-preset}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,array,tabularx,geometry,caption,float}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\geometry{margin=23mm}
+\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small}
+\newtheorem{thm}{定理}
+\newtheorem{lem}{補題}
+\newtheorem{prop}{命題}
+\renewcommand{\proofname}{証明}
+\newcommand{\pd}{\partial}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\title{ワームホールのスカラー場は喉を越えて奇関数に延ばせるか\\{\large beyond Horndeski 解の喉近傍展開と、奇関数延長の解析的な反証}}
+\author{プロジェクト・シナガワレイル　WH-03A\thanks{作業稿。査読を受けていない。導出・計算・執筆は AI(Claude)が行い、人による検証は済んでいない。}}
+\date{2027年1月1日}
+\begin{document}
+\maketitle
+\begin{abstract}
+Bakopoulos、Charmousis、Kanti のワームホール解では、スカラー場 $\phi$ が喉をはさんで奇関数になるとされる。本稿は、その記述が解の動径プロファイルと両立するか、また右側の解を奇関数として左へ延ばした配位(E2)が場の方程式を満たすかを調べた。
+第一に、印刷された喉での一次係数 $\phi_1$ は $d\phi/dr$ の値であり、喉を覆う座標 $\ell$ による微分 $d\phi/d\ell$ は喉で零になる。原論文の図5も $d\phi/dr$ を $\ell$ の関数として描いたものに近い。一次項を文字どおりに採ると、喉で $X$ が理論関数の実数の定義域を外れ、作用を定義できない。
+第二に、E2 の左側で $g_{tt}$ の方程式の残差を閉形式で求めた。$0<\lambda<1$、$0<\alpha\le M^2/\lambda^3(2-\lambda)^3$ の全域で、喉を除く左側の全ての点で正であり、零になる点はない。E2 が解になるのは $\alpha=0$ に限られる。この反証は喉の特異点の扱いに依存せず、原論文の $F_5$ の印刷式に疑いがあることにも依存しない。
+したがって、奇関数延長は喉の接合を論じる前に棄却される。偶関数延長(E1)は左右とも方程式を満たす。その喉での弱解性は WH-03B で扱う。
+\end{abstract}
+\renewcommand{\abstractname}{Abstract}
+\begin{abstract}
+In the wormhole of Bakopoulos, Charmousis and Kanti the scalar field is described as an odd function across the throat. We test this against their own radial profile. (i) The printed linear coefficient is $d\phi/dr$ at the throat, whereas $d\phi/d\ell$ vanishes there; taken literally, the linear term puts $X$ outside the real domain of the theory functions. (ii) For the odd continuation of the right-hand solution we derive the $tt$ residual in closed form. For $0<\lambda<1$ and $0<\alpha\le M^2/\lambda^3(2-\lambda)^3$ it is strictly positive at every point of the left side, so the odd continuation is not a solution unless $\alpha=0$. The argument uses only points away from the throat and is insensitive to the suspected misprint in $F_5$. The even continuation satisfies the bulk equations on both sides; whether it is a weak solution at the throat is treated separately (WH-03B). This is an unreviewed working paper produced by an AI system.
+\end{abstract}
+
+\section*{判定表}
+\begin{table}[H]\centering\small
+\caption{版・延長・パラメータごとの判定。「修正式」は $F_5$ の分母を $y^3$、「印刷式」は $y^5$ とする理論。}\label{t:judge}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{28mm}>{\raggedright\arraybackslash}p{22mm}>{\raggedright\arraybackslash}p{27mm}LL}\toprule
+対象 & 作用 & 範囲 & 成立する式・破れる最初の式 & 根拠\\\midrule
+原著の一次項 $\phi_1\ell$ & 修正式・印刷式とも & 許容域の全て & 喉で $X$ が実数の定義域の外。作用を定義できない & 証明(命題\ref{p:dom})\\
+E1(偶)の左右 & 修正式 & $r>r_0$、$r\ne r_*$ & 4成分とも成立 & 右側の解の成立から反射で従う。右側は $E_N$ を記号計算、全成分を90桁で確認\\
+E2(奇)の右 & 修正式 & 同上 & 4成分とも成立 & 同上\\
+E2(奇)の左 & 修正式 & $0<\lambda<1$、$0<\alpha\le\alpha_{\max}$、全ての $\ell<0$ & $N$(すなわち $tt$)の方程式が全点で破れる & 証明(定理\ref{t:main})\\
+E2 の左右 & $G_2,G_4,F_4$ は付録A、$G_3,G_5,F_5$ は任意 & 同上 & 各 $|\ell|$ で、右か左の少なくとも一方の $N$ の方程式が破れる & 証明(定理\ref{c:odd})\\
+E1、E2 & 印刷式 & 基準値 & 右側から破れる($N$) & 記号計算と数値\\
+E2 & 修正式 & $\alpha=0$ & 4成分とも成立 & 作用が $\phi\to-\phi$ で不変\\
+E2 の左 & 修正式 & 小さい根 $r_0^-$ の枝 & 開区間では破れる。孤立点で $E_N=0$ になり得る & 証明(\ref{s:dom}節)\\\bottomrule
+\end{tabularx}\end{table}
+
+\section{何が問題か}
+ワームホールの喉は、球の半径 $r$ が最小値 $r_0$ をとる面である。$r$ は喉で折り返すので、両側を一つの座標で覆うには
+\begin{equation}
+r^2=r_0^2+\ell^2,\qquad -\infty<\ell<\infty \label{e:l}
+\end{equation}
+のような $\ell$ を使う。$r$ の関数として書かれた解は $\ell>0$ の側だけを与える。左側をどう延ばすかは、別に決めなければならない。計量は $\ell\to-\ell$ で対称に延ばせばよい。スカラー場は、計量の対称性だけでは偶奇が決まらない。
+
+原論文\cite{bakopoulos2022}は $\phi$ を $\ell$ の奇関数とし、喉で $\phi=\phi_0+\phi_1\ell+O(\ell^3)$、$\phi_1\ne0$ と展開した。前稿 WH-03 は、この展開が解のプロファイルと合わないことと、奇関数延長で左側の方程式が破れることを指摘した。ただし、後者の根拠は一組のパラメータの数値だけだった。本稿は次の三つを分けて判定する。
+\begin{description}\setlength{\itemsep}{0pt}
+\item[問1] 動径プロファイル(原論文の式(3.1))と一次の展開(式(4.4))は両立するか。
+\item[問2] 右側の解を奇関数として延ばした配位 E2 は、喉を除く左側で場の方程式を満たすか。
+\item[問3] 原著者が意図した延長は E2 か。
+\end{description}
+
+\section{資料と、原論文の式}
+\begin{table}[htb]\centering\small
+\caption{確認した資料。詳細は \texttt{results/literature.md}。}\label{t:lit}
+\begin{tabularx}{\linewidth}{lLL}\toprule 文献 & 関係する内容 & 確認範囲\\\midrule
+原論文\cite{bakopoulos2022} & 対象の解 & arXiv v1、v2 の TeX と PDF。式(3.1)、(4.4)、図5、付録A・Bはページ画像でも確認。v3 はない。出版版の PDF は入手できず未確認\\
+Pradhan ら\cite{pradhan2026} & 同じ解の写像の折り返しと、喉での「源なしのスカラー完備化への障害」 & 要旨のみ。プレプリント\\
+Babichev ら\cite{babichev2022} & 写像の非可逆点 & WH-03 での確認を引き継ぐ\\\bottomrule
+\end{tabularx}\end{table}
+Pradhan らの要旨は、奇関数延長への障害と重なる可能性がある。本文を確認できていないので、本稿の結果の新規性は主張しない。原論文への訂正は、arXiv の版履歴と Crossref の記録では見つからなかった。
+
+原論文は $\phi'$ のプライムを、式(3.1)の直後で「動径座標 $r$ についての微分」と定義する。採用された枝は
+\begin{equation}
+h(r)=1+\frac{r^2}{2\alpha}\Bigl(1-\sqrt{1+\tfrac{8\alpha M}{r^3}}\Bigr),\qquad \phi_r\equiv\frac{d\phi}{dr}=\frac{\sqrt h-1}{r\sqrt h}\label{e:sol}
+\end{equation}
+である。式(4.4)の節では記号が $\phi'(l)$ に変わり、「$\phi'(l)$ を $l=0$ で展開し $l$ で積分した」とある。係数は $\phi_1=\lambda/[r_0(\lambda-1)]$ と印刷されている。v1 と v2 で、これらの式は同じである。
+
+以下、符号は $(-,+,+,+)$、$X=-\frac12(\pd\phi)^2$ とする。種の計量を $\bar g$、写した計量を
+\begin{equation}
+ds^2=-N^2dt^2+A^2d\ell^2+R^2d\Omega^2,\quad N=\sqrt h\equiv u,\quad R=r,\quad A=\frac{\ell}{r\,u\,w},\quad w^2=W^{-1}=1-b_1\frac{1-u}{r}\label{e:bg}
+\end{equation}
+とする。$b_1=r_0/\lambda$ である。$w(r_0)=0$ から $u(r_0)=1-\lambda$ を得る。また
+\begin{equation}
+S\equiv\sqrt{1+8\alpha M/r^3},\qquad 1-u^2=\frac{r^2(S-1)}{2\alpha},\qquad ru_r=\frac{(1-u^2)(3-S)}{4uS}\label{e:S}
+\end{equation}
+と置く。最後の式は $h$ を微分して $M$ を $S$ で消去したものである。$\ell$ は座標で、固有距離は $\int A\,d\ell$ である。数値の基準は $M=1$、$\alpha=0.3M^2$、$\lambda=0.4$ で、$r_0=3.0623M$ となる。
+
+\section{問1:喉での展開}
+\subsection{$d\phi/d\ell$ は喉で零になる}
+$0<\lambda<1$ なら $u(r_0)=1-\lambda>0$ なので、式(\ref{e:sol})の $\phi_r$ は喉で有限で、値は
+\begin{equation}
+\phi_r(r_0)=\frac{\lambda}{r_0(\lambda-1)}\label{e:phi1}
+\end{equation}
+である。これは印刷された $\phi_1$ に等しい。一方、式(\ref{e:l})から $dr/d\ell=\ell/r$ なので
+\begin{equation}
+\frac{d\phi}{d\ell}=\frac{\ell}{r}\phi_r(r)\;\longrightarrow\;0\quad(\ell\to0^\pm)\label{e:chain}
+\end{equation}
+となる。\textbf{$\phi_1$ は $d\phi/dr$ の喉での値であり、$d\phi/d\ell$ の値ではない。}右側の解の展開は
+\begin{equation}
+\phi-\phi(0)=c_2\ell^2+c_4\ell^4+O(\ell^6),\quad c_2=\frac{\phi_r}{2r_0},\quad c_4=\frac{1}{8r_0^2}\Bigl(\phi_{rr}-\frac{\phi_r}{r_0}\Bigr)\Big|_{r_0}\label{e:ser}
+\end{equation}
+で、一次の項はない。基準値では $c_2=-0.03555/M^2$、$c_4=0.003877/M^4$ である。
+
+\begin{table}[htb]\centering\small
+\caption{左側($\ell<0$)への延長と正則性。$c_2,c_4$ は式(\ref{e:ser})。}\label{t:ext}
+\begin{tabularx}{\linewidth}{lLLL}\toprule 延長 & 展開 & 微分可能性 & $X(0)$\\\midrule
+原著の一次項 & $\phi_1\ell+O(\ell^3)$ & 解析的 & $-\frac12F_0\phi_1^2\ne0$\\
+E1(偶) & $c_2\ell^2+c_4\ell^4+\cdots$ & 解析的 & $0$\\
+E2(奇) & $\sgn(\ell)(c_2\ell^2+c_4\ell^4+\cdots)$ & $C^1$。$\phi''(0^\pm)=\pm2c_2$ と跳ぶ & $0$\\\bottomrule
+\end{tabularx}\end{table}
+E1 と E2 では、$X$ を計量から直接計算しても、写像 $X=\bar X W^{-1}$ から求めても同じ値になる(差は $10^{-40}$ 以下)。
+
+\subsection{一次項を採ると作用が定義できない}
+一次項の側を正しいとみなせるかを調べる。写した理論の関数は $\bar X=-y^2$ を媒介変数として
+\begin{equation}
+X=-y^2(1-\sqrt2b_1y)\label{e:X}
+\end{equation}
+で与えられる。右辺の絶対値の最大は $y=\sqrt2/3b_1$ での $2/27b_1^2$ なので、$-X>2/27b_1^2$ では実数の $y$(喉側・遠方側の枝)がなく、$W^{-1}\ge0$ を満たす実の理論関数もない。
+
+\begin{prop}\label{p:dom}
+$0<\lambda<1$、$0\le\alpha\le M^2/\lambda^3(2-\lambda)^3$ とする。計量(\ref{e:bg})の上で $\phi=\phi_1\ell+O(\ell^3)$ と置くと、喉で $-X$ は理論関数の実数の定義域を外れる。
+\end{prop}
+\begin{proof}
+$F_0=A^{-2}(0)$ は、式(\ref{e:bg})、(\ref{e:S})から
+\begin{equation}
+F_0=\frac{(1-\lambda)^2(\lambda+r_0u_r(r_0))}{2\lambda}=\frac{1-\lambda}{4}\cdot\frac{(4-3\lambda)+(2-3\lambda)t}{1+2t},\qquad t=\frac{\alpha\lambda(2-\lambda)}{r_0^2}\label{e:F0}
+\end{equation}
+となる。これは原論文の式(B.4)と一致する。$r_0\ge M/\lambda(2-\lambda)$ と $\alpha$ の上限から $0\le t\le1$ である。(\ref{e:F0})は $t$ の単調減少関数で、$t=1$ で $(1-\lambda)/2$ になる。よって $F_0\ge(1-\lambda)/2$。$-X(0)=\frac12F_0\phi_1^2=F_0\lambda^2/2r_0^2(1-\lambda)^2$ と上限 $2\lambda^2/27r_0^2$ の比は
+\begin{equation}
+\frac{27F_0}{4(1-\lambda)^2}\ge\frac{27}{8(1-\lambda)}>1 .
+\end{equation}
+\end{proof}
+\noindent 基準値では $-X(0)=0.00962/M^2$、上限は $0.00126/M^2$ である。式(4.4)の一次項は、付録Aの式(A.6)とも両立しない。
+
+\subsection{原論文の図5は何を描いているか}
+図5(b)は $\phi'(l)$ が喉で極小値をとる曲線を示す。arXiv の図はベクトル形式なので、曲線を読み取り、同じ $\lambda=0.2$、$\alpha/r_0^2$ の値で比べた(図\ref{f:prof}(a))。描かれた値は $d\phi/dr$ を $r(\ell)$ で評価したものに近く、$d\phi/d\ell$ とは喉で全く異なる。ただし、完全には一致しない。喉での値は $\alpha/r_0^2=0.02$ から $1$ で $-0.241$ から $-0.220$ であり、式(\ref{e:phi1})の $-0.25$ から最大 12\% ずれる。$\alpha/r_0^2=3$ の曲線のずれは 21\% で、この値は $\lambda=0.2$ の許容上限 $1/\lambda(2-\lambda)=2.78$ を超えている。図5(a)は図5(b)を $\ell$ で積分したもので、奇関数になっている。
+
+一つの整合的な読み方は、$d\phi/dr$ を $\ell$ による微分と取り違えて積分した、というものである。これは曲線からの推定であり、著者に確認したものではない。
+
+\begin{figure}[htb]\centering\includegraphics[width=.97\linewidth]{figures/fig1_profile.pdf}
+\caption{(a) 原論文の図5(b)の標本(緑)と二つの微分。(b) 右側の解(青)と三つの場。計算値と、原図から読み取った値。}\label{f:prof}\end{figure}
+
+\subsection{ほかの枝で一次項を作れるか}\label{s:branch}
+$d\phi/d\ell(0)\ne0$ には、式(\ref{e:chain})から $\phi_r\sim1/\ell$ の発散が要る。種の運動項 $\bar X=-\frac12h\phi_r^2$ が有限なら、$\phi_r$ が発散するのは $h\to0$ のときに限られる。これは $\lambda\to1$ で喉が地平面に重なる極限で、$N(0)=0$ となり、通過できる喉ではない。
+
+原論文の式(3.1)にはもう一つの枝 $\phi_r=(\sqrt h+1)/r\sqrt h$ がある。これも喉で有限である。この枝は同じ $h$ で方程式を満たすが、$W^{-1}=1-b_1(1+u)/r$ となる。同じ理論($b_1$)と同じ $r_0$ では $W^{-1}(r_0)=1-(2-\lambda)/\lambda<0$ なので、左側にだけ使って計量をつなぐこともできない。
+
+\section{問2:E2 の反証}
+\subsection{左側を右側へ引き戻す}
+左側の配位を反射 $\ell\to-\ell$ で右側へ写す。$N,A,R$ は変わらない。E1 は右側の解に戻る。E2 は
+\begin{equation}
+(N,A,R,\phi)\;\longrightarrow\;(N,A,R,-\phi)\quad\text{(右側)}
+\end{equation}
+になる。作用密度を $\phi\to-\phi$ で分けると、$G_2,G_4,F_4$ を含む項は偶、$G_3,G_5,F_5$ を含む項は奇である。反射で生じるテンソル成分の符号($\ell$ の脚の数による)は座標変換の効果で、方程式が零かどうかには関係しない。奇の項があるだけでは、特定の配位を棄却できない。右側の解の上で奇の部分が消えるかを調べる必要がある。
+
+\subsection{$N$ の方程式の縮約}
+縮約作用 $L(N,A,R,\phi)$ の $N$ による変分を $E_N$ とする。
+
+\begin{lem}\label{l:id}
+$\pd\phi\ne0$、$w>0$、$y\ne\sqrt2/3b_1$ の領域で、修正式の理論の $E_N$ を配位 $(N,Aw^{-1},R,\phi)$ で評価した値は、種の理論の $E_N$ を $(N,A,R,\phi)$ で評価した値に、\textbf{場の方程式を使わずに}等しい。
+\end{lem}
+\begin{proof}
+両辺を任意の関数 $N,u,y$($R=r$ のゲージ、$A=1/u$)で計算し、差を $w$ で有理化すると恒等的に零になる(\texttt{code/derive.py})。$R$ が単調な区間では、このゲージの選択で一般性は失われない。
+\end{proof}
+\noindent $W$ が $N$ を含まないことがこの単純さの理由である。\textbf{$N$ の方程式だけを使うので、写像の可逆性は要らない。}$r_*$($W^{-1}=1/3$)でも、右辺は連続につながる。
+
+種の $N$ の方程式で $\phi$ について奇の部分は、固有長 $d\bar\ell=dr/u$ による微分をプライム、$s=u\phi_r$ として
+\begin{equation}
+E_N^{\rm odd}=8\alpha\bigl[r^2s^2s'-\bigl(s(1-u^2)\bigr)'\bigr]\label{e:odd}
+\end{equation}
+である($\bar A=1$ のゲージ)。右側の解では $s=-(1-u)/r$ で、$E_N^{\rm even}+E_N^{\rm odd}=0$ が成り立つ。E2 の左側では奇の部分だけ符号が変わるので、残差は $E_N^{\rm even}-E_N^{\rm odd}=-2E_N^{\rm odd}$ となる。式(\ref{e:odd})に $s$ と式(\ref{e:S})を入れ、$\ell$ の密度に直すと次を得る。
+
+\begin{thm}\label{t:main}
+修正式の理論で、E2 の左側の残差は
+\begin{equation}
+\boxed{\;E_N\big|_{\rm E2,\ \ell<0}=\frac{16\,\alpha\,|\ell|\,(1-u)^2}{r^3S}\,\bigl[\,3(1+u)-(1-u)S\,\bigr]\;}\label{e:main}
+\end{equation}
+である。$M>0$、$0<\lambda<1$、$0<\alpha\le M^2/\lambda^3(2-\lambda)^3$、$r_0$ を原論文の式(3.9)の根とすると、全ての $\ell<0$ で
+\begin{equation}
+E_N\ge\frac{32\,\alpha\,|\ell|\,u(1-u)^2}{r^3}>0 .\label{e:bound}
+\end{equation}
+したがって E2 は、左側のどの開区間でも場の方程式を満たさない。
+\end{thm}
+\begin{proof}
+式(\ref{e:main})は上の代入による(記号計算で差が零)。符号を調べる。$h(r_0)=(1-\lambda)^2$ と式(\ref{e:S})から
+\begin{equation}
+S(r_0)=1+\frac{2\alpha\lambda(2-\lambda)}{r_0^2}=1+2t\le3
+\end{equation}
+であり、等号は $\alpha$ が上限(二つの根が重なる)のときに限る。$S$ は $r$ とともに減るので、$r\ge r_0$ で $1<S\le3$。このとき $ru_r\ge0$ から $u\ge1-\lambda>0$ であり、$S>1$ から $u<1$ である。よって $3(1+u)-(1-u)S\ge3(1+u)-3(1-u)=6u>0$ となり、$S\le3$ と合わせて(\ref{e:bound})を得る。
+\end{proof}
+
+導出で行った操作を記録する。割った因子は $\alpha$、$1-u^2$、$S$、$r$、$u$ で、いずれも許容域で零にならない。平方根は $u>0$、$S>0$ の記号として残し、平方して消去する操作はしていない。このため余分な根は入らない。
+
+二つ目の成分も独立に破れる。シフト対称性の保存流は、種の量で $a=u_r$、$b=u/r$ として
+\begin{equation}
+J\propto8\alpha\,(a-s)\Bigl[\frac1{r^2}-(s-b)^2\Bigr]
+\end{equation}
+と因数分解できる。右側では $s-b=-1/r$ なので零である。E2 の左側では
+\begin{equation}
+J\propto\frac{8\alpha(1-u)^2}{r^3S}\bigl[3(1+u)-(1+5u)S\bigr]\label{e:J}
+\end{equation}
+となる。$\phi$ の方程式は $r^2uJ$ が定数であることを要求する。遠方では $r^2uJ\simeq16\alpha M^3/r^4\to0$ なので、定数なら零でなければならないが、零ではない。E2 が「スカラー電荷をもつ別の解」になっている可能性もない。
+
+\subsection{$F_5$ の印刷式に依存しない}
+\begin{prop}
+付録Aの $F_5$ の分母は $y^3$ でなければならない。
+\end{prop}
+\begin{proof}
+根拠は三つある。(i) 縮退条件 $XG_{5X}F_4=3F_5(G_4-2XG_{4X})$ を解くと $y^3$ の式になる。(ii) 変換則(2.18)からも同じ式になる。(iii) 次元が合わない。$\phi$ は無次元、$y$ は長さの逆数、$\alpha$ は長さの2乗、$b_1$ は長さなので、$XF_5\hat e_3$ が $R$ と同じ次元をもつには $F_5$ は長さの6乗でなければならない。$\alpha b_1/y^3$ はこれを満たし、$\alpha b_1/y^5$ は長さの8乗になる。
+\end{proof}
+\noindent 印刷式のままでは、右側の解でも $\ell=0.5M$ で $E_N=-3.017$ となる。左側の E2 の残差 $3.070$ には、延長とは関係のない寄与が混じっている。そこで両側の和をとる。
+
+\begin{thm}\label{c:odd}
+計量(\ref{e:bg})とプロファイル(\ref{e:sol})、および $G_2,G_4,F_4$ を付録Aのとおりとする。$G_3,G_5,F_5$ を $X$ の任意の関数に置き換えても、E2 が左右の両側で $N$ の方程式を満たすことはない(定理\ref{t:main}の範囲で、全ての $|\ell|>0$)。
+\end{thm}
+\begin{proof}
+右側の残差は $E^{\rm even}+E^{\rm odd}$、左側は $E^{\rm even}-E^{\rm odd}$ で、和は $2E^{\rm even}$ である。$E^{\rm even}$ は $G_3,G_5,F_5$ を含まない。修正式の理論では $E^{\rm even}=-E^{\rm odd}$ なので、$2E^{\rm even}$ は式(\ref{e:main})の右辺に等しく、正である。
+\end{proof}
+\noindent 基準値の $\ell=\mp0.5M$ では、印刷式の左右の和は 0.052779 で、式(\ref{e:main})の値 0.052779 と一致する。
+
+\subsection{例外の範囲}\label{s:dom}
+\begin{description}\setlength{\itemsep}{0pt}
+\item[$\alpha=0$] $G_3,G_5,F_5$ が消えて作用は $\phi\to-\phi$ で不変になり、E2 は左側でも解である。
+\item[$\alpha=\alpha_{\max}$] $S(r_0)=3$ となるが、式(\ref{e:bound})は喉の外で成り立つ。
+\item[$\lambda\to0$] $r_0\to\infty$、$1-u\to0$。残差は零に近づくが、有限の $\lambda$ では正である。
+\item[$\lambda\to1$] $u(r_0)\to0$。喉のすぐ外で下限(\ref{e:bound})が零に近づく。通過できる喉でもなくなる。
+\item[小さい根 $r_0^-$] 原論文は大きい根だけを採る。小さい根では $S(r_0)>3$ で、式(\ref{e:main})の括弧は符号を変え得る。例えば $\lambda=0.7$、$S(r_0)=6$($\alpha=1.083M^2$、$r_0=0.628M$)では、$r>r_0$ で $h>0$、$W^{-1}>0$ が成り立ち、$r=0.706M$ で $E_N=0$ になる。それでも、括弧は $r$ の解析関数で $r\to\infty$ で6に近づくので、零点は孤立する。この例の零点では $R$ と $\phi$ の方程式の残差は零でない。よって\textbf{開区間で解になることはない}。
+\item[$\alpha<0$] 原論文の範囲外である。$0<u<1$ なら $S<1$ なので括弧は正で、残差は負になり、結論は同じである。
+\end{description}
+
+\section{数値による検証}
+\begin{table}[htb]\centering\small
+\caption{$\ell=\pm0.5M$ での4成分の残差(90桁計算)。規格化は、各方程式で最大の項に対する比。}\label{t:num}
+\begin{tabular}{lrrrr}\toprule 配位 & $E_N$ & $E_A$ & $E_R$ & $E_\phi$\\\midrule
+右側の解 & $0$ & $0$ & $0$ & $0$\\
+E1 左 & $0$ & $0$ & $0$ & $0$\\
+E2 左 & $0.05278$ & $-0.00041$ & $-0.01613$ & $-0.07814$\\
+右側、$F_5$ 印刷式 & $-3.01741$ & $0.01241$ & $-0.36783$ & $-7.29460$\\
+E2 左、$F_5$ 印刷式 & $3.07019$ & $-0.01282$ & $0.35170$ & $-7.37274$\\
+\bottomrule\end{tabular}\end{table}
+縮約作用を変分して得た残差は、式(\ref{e:main})と 相対 $10^{-15}$ 以内で一致した(4組のパラメータ、$|\ell|=0.01M$ から $6M$)。E1 と右側の解の規格化残差は、30、60、90桁で最大 $8.9\times10^{-11}$、$1.7\times10^{-31}$、$7.8\times10^{-51}$ と精度とともに減る。E2 の残差は桁数によらない(図\ref{f:res}(a))。
+
+縮約作用を使わない検査も行った。元の4次元作用の密度を、計量とスカラー場の微分の配列から各点で評価し、喉を含まない台で、時間にも角度にも依存する $\delta g_{tt}$ による変分を直接積分した。
+
+\begin{table}[htb]\centering\small
+\caption{4次元作用の局所変分。台は中心のまわり幅 $0.3M$。予測は式(\ref{e:main})を積分したもの。}\label{t:4d}
+\begin{tabular}{llrrrr}\toprule $(\alpha/M^2,\lambda)$ & 延長・$F_5$ & 中心 $\ell/M$ & 4次元の直接積分 & 予測 & 被積分関数の絶対値の積分\\\midrule
+(0.3, 0.4) & E2、$y^3$ & -0.5 & $-0.002645861$ & $-0.002645861$ & 15.3\\
+(0.3, 0.4) & E2、$y^3$ & -1.4 & $-0.004754453$ & $-0.004754453$ & 46.6\\
+(1.5, 0.6) & E2、$y^3$ & -0.5 & $-0.108585289$ & $-0.108585289$ & 3.2\\
+(0.05, 0.2) & E2、$y^3$ & -0.5 & $-0.000018078$ & $-0.000018078$ & 26.2\\
+(0.3, 0.4) & E1、$y^3$ & -0.5 & $-1.1\times10^{-14}$ & $0$ & 15.4\\
+(0.3, 0.4) & E1、$y^3$ & 0.5 & $-1.9\times10^{-14}$ & $0$ & 17.0\\
+(0.3, 0.4) & E1、$y^5$ & 0.5 & $0.159821959$ & --- & 18.7\\
+(0.3, 0.4) & E2、$y^5$ & -0.5 & $-0.154640651$ & --- & 16.5\\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[htb]\centering\includegraphics[width=.97\linewidth]{figures/fig2_residual.pdf}
+\caption{(a) $N$ の方程式の残差。E2 の左側では全点で正。(b) 式(\ref{e:main})の括弧を $u$ で割った量の喉での値。計算値。}\label{f:res}\end{figure}
+
+\section{問3:原著者の意図した延長}
+原論文の記述は一つの延長に定まらない。
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(a)] 本文の式(4.4)と図5は、解析的な奇関数 $\int\phi_r(r(\ell))\,d\ell$ を示す。これは $dr$ で積分した右側の解とも違う場である。命題\ref{p:dom}により、写した理論の作用に入れられない。
+\item[(b)] 「奇関数」という言葉だけを採り、右側では式(3.1)を守ると E2 になる。定理\ref{t:main}により解でない。
+\item[(c)] 図5(b)の縦軸を $d\phi/dr$ と読むと、$d\phi/dr$ が左右で等しいという条件になる。このとき $d\phi/d\ell$ は奇、$\phi$ は偶で、E1 と一致する。結論の節にある「スカラー場は喉で最小値をとり、二つの無限遠で一定値に近づく」という文は、単調な図5(a)とは合わず、喉で極値をとる E1 の形に近い。ただし、選ばれた枝の E1 は極小でなく極大である。
+\end{itemize}
+(a) と (b) は同じではない。意図は文面からは決められないので、判定を分ける。(a) は作用が定義できず、(b) は喉の外で反証され、(c) は喉の外で成立する。原論文の計量と動径プロファイル、すなわち解の片側は、修正式の理論で正しい。本稿の結果は、原論文の解全体を否定するものではない。
+
+場を左側だけで $\tilde\phi=-\phi$ と定義し直せば、E2 は E1 に移る。このとき左側の作用では $G_3,G_5,F_5$ の符号が変わり、左右で別の理論になる。同じ作用を保つ再定義ではない。
+
+\section{限界}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item 出版版の PDF は確認していない。式(4.4)や(A.5)が出版版で直されている可能性がある。
+\item 図5の解釈は曲線の読み取りによる推定である。残る 4〜12\% のずれの原因は分かっていない。
+\item 定理\ref{t:main}は $E_N$ の必要条件だけを使う。棄却にはこれで足りる。右側の解の $E_A,E_R,E_\phi$ は数値で確認したもので、記号的な証明は $E_N$ と保存流に限る。
+\item E1 が喉で弱解になるかは、本稿の計算からは決まらない。$\alpha=0$ の E2 も同じである。
+\item 記号計算と数値計算は同じ理論関数の式を使う。式の誤りは、右側の解の残差と縮退条件で検査した。
+\end{itemize}
+
+\section{再現方法}
+\texttt{WH03A/} で \texttt{uv sync} の後、\texttt{uv run python -X utf8 code/build\_paper.py --all} を実行すると、記号計算、多倍長計算、4次元の変分、図、検査、PDF の作成までを行う。前稿のコードは、独立導出の結果を保存した後に値を比べるためだけに参照した(\texttt{review\_WH03.md})。
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

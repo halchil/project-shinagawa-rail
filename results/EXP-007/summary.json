@@ -1,0 +1,10 @@
+{
+  "replacement_tfr": 2.06754,
+  "life_expectancy": 83.9171,
+  "halving_no_reinvest_years": 10.0,
+  "analytic_halving": 9.11766,
+  "steady_with_extraction_min_service": 1.0,
+  "P0": 20.0,
+  "threshold": 0.8,
+  "max_mass_error": 2.1938e-13
+}

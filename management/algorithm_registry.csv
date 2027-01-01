@@ -1,0 +1,16 @@
+﻿アルゴリズムID,名称,数学的背景,入力,出力,計算量,実装先,テスト状態,使用論文,バージョン
+AL-01,産業連関分析,"レオンチェフ逆行列, スペクトル半径","投入係数A, 最終需要","総産出, 再生産条件",O(n^3),src/shinagawa_rail/models/input_output.py,tests/test_models.py,000; 001,1.0
+AL-02,物質循環・散逸モデル,質量保存,"循環率, 使用量","補填量, 枯渇年",O(1),src/shinagawa_rail/models/materials.py,tests/test_models.py,000,1.0
+AL-03,排熱の箱モデル,エネルギー収支,"ΔT, 風速, 混合層",許容排熱,O(1),src/shinagawa_rail/models/heat.py,tests/test_models.py,000,1.0
+AL-04,コーホート要因法,レスリー行列,"出生率, 死亡率",年齢構成,O(T·a),src/shinagawa_rail/models/population.py,tests/test_models.py,000,1.0
+AL-05,MVC-R1 最小文明圏モデル,混合整数線形計画,"72パラメータ, WIOD係数","P, A, G, 部門配置",NP困難(整数変数約10で実用上即時),src/shinagawa_rail/optimization/mvc.py,tests/test_mvc.py,000; 001,1.0
+AL-06,連鎖停止の最大不動点,単調写像,"A, τ",操業率,O(n^3),src/shinagawa_rail/analysis/network.py,tests/test_models.py,000,1.0
+AL-07,Sobol'・LHS感度分析,分散分解,範囲,"S1, ST",O(2^m(d+2))回の求解,src/shinagawa_rail/analysis/uncertainty.py,tests/test_mvc.py,000,1.0
+AL-08,長期動態,年次差分方程式,"備蓄, 出生率",サービス水準,O(T),src/shinagawa_rail/simulation/longrun.py,tests/test_mvc.py,000,1.0
+AL-09,MCC-R1 静的分割,MILP+施設配置(商圏),"分割数, 輸送距離","必要労働, 最適供給圏",LP1回×探索点数,src/shinagawa_rail/multicell/partition.py,tests/test_multicell.py,001,0.1
+AL-10,文明細胞ネットワークの生成と指標,"ランダムグラフ, ラプラシアン固有値","N, 構造種別, 乱数","接続, λ2, モジュール性",O(N^3),src/shinagawa_rail/multicell/network.py,tests/test_multicell.py,001,0.1
+AL-11,MCC-R1 代謝動態,"保存則, 最小二乗流, レオンチェフ型不足","設計, 擾乱","Φ(t), 備蓄, 設備",O(T(N^2 K+E K)),src/shinagawa_rail/multicell/dynamics.py,tests/test_multicell.py,001,0.1
+AL-12,自律性・接続性指標,最小値汎関数,"供給, 需要, 期間","A(i,k,T), 接続性8指標",O(T),src/shinagawa_rail/multicell/autonomy.py,tests/test_multicell.py,001,0.1
+AL-13,設備更新の分岐モデル,"常微分方程式, 分岐理論","η, m, δ, ρ","平衡点, 固有値, η_c",O(1),src/shinagawa_rail/multicell/theory.py,tests/test_multicell.py,001,0.1
+AL-14,文明種子の縮約モデル,"指数成長, 均斉成長","g, δ, ψ, T","初期質量, 初期人口",O(1),src/shinagawa_rail/multicell/theory.py,tests/test_multicell.py,001,0.1
+AL-15,接続構造の山登り最適化,局所探索,訓練用擾乱,S9の接続,O(反復×シミュレーション),src/shinagawa_rail/multicell/scenarios.py,tests/test_multicell.py,001,0.1

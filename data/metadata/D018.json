@@ -1,0 +1,11 @@
+{
+  "id": "D018",
+  "file": "wb_ER.H2O.INTR.K3.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.K3?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: ER.H2O.INTR.K3 域内再生可能淡水資源 [10^9 m3]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:32+00:00",
+  "bytes": 1683438,
+  "sha256": "0a79c1d220ef4d4e7afb559f62f955578dd5a78bfae4417f1fd5977d978a4df3"
+}

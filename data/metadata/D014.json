@@ -1,0 +1,11 @@
+{
+  "id": "D014",
+  "file": "wb_EG.USE.PCAP.KG.OE.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/EG.USE.PCAP.KG.OE?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: EG.USE.PCAP.KG.OE 一人当たりエネルギー使用量 [kgoe/人]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:27+00:00",
+  "bytes": 1592776,
+  "sha256": "b783ff55222b5de20b52b5781e74f91e8a22af6baa314d798821a35816d59156"
+}

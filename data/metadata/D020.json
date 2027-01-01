@@ -1,0 +1,11 @@
+{
+  "id": "D020",
+  "file": "wb_SP.POP.1564.TO.ZS.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.1564.TO.ZS?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: SP.POP.1564.TO.ZS 15-64歳人口比率 [%]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:33+00:00",
+  "bytes": 1619347,
+  "sha256": "3b951db3c22b667f25506fd735942324a1a01d1094bc766f663623b13ec07f89"
+}

@@ -1,0 +1,21 @@
+# MCC-R1 (Multicellular Civilization Model) のパラメータ。形式は parameters.yaml と同じ。
+# ev: A=処理済み実データから算出 / B=文献 / C=本研究の仮定 / D=導出。low/high は探索範囲であり信頼区間ではない。
+total_population:  {value: 1000, low: 100,  high: 8000, dist: loguniform, unit: "百万人", ev: C, level: 5, name: "総人口 Π", en: "total population", note: "比較のため固定する量。特定の都市圏を表さない"}
+density:           {value: 264,  low: 100,  high: 1000, dist: loguniform, unit: "人/km2", ev: D, level: 1, name: "人口密度", en: "population density", note: "MVC-R1 S1(q=0.7)の一人当たり面積3792m2の逆数"}
+haul_ref:          {value: 100,  low: 50,   high: 300,  dist: loguniform, unit: "km", ev: C, level: 1, name: "基準輸送距離", en: "reference haul distance", note: "日本2014年の運輸投入係数に対応する平均輸送距離の仮定。出典未取得"}
+haul_geometry:     {value: 0.38, low: 0.33, high: 0.6,  dist: uniform,    unit: "-", ev: D, level: 0, name: "平均距離の幾何係数", en: "geometric haul coefficient", note: "正六角形の商圏の中心までの平均距離 0.377√(面積)。道路の迂回は未考慮"}
+scale_exponent:    {value: 0.7,  low: 0.6,  high: 0.9,  dist: uniform,    unit: "-", ev: C, level: 2, name: "設備費の規模指数 a", en: "capital cost scale exponent", note: "設備費∝能力^a。文献の代表値の範囲を想定した仮定(L131, L132は原文未確認)"}
+capital_budget:    {value: 1.3,  low: 1.05, high: 1.8,  dist: uniform,    unit: "-", ev: C, level: 5, name: "生産設備予算", en: "capital budget", note: "規模の経済を完全に使った場合の必要設備に対する比"}
+transport_budget:  {value: 1.0,  low: 0.2,  high: 5.0,  dist: loguniform, unit: "-", ev: C, level: 5, name: "輸送インフラ予算", en: "transport budget", note: "全交易可能財の総産出を無作為な2点間の平均距離(領域の一辺の0.52倍)運ぶ能力に対する比"}
+self_share:        {value: 0.5,  low: 0.0,  high: 1.0,  dist: uniform,    unit: "-", ev: C, level: 5, name: "域内生産比率 s", en: "local production share", note: "需要に比例して各細胞に配置する生産能力の割合。残りは専門細胞に置く"}
+reserve_scale:     {value: 1.0,  low: 0.25, high: 4.0,  dist: loguniform, unit: "-", ev: C, level: 5, name: "備蓄倍率", en: "reserve multiplier", note: "資源別の基準備蓄週数に対する倍率"}
+critical_tau:      {value: 0.02, low: 0.005, high: 0.1, dist: loguniform, unit: "-", ev: C, level: 5, name: "不可欠投入の閾値 τ", en: "criticality threshold", note: "投入係数がこれ以上の投入を不足すると生産が比例的に止まる"}
+transport_loss:    {value: 1.0,  low: 0.3,  high: 3.0,  dist: loguniform, unit: "-", ev: C, level: 2, name: "輸送損失倍率", en: "transport loss multiplier", note: "資源別の基準損失率に対する倍率"}
+resource_penalty:  {value: 2.0,  low: 1.0,  high: 5.0,  dist: loguniform, unit: "-", ev: C, level: 4, name: "資源を持たない細胞の設備費倍率", en: "resource penalty", note: "燃料・鉱物・食料を資源のない細胞で生産するときの設備費"}
+hazard_share:      {value: 0.2,  low: 0.05, high: 0.4,  dist: uniform,    unit: "-", ev: C, level: 5, name: "障害を受ける細胞の割合", en: "failed cell share", note: ""}
+# 層別の仮定 [電力, 燃料, 水, 食料, 鉱物・金属, 工業製品, 設備・建設, サービス]
+layers:
+  reserve_weeks:   {value: [0.1, 10, 0.5, 8, 8, 6, 8, 0.1], ev: C, note: "基準備蓄(総需要の週数)"}
+  loss_per_1000km: {value: [0.05, 0.01, 0.10, 0.03, 0.005, 0.005, 0.005, 0.0], ev: C, note: "輸送損失率"}
+  threshold_pop_assumed: {value: [1.0, 5.0, 0.1, null, null, null, null, 0.2], ev: C, note: "規模の経済が尽きる供給人口[百万人]。null は WIOD の最小規模指標から算出"}
+  endowment:       {value: [1.0, 0.25, 1.0, 0.5, 0.25, 1.0, 1.0, 1.0], ev: C, note: "資源・適地をもつ細胞の割合。1は偏在なし"}

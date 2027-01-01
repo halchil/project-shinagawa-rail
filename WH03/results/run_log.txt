@@ -1,0 +1,25 @@
+start 2026-12-31T22:48:03 python 3.13.18
+printed: 2.1 s
+counter: 4.9 s
+offshell: 5.5 s
+momenta: 7.1 s
+residual40: 7.4 s
+residual80: 8.1 s
+residual120: 9.1 s
+control: 5.4 s
+pathA_control: 4.2 s
+pathA_comps: 9.1 s
+image P_N | 4*u*(-2*alpha*u + 2*alpha + r**2)/r | -4*(lambda - 1)*(2*alpha*lambda + r**2)/r
+image P_R | 4*u*(-2*alpha*r*u**2*u1 + 2*alpha*r*u1 + 2*alpha*u**3 - 4*alpha*u**2 + 2*alpha*u + r**3*u1 + r**2*u)/r**2 | 2*(3*alpha*lambda**4 - 4*alpha*lambda**3 + lambda**2*r**2 - 2*lambda*r**2 + 2*r**2)/r**2
+image P_phi | -2*u*(-4*alpha*r*u**3*u1 + 4*alpha*r*u*u1 + alpha*u**4 - 2*alpha*u**2 + alpha + 2*r**3*u*u1 + r**2*u**2 - r**2)/(r**2*(u - 1)) | 0
+seed_raw P_N | 4*alpha*(u - 1)*(-u**2*log(u**2 - 2*u + 1) + u**2*log(2) + u**2 - 2*u + log(u**2 - 2*u + 1) - 1 - log(2))/r | -4*alpha*lambda*(-2*lambda**2*log(lambda) + lambda**2*log(2) + lambda**2 + 4*lambda*log(lambda) - 2*lambda*log(2) - 2)/r
+seed_raw P_R | 8*alpha*u*(u - 1)*(-r*u*u1*log(u**2 - 2*u + 1) + r*u*u1*log(2) - 2*r*u1 + u**2 - 1)/r**2 | -4*alpha*lambda**2*(lambda - 2)*(-2*alpha*lambda**3*log(lambda) + alpha*lambda**3*log(2) + 4*alpha*lambda**3 + 6*alpha*lambda**2*log(lambda) - 10*alpha*lambda**2 - 3*alpha*lambda**2*log(2) - 4*alpha*lambda*log(lambda) + 2*alpha*lambda*log(2) + 4*alpha*lambda - 2*lambda*r**2*log(lambda) - 2*lambda*r**2 + lambda*r**2*log(2) + 2*r**2*log(lambda) - r**2*log(2) + 4*r**2)/(r**2*(-2*alpha*lambda**2 + 4*alpha*lambda + r**2))
+derive: 16.0 s
+eternal: 15.3 s
+pathA_conv: 10.2 s
+pathA_seeds: 11.8 s
+regular_I: 11.8 s
+regular_III: 7.7 s
+regular_II: 11.3 s
+WH-02 との照合: P_N(0+) 差 1.1e-09; P_R(0+) 差 2.5e-09; 一次変分 δN(0)=1 差 1.8e-07; σ r0² κ=-P_N 差 -1.1e-10; r*/r0 差 -1.5e-13
+failed: none

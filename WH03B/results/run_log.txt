@@ -1,0 +1,29 @@
+code/fourd.py f1 -> 0
+code/fourd.py f2 -> 0
+code/fourd.py f3 -> 0
+code/fourd.py aspherical -> 0
+code/fourd.py a0 -> 0
+code/fourd.py a1 -> 0
+code/oned.py lapse -> 0
+code/oned.py directions -> 0
+code/oned.py logdiv -> 0
+code/oned.py moved -> 0
+code/oned.py curve -> 0
+code/oned.py limits -> 0
+code/oned.py controls -> 0
+code/oned.py first -> 0
+-m pytest -q -n 4 -> 0
+bringing up nodes...
+bringing up nodes...
+
+........                                                                 [100%]
+============================== warnings summary ===============================
+tests/test_wh03b.py::test_X_positive_for_time_dependent_phi
+  C:\project-shinagawa-rail\WH03B\code\core.py:60: RuntimeWarning: invalid value encountered in sqrt
+    w = lib.sqrt(-X)/y
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+8 passed, 1 warning in 5.00s
+
+code/figures.py -> 0
+PDF 10 ページ、未解決 0、置換文字 0、Overfull 0

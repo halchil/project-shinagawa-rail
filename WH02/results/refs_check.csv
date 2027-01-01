@@ -1,0 +1,22 @@
+key,doi,arxiv,題名一致,年,著者,題名,本稿での確認範囲
+babichev2008,10.1088/1126-6708/2008/02/101,0708.0561,True,2008,"Babichev, Eugeny; Mukhanov, Viatcheslav; Vikman, Alexander","k -Essence, superluminal propagation, causality and emergent geometry",有効計量と音速の式、初期値問題と因果律の節
+adams2006,10.1088/1126-6708/2006/10/014,hep-th/0602178,True,2006,"Adams, Allan; Arkani-Hamed, Nima; Dubovsky, Sergei; Nicolis, Alberto","Causality, analyticity and an IR obstruction to UV completion",3節、4節の冒頭
+caldwell2001,10.1016/S0370-2693(01)00631-1,gr-qc/0103070,True,2001,"Caldwell, Robert; Langlois, David",Shortcuts in the fifth dimension,時空の節と因果的距離の節の前半
+gonzalez2009,10.1088/0264-9381/26/1/015010,0806.0608,True,2008,"González, J A; Guzmán, F S; Sarbach, O",Instability of wormholes supported by a ghost scalar field: I. Linear stability analysis,要旨、不安定モードの節の一部、時間尺度の節と表
+bakopoulos2022,10.1088/1475-7516/2022/05/022,2111.09857,True,2022,"Bakopoulos, A.; Charmousis, C.; Kanti, P.",Traversable wormholes in beyond Horndeski theories,本文と付録
+friedman1993,10.1103/PhysRevLett.71.1486,gr-qc/9305017,True,1993,"Friedman, John L.; Schleich, Kristin; Witt, Donald M.",Topological censorship,arXiv 第2版(訂正反映)の本文
+friedman1995,10.1103/PhysRevLett.75.1872,gr-qc/9305017,True,1995,"Friedman, John L.; Schleich, Kristin; Witt, Donald M.","Topological Censorship[Phys. Rev. Lett. 71, 1486 (1993)]",訂正の内容は arXiv 第2版の記述による
+krasnikov1998,10.1103/PhysRevD.57.4760,gr-qc/9511068,True,1998,"Krasnikov, S. V.",Hyperfast travel in general relativity,2.3 節と 3 節
+gao2017,10.1007/JHEP12(2017)151,1608.05687,True,2017,"Gao, Ping; Jafferis, Daniel Louis; Wall, Aron C.",Traversable wormholes via a double trace deformation,序論と議論の一部
+maldacena2021,10.1103/PhysRevD.103.066007,2008.06618,True,2021,"Maldacena, Juan; Milekhin, Alexey",Humanly traversable wormholes,人が通る条件と実際上の問題の節
+franciolini2019,10.1007/JHEP01(2019)221,1811.05481,True,2019,"Franciolini, Gabriele; Hui, Lam; Penco, Riccardo; Santoni, Luca",Stable wormholes in scalar-tensor theories,安定性の節、結論、付録の一部
+olum1998,10.1103/PhysRevLett.81.3567,gr-qc/9805003,True,1998,"Olum, Ken D.",Superluminal Travel Requires Negative Energies,要旨と前半
+abbott2017,10.3847/2041-8213/aa920c,1710.05834,True,2017,"Abbott, B. P.; Abbott, R.; Abbott, T. D.; Acernese, F.",Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A,4.1 節、式(1)
+alcubierre1994,10.1088/0264-9381/11/5/001,gr-qc/0009013,True,1994,"Alcubierre, Miguel",The warp drive: hyper-fast travel within general relativity,負のエネルギーに関する記述
+everett1997,10.1103/PhysRevD.56.2100,gr-qc/9702049,True,1997,"Everett, Allen E.; Roman, Thomas A.",Superluminal subway: The Krasnikov tube,要旨と2節の前半
+mironov2019,10.1088/1361-6382/ab2574,1812.07022,True,2019,"Mironov, Sergey; Rubakov, Valery; Volkova, Victoria",More about stable wormholes in beyond Horndeski theory,要旨と序論の一部
+babichev2022,10.1103/PhysRevD.106.064039,2206.11013,True,2022,"Babichev, Eugeny; Charmousis, Christos; Hassaine, Mokhtar; Lecoeur, Nicolas","Conformally coupled theories and their deformed compact objects: From black holes, radiating spacetimes to eternal wormholes",ワームホールの節と付録の作用の部分
+maldacena2018,,1807.04726,True,2018,Juan Maldacena; Alexey Milekhin; Fedor Popov,Traversable wormholes in four dimensions,要旨と喉の安定性の節
+ellis1973,10.1063/1.1666161,,True,1973,"Ellis, Homer G.",Ether flow through a drainhole: A particle model in general relativity,書誌のみ(本文未閲覧)
+geroch1967,10.1063/1.1705276,,True,1967,"Geroch, Robert P.",Topology in General Relativity,書誌のみ(本文未閲覧)
+tipler1977,10.1016/0003-4916(77)90348-7,,True,1977,"Tipler, Frank J.",Singularities and causality violation,書誌のみ(本文未閲覧)

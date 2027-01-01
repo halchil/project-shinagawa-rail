@@ -1,0 +1,11 @@
+{
+  "id": "D019",
+  "file": "wb_SP.DYN.TFRT.IN.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: SP.DYN.TFRT.IN 合計特殊出生率 [人/女性]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:32+00:00",
+  "bytes": 1505179,
+  "sha256": "90561c87deb7d691106ba29919b7c2d7fa8ec7d99dd60f4d9d141be64512e604"
+}

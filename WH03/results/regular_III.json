@@ -1,0 +1,442 @@
+[
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 0.1,
+  "value": -9.257583462238642,
+  "quad_change": 7.67113422739385e-06,
+  "absint": 1006.285920913031
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 0.01,
+  "value": -14.230781377458698,
+  "quad_change": 1.3555778878071578e-05,
+  "absint": 2227.4009322195325
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 0.001,
+  "value": -14.47684968186661,
+  "quad_change": 1.9447526938165538e-05,
+  "absint": 2465.5119819815145
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 0.0001,
+  "value": -14.481633474881846,
+  "quad_change": 2.5338699742860626e-05,
+  "absint": 2491.294171819718
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 1e-05,
+  "value": -14.481706602086092,
+  "quad_change": 3.123003546079417e-05,
+  "absint": 2493.8929643435195
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 0.1,
+  "value": 0.0,
+  "quad_change": 0.0,
+  "absint": 398.35880456876384
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 0.01,
+  "value": 2.2737367544323206e-13,
+  "quad_change": 2.2737367544323206e-13,
+  "absint": 2595.932164498802
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 0.001,
+  "value": 0.0,
+  "quad_change": 1.8189894035458565e-12,
+  "absint": 24103.665032367368
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 0.0001,
+  "value": -1.4551915228366852e-11,
+  "quad_change": 1.4551915228366852e-11,
+  "absint": 239171.41184732039
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 1e-05,
+  "value": 0.0,
+  "quad_change": 2.3283064365386963e-10,
+  "absint": 2389848.8557863906
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 0.1,
+  "value": -12.228979715088343,
+  "quad_change": 7.671143166021466e-06,
+  "absint": 452.527822020076
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 0.01,
+  "value": -14.427737062666779,
+  "quad_change": 1.3556355632715622e-05,
+  "absint": 493.8719391141169
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 0.001,
+  "value": -14.480857495217762,
+  "quad_change": 1.94598638216803e-05,
+  "absint": 494.35134495082985
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 0.0001,
+  "value": -14.481694065866378,
+  "quad_change": 2.5448463176758196e-05,
+  "absint": 494.3130534795509
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 1e-05,
+  "value": -14.481707413072698,
+  "quad_change": 3.0219402447073662e-05,
+  "absint": 494.3027290605211
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 0.1,
+  "value": -1.4210854715202004e-14,
+  "quad_change": 4.263256414560601e-14,
+  "absint": 544.387877202599
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 0.01,
+  "value": -2.2737367544323206e-13,
+  "quad_change": 2.2737367544323206e-13,
+  "absint": 2721.4345107331574
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 0.001,
+  "value": 3.637978807091713e-12,
+  "quad_change": 1.8189894035458565e-12,
+  "absint": 24228.83281653784
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 0.0001,
+  "value": 1.4551915228366852e-11,
+  "quad_change": 2.9103830456733704e-11,
+  "absint": 239296.74892709142
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 1e-05,
+  "value": 0.0,
+  "quad_change": 0.0,
+  "absint": 2389974.1178254536
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 0.1,
+  "value": -3.52705986179312,
+  "quad_change": 3.0127011996228248e-12,
+  "absint": 391.63655654648164
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 0.01,
+  "value": -5.337713460173404,
+  "quad_change": 1.4173906492942479e-10,
+  "absint": 863.30035283226
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 0.001,
+  "value": -5.428379948039009,
+  "quad_change": 5.3006488087703474e-11,
+  "absint": 955.0781764552733
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 0.0001,
+  "value": -5.430145772834862,
+  "quad_change": 1.4210854715202004e-13,
+  "absint": 965.0160537530778
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-even",
+  "L": 1.0,
+  "eps": 1e-05,
+  "value": -5.4301720702583225,
+  "quad_change": 1.014655026665423e-11,
+  "absint": 966.0178224357315
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 0.1,
+  "value": 7.105427357601002e-15,
+  "quad_change": 7.105427357601002e-15,
+  "absint": 155.39221382401814
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 0.01,
+  "value": -5.684341886080802e-14,
+  "quad_change": 5.684341886080802e-14,
+  "absint": 1016.1063586026066
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 0.001,
+  "value": 9.094947017729282e-13,
+  "quad_change": 0.0,
+  "absint": 9444.155609994934
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 0.0001,
+  "value": 7.275957614183426e-12,
+  "quad_change": 0.0,
+  "absint": 93721.03751993406
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "poly-odd",
+  "L": 1.0,
+  "eps": 1e-05,
+  "value": 0.0,
+  "quad_change": 5.820766091346741e-11,
+  "absint": 936489.8213625341
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 0.1,
+  "value": -4.6663495996697435,
+  "quad_change": 4.902744876744691e-13,
+  "absint": 173.97422449709362
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 0.01,
+  "value": -5.411570782674524,
+  "quad_change": 8.132161610774347e-11,
+  "absint": 189.73903036101603
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 0.001,
+  "value": -5.429879500186253,
+  "quad_change": 4.765428940345373e-09,
+  "absint": 189.91816665929065
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 0.0001,
+  "value": -5.430168426851779,
+  "quad_change": 4.1875924949863474e-08,
+  "absint": 189.89660176242757
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-even",
+  "L": 1.0,
+  "eps": 1e-05,
+  "value": -5.430172373363142,
+  "quad_change": 3.8572945726400576e-07,
+  "absint": 189.90764134494128
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 0.1,
+  "value": 0.0,
+  "quad_change": 0.0,
+  "absint": 210.91399447628714
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 0.01,
+  "value": -5.684341886080802e-14,
+  "quad_change": 0.0,
+  "absint": 1063.6634834341035
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 0.001,
+  "value": 0.0,
+  "quad_change": 0.0,
+  "absint": 9491.586485430293
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 0.0001,
+  "value": 0.0,
+  "quad_change": 0.0,
+  "absint": 93768.52550704122
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-odd",
+  "L": 1.0,
+  "eps": 1e-05,
+  "value": 0.0,
+  "quad_change": 5.820766091346741e-11,
+  "absint": 936537.2815671389
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-even",
+  "L": 0.3,
+  "eps": 1e-05,
+  "value": -14.481705159739818,
+  "quad_change": 3.119675443485903e-05,
+  "absint": 5153.324583694324
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-even",
+  "L": 0.3,
+  "eps": 1e-05,
+  "value": -5.4301719162206155,
+  "quad_change": 1.1800121910710004e-06,
+  "absint": 1996.5290351439
+ },
+ {
+  "kind": "III",
+  "var": "N",
+  "test": "smooth-even",
+  "L": 0.6,
+  "eps": 1e-05,
+  "value": -14.481706749211327,
+  "quad_change": 2.9326035331678213e-05,
+  "absint": 1312.6776534504074
+ },
+ {
+  "kind": "III",
+  "var": "R",
+  "test": "smooth-even",
+  "L": 0.6,
+  "eps": 1e-05,
+  "value": -5.430172288518605,
+  "quad_change": 2.3005729588021495e-07,
+  "absint": 507.32383144665096
+ }
+]

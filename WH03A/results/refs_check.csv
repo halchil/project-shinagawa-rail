@@ -1,0 +1,4 @@
+﻿key,DOI,題名照合,Crossref 題名,掲載,巻,年,確認した範囲,使った箇所,未確認
+bakopoulos2022,10.1088/1475-7516/2022/05/022,一致,Traversable wormholes in beyond Horndeski theories,Journal of Cosmology and Astroparticle Physics,2022,2022,"arXiv v1, v2 の TeX と PDF。v2 p.7-9, 14-16, 25-26 はページ画像でも確認","式(2.8),(2.13)-(2.21),(3.1)-(3.10),(4.1)-(4.4),図5,付録A,B",出版版 PDF は未確認
+pradhan2026,10.2139/ssrn.7506261,一致,Kinetic-Fold Structure in a Beyond-Horndeski Wormhole: Odd-Parity Hyperbolicity and Throat-Completion Obstructions,,,2026,Crossref に登録された要旨のみ,先行研究としての言及,本文未読
+babichev2022,10.1103/PhysRevD.106.064039,一致,"Conformally coupled theories and their deformed compact objects: From black holes, radiating spacetimes to eternal wormholes",Physical Review D,106,2022,本研究では新たに読んでいない。WH-03 の確認記録を引き継ぐ,非可逆点への言及,

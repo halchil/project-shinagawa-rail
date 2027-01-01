@@ -1,0 +1,80 @@
+{
+  "binding": {
+    "S0@1.0": [
+      "import_cap",
+      "knowledge",
+      "labour"
+    ],
+    "S2@1.0": [
+      "knowledge",
+      "labour"
+    ],
+    "S7@1.0": [
+      "knowledge",
+      "labour",
+      "water"
+    ],
+    "S8b@1.0": [
+      "knowledge",
+      "labour",
+      "water"
+    ],
+    "S0@0.7": [
+      "import_cap",
+      "knowledge",
+      "labour",
+      "water"
+    ],
+    "S1@0.7": [
+      "knowledge",
+      "labour"
+    ],
+    "S2@0.7": [
+      "knowledge",
+      "labour"
+    ],
+    "S3@0.7": [
+      "knowledge",
+      "labour"
+    ],
+    "S4@0.7": [
+      "knowledge",
+      "labour"
+    ],
+    "S5@0.7": [
+      "knowledge",
+      "labour"
+    ],
+    "S6@0.7": [
+      "knowledge",
+      "labour"
+    ],
+    "S7@0.7": [
+      "fusion_peak",
+      "knowledge",
+      "labour",
+      "water"
+    ],
+    "S8a@0.7": [
+      "knowledge",
+      "labour"
+    ],
+    "S8b@0.7": [
+      "knowledge",
+      "labour",
+      "water"
+    ]
+  },
+  "q_critical": {
+    "S1": 0.930664,
+    "S2": 1.33984,
+    "S3": 0.990234,
+    "S4": 0.930664,
+    "S5": 0.930664,
+    "S6": 0.90918,
+    "S7": 1.40625,
+    "S8a": 0.839844,
+    "S8b": 1.38867
+  },
+  "kanto_kkm2": 32.424
+}

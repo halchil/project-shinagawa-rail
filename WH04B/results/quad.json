@@ -1,0 +1,12 @@
+{
+ "L2": "A0*N*R**2*a**2/2 + 2*A0*N*R**2*a*z + 2*A0*N*R**2*z**2 + A1*N*R**2*a*n + 2*A1*N*R**2*n*z + A2*N*R**2*n**2/2 + 2*B1*J*N*a*n + 2*B1*J*N*n*z + 2*B1*N*a*n - 4*B1*R**2*n*om**2*z/N + B2*N*n**2 - 2*G*J*N*al*k*n - 2*G*J*N*al*kt*n - 2*G*N*R**2*a*k**2*n - 4*G*N*R**2*a*k*kt*n - 4*G*N*R**2*a1*k*n - 4*G*N*R**2*k**2*n*z - 8*G*N*R**2*k*kt*n*z - 4*G*N*R**2*k*n*z1 - 4*G*N*R**2*kt*n*z1 - 4*G*R**2*chi*k*n*om/N - 2*J*N*a*al*k*p0 + 2*J*N*a*al*kt*p0 + 2*J*N*a*b4*z + 2*J*N*a1*al*p0 + 2*J*N*al*p0*z1 + J*N*al**2*p0/R**2 + J*al**2*om**2*p0/(2*N) + J*al*chi*om*p0/N + J*chi**2*p0/(2*N) + N*R**2*a**2*k**2*p0 + 2*N*R**2*a**2*k*kt*p0 + 4*N*R**2*a*a1*k*p0 + 4*N*R**2*a*k**2*p0*z + 8*N*R**2*a*k*kt*p0*z + 4*N*R**2*a*k*p0*z1 + 4*N*R**2*a*kt*p0*z1 + 8*N*R**2*a1*k*p0*z + 4*N*R**2*a1*p0*z1 + N*R**2*k**2*n**2*p2 + 4*N*R**2*k**2*p0*z**2 + 2*N*R**2*k*kt*n**2*p2 + 8*N*R**2*k*kt*p0*z**2 + 8*N*R**2*k*p0*z*z1 + 8*N*R**2*kt*p0*z*z1 + 2*N*R**2*p0*z1**2 + N*a**2*b4 - 2*R**2*b4*om**2*z**2/N + 4*R**2*chi*k*om*p0*z/N - 4*R**2*chi*kt*om*p0*z/N + 4*R**2*chi*om*p0*z1/N",
+ "fields": [
+  "a",
+  "z",
+  "n",
+  "chi",
+  "al",
+  "a1",
+  "z1"
+ ]
+}

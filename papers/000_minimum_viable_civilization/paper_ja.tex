@@ -1,0 +1,1603 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  a4paper]{ltjsarticle}
+\usepackage{xcolor}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \ifLuaTeX
+    \usepackage[haranoaji]{luatexja-preset}
+  \fi
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{caption}\captionsetup[table]{labelformat=empty}\captionsetup{font=small}
+\usepackage{etoolbox}\AtBeginEnvironment{longtable}{\footnotesize}
+\setkeys{Gin}{width=0.92\linewidth,height=0.42\textheight,keepaspectratio}
+\renewcommand{\figurename}{図}\AtBeginDocument{\renewcommand{\figurename}{図}\renewcommand{\contentsname}{目次}}
+\usepackage{float}\floatplacement{figure}{htbp}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={高度技術文明の自律持続可能性に関する統合的研究},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{高度技術文明の自律持続可能性に関する統合的研究}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{エネルギー・物質・情報・人口の制約に基づく最小文明圏の数理モデル}
+\author{}
+\date{作業稿 0.1(査読前) 2026年12月31日}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{1}
+\tableofcontents
+}
+\section*{要旨}\label{ux8981ux65e8}
+\addcontentsline{toc}{section}{要旨}
+
+現代と同等以上の科学技術を維持しながら外部経済への依存を極小化した文明には、どれほどの人口・面積・エネルギー・物質が必要か。本研究はこの問いを、産業連関、設備更新、物質循環、労働、土地、水、排熱を結合した混合整数線形計画問題として定式化し、縮約モデル
+MVC-R1
+により数値的に検討した。産業構造の係数は世界産業連関データベース(WIOD)の日本2014年表から、最小産業規模の手がかりは43か国の国際比較から得た。それ以外の技術パラメータの多くは仮定であり、探索範囲を与えて不確実性を伝播させた。
+
+主な結果は次の通りである。(1)
+規模に関する収穫一定だけを仮定すると最小人口はゼロに退化する。最小人口は産業の不可分性と固定的な知識労働によってのみ決まる。(2)
+日本の2014年の消費水準(\(q=1\))を現代技術のまま閉鎖系で維持する場合、中央値パラメータでは労働制約により実行不可能であり、仮定範囲の標本のうち実行可能なものは1\%にとどまった。(3)
+消費を70\%とすれば最小人口の中央値推定は8.6百万人、自動化・核融合・高度循環等を仮定した統合シナリオでは
+\(q=1\)
+で4.5百万人となるが、仮定範囲の標本の10\%は実行不可能で、残りの5--95\%区間も0.7--26百万人と広い。(4)
+生活水準という規範的な選択を除けば、統合シナリオで最も寄与の大きい不確実性は最小産業規模であり、これは既存統計から同定できない。(5)
+43か国のうち電子・光学機器部門の国内供給率が80\%に達した国は存在しない。(6)
+循環率を高めても、散逸がある限り備蓄による自給は有限期間に限られ、長期定常には低品位資源からの補填か外部流入が必要である。
+
+したがって本稿は特定の人口を「最小文明規模」として主張しない。得られたのは、成立条件の構造、支配的制約の順位、および次に測定すべき量である。
+
+\textbf{キーワード}:
+最小成立文明、産業連関分析、設備再生産、物質循環、混合整数計画、自律性
+
+\section{序論}\label{ux5e8fux8ad6}
+
+\subsection{研究背景}\label{ux7814ux7a76ux80ccux666f}
+
+高度技術文明は、半導体、医薬品、工作機械、精製金属といった多数の財を同時に生産し、それらを作る設備自体も更新し続けることで維持される。都市や国家はその一部だけを担い、残りを交易に依存する。構想上の都市文明「シナガワレイル」は、核融合発電、自動化、高度循環、人工環境を組み合わせて外部依存を極小化しようとする。本稿はこの構想の是非を論じる前に、そもそもどのような条件なら成立し、どのような条件で成立しないのかを定量化する。
+
+\subsection{グローバル経済への依存}\label{ux30b0ux30edux30fcux30d0ux30ebux7d4cux6e08ux3078ux306eux4f9dux5b58}
+
+WIODに収録された43か国のうち人口データのある42か国では、国内総供給に占める輸入の割合は人口のおよそ-0.23乗で低下する(95\%区間
+-0.27〜-0.19、図1)。最も低い中国でも5.9\%である。すなわち、観測される範囲に「外部依存ゼロ」の高度技術経済は存在しない。本研究の問いは観測の外挿を伴い、モデルなしには答えられない。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={人口と輸入依存率の関係(43か国のうち42か国)}]{figures/fig16_import_vs_population.pdf}}
+\caption{人口と輸入依存率の関係(43か国のうち42か国)}
+\end{figure}
+
+\subsection{高度技術文明の持続可能性}\label{ux9ad8ux5ea6ux6280ux8853ux6587ux660eux306eux6301ux7d9aux53efux80fdux6027}
+
+自給に見える状態には、備蓄の取り崩しによる一時的なものと、設備・人材・知識を再生産し続ける定常的なものがある。両者は短期間では区別できない。本稿は評価期間を1、10、50、100、500、1000年とし、両者を区別する。
+
+\subsection{研究目的}\label{ux7814ux7a76ux76eeux7684}
+
+外部依存を制限した高度技術文明の成立に必要な人口、面積、エネルギー、物質の下限と、それらの間の代替関係を導く枠組みを構築し、縮約モデルで支配的制約を特定する。
+
+\subsection{研究課題}\label{ux7814ux7a76ux8ab2ux984c}
+
+中心課題を12のResearch Question(RQ01--RQ12)に分解した。全文は
+\texttt{docs/research\_questions.md}
+に、本稿での到達点は第13章の表に示す。
+
+\subsection{本研究の貢献}\label{ux672cux7814ux7a76ux306eux8ca2ux732e}
+
+本稿の貢献は次の範囲に限られる。
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  最小人口が正の値をとるための必要条件(不可分性)と、規模をいくら拡大しても超えられない臨界生活水準を、統合モデルの性質として示した。
+\item
+  国別産業連関表から最小産業規模の経験的指標を構成し、その限界とともに最小人口の推定へ接続した。
+\item
+  設備更新、低品位資源の回収、規模依存の排熱を、労働収支と同一の最適化問題に結合した。
+\item
+  データ、コード、設定、結果、図の対応を公開可能な形で追跡できるようにした。
+\end{enumerate}
+
+個々の構成要素(産業連関、動学的投資、物質フロー分析、\(\varepsilon\)制約法)はいずれも既知の方法である。新規性は組合せと問いの設定にあると考えるが、全文を精査した先行研究がまだないため、この評価は暫定的である。
+
+\section{先行研究}\label{ux5148ux884cux7814ux7a76}
+
+81件の文献についてDOIの実在と書誌情報を照合し、うち43件は抄録を読んだ。全文を確認した文献はまだない。以下で内容に言及するのは抄録を確認した文献に限り、書誌のみを確認した文献は存在の紹介にとどめて「†」を付す。
+
+\subsection{都市代謝}\label{ux90fdux5e02ux4ee3ux8b1d}
+
+都市代謝(urban
+metabolism)は都市への物質・エネルギーの流入出を扱う(\citeproc{ref-L001}{Wolman
+1965}; \citeproc{ref-L002}{Kennedy et al. 2007};
+\citeproc{ref-L003}{Kennedy et al.
+2011})†。人口1000万人超の27都市の分析では、資源フローは都市科学のスケーリング則と概ね整合する(\citeproc{ref-L004}{Kennedy
+et al. 2015})。ただし都市は開放系であり、域内での再生産は問われない。
+
+\subsection{産業生態学}\label{ux7523ux696dux751fux614bux5b66}
+
+産業生態学(\citeproc{ref-L005}{Frosch and Gallopoulos
+1989})†と産業共生は副産物の交換により資源投入を減らす。産業共生の類型と地理的近接の役割は文献(\citeproc{ref-L014}{Chertow
+2000})に整理され、カルンボーの事例(\citeproc{ref-L015}{Ehrenfeld and
+Gertler 1997}; \citeproc{ref-L016}{Jacobsen
+2006})†が知られる。世界の物質利用では、年約62
+Gtの処理量に対し再生利用は約4 Gtにとどまる(\citeproc{ref-L018}{Haas et
+al.
+2015})。金属は原理的には循環可能だが、製品設計、技術、分離の熱力学により完全な閉ループは不可能とされる(\citeproc{ref-L021}{Reck
+and Graedel 2012})。
+
+\subsection{産業連関分析}\label{ux7523ux696dux9023ux95a2ux5206ux6790}
+
+産業連関分析(input-output analysis)の理論(\citeproc{ref-L007}{Leontief
+1936}; \citeproc{ref-L010}{Hawkins and Simon
+1949})†と体系(\citeproc{ref-L009}{Miller and Blair
+2009})は確立している。環境拡張(\citeproc{ref-L008}{Leontief
+1970})†、廃棄物への拡張(\citeproc{ref-L013}{Nakamura and Kondo
+2002})†、多地域データベース(\citeproc{ref-L011}{Timmer et al. 2015};
+\citeproc{ref-L012}{Stadler et al.
+2018})がある。災害時の能力制約(\citeproc{ref-L038}{Hallegatte
+2008})と不稼働の伝播(\citeproc{ref-L070}{Haimes and Jiang
+2001})は本稿の連鎖停止解析の先行研究である。
+
+\subsection{閉鎖生態系}\label{ux9589ux9396ux751fux614bux7cfb}
+
+Biosphere
+2では閉鎖後16か月で酸素濃度が約21\%から14\%へ低下し、原因は土壌有機物の微生物呼吸とされた(\citeproc{ref-L023}{Severinghaus
+et al.
+1994})。未計上のフローが系を破綻させうることを示す実例である。生命維持の分野では、人工光栽培の研究史(\citeproc{ref-L027}{Wheeler
+2017})、欧州のMELiSSA(\citeproc{ref-L026}{Hendrickx et al. 2006};
+\citeproc{ref-L076}{Farges et al.
+2008})†、再生系と補給を併用する国際宇宙ステーションの運用(\citeproc{ref-L074}{Williams
+et al. 2012})がある。
+
+\subsection{自律型経済圏}\label{ux81eaux5f8bux578bux7d4cux6e08ux570f}
+
+欧州の再生可能電力の自給可能性は、大陸・国の規模では成り立つが、人口密度の高い国未満の地域ではしばしば成り立たない(\citeproc{ref-L067}{Tröndle
+et al.
+2019})。文明の複雑性を維持しうる国の定性的評価(\citeproc{ref-L071}{King
+and Jones
+2021})や、日照減少災害下の島嶼国の評価(\citeproc{ref-L072}{Boyd and
+Wilson
+2022})は本稿に最も近い問題設定である。後者は食料を確保できる島国でも、不可欠部品の製造能力が弱点になると指摘する。
+
+\subsection{複雑ネットワーク}\label{ux8907ux96d1ux30cdux30c3ux30c8ux30efux30fcux30af}
+
+ネットワークの頑健性(\citeproc{ref-L034}{Albert et al. 2000};
+\citeproc{ref-L035}{Buldyrev et al.
+2010})†とパーコレーション(\citeproc{ref-L036}{Callaway et al.
+2000})は接続性の喪失を扱う。産業連関の構造は部門ショックを集計変動へ伝える(\citeproc{ref-L037}{Acemoglu
+et al.
+2012})。東日本大震災では供給網の上流・下流に影響が波及し、翌年の実質GDP成長率を0.47ポイント低下させたと推定されている(\citeproc{ref-L039}{Carvalho
+et al. 2020})。
+
+\subsection{宇宙居住研究}\label{ux5b87ux5b99ux5c45ux4f4fux7814ux7a76}
+
+他惑星での生存に必要な最小入植者数を、必要活動時間と利用可能時間の比較から110人と推定した研究がある(\citeproc{ref-L031}{Salotti
+2020})。労働収支を用いる点で本稿と同型である。ただし目的は生存であり、半導体や工作機械を含む産業基盤の再生産を要求しない点で、本稿の推定値と直接比較できない。遺伝的に存続可能な人口の研究(\citeproc{ref-L030}{Smith
+2014})†も下限の種類が異なる。
+
+\subsection{既存研究の限界}\label{ux65e2ux5b58ux7814ux7a76ux306eux9650ux754c}
+
+抄録確認の範囲では、(i) 産業の最小規模、(ii) 設備を作る設備の更新、(iii)
+物質散逸の補填、(iv)
+土地・水・排熱を同時に課して人口の下限を求めた研究は見いだせなかった。ただし調査は網羅的でなく、存在しないことの証明ではない。
+
+\section{文明の定義とシステム境界}\label{ux6587ux660eux306eux5b9aux7fa9ux3068ux30b7ux30b9ux30c6ux30e0ux5883ux754c}
+
+\subsection{高度技術文明の定義}\label{ux9ad8ux5ea6ux6280ux8853ux6587ux660eux306eux5b9aux7fa9}
+
+本稿の高度技術文明とは、基準年(2014年)の日本の産業部門に対応する機能集合
+\(\mathcal S\)
+を域内で維持し、かつ各機能を担う設備と人材を更新し続ける社会技術系をいう。機能の維持を制約として明示することで、人口ゼロという自明な解を排除する。
+
+\subsection{文明の構成要素}\label{ux6587ux660eux306eux69cbux6210ux8981ux7d20}
+
+20のサブシステムを定義し、各々の入力、出力、エネルギー、面積、要員、設備寿命、依存関係、停止時の影響を
+\texttt{docs/subsystems.csv}
+に整理した。数値モデルでは、これらを産業21部門とエネルギー、物質、土地、水、排熱、人口の各モジュールへ対応づける。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={文明の構成要素と主要な依存関係}]{figures/fig01_system.pdf}}
+\caption{文明の構成要素と主要な依存関係}
+\end{figure}
+
+\subsection{自律性の定義}\label{ux81eaux5f8bux6027ux306eux5b9aux7fa9}
+
+自律性(autonomy)を単一指標にまとめず、項目 \(g\)
+ごとの自給率ベクトルとして扱う。
+\[a_g = 1-\frac{D_g}{X_g + D_g - E_g} \tag{3.1}\] \(D_g\)
+は輸入、\(X_g\) は域内生産、\(E_g\)
+は輸出である。対象はエネルギー、食料、水、鉱物、工業製品、設備更新、情報、医療、人材、技術、知識である。これに外部供給停止後の生存期間を加える。
+
+許容する外部流れはシナリオごとに指定する。太陽光、大気、降水、周辺環境への放熱は全シナリオで許容する。情報の流入と移民は
+S1
+以降では許容しない。したがって本稿の「完全外部停止」も熱力学的には開放系である。
+
+\subsection{持続可能性の定義}\label{ux6301ux7d9aux53efux80fdux6027ux306eux5b9aux7fa9}
+
+期間 \(H\) の持続可能性とは、\(0\le t\le H\) でサービス水準
+\(s(t)\ge s_{\min}\)
+が保たれることをいう。長期定常とは、備蓄を取り崩さずに \(H\to\infty\)
+で成立することをいう。備蓄による有限期間の自律性は長期定常を含意しない。
+
+\subsection{技術水準の定量化}\label{ux6280ux8853ux6c34ux6e96ux306eux5b9aux91cfux5316}
+
+技術水準は、パラメータベクトル
+\(T\)(自動化率、循環率、発電方式など)と、本プロジェクトの主張水準 Level
+0--6
+で表す(\texttt{docs/technology\_readiness.md})。これは既存のTRLとは別の管理分類である。
+
+\subsection{生活水準の定量化}\label{ux751fux6d3bux6c34ux6e96ux306eux5b9aux91cfux5316}
+
+生活水準 \(q\)
+は、日本2014年の一人当たり最終消費ベクトルに対する一律の倍率とする。適正な生活に必要なエネルギーは現在より大幅に少ないとの推計があり(\citeproc{ref-L057}{Millward-Hopkins
+et al. 2020})、\(q<1\)
+を直ちに貧困とみなすことはできない。一方、一律の縮小は医療と奢侈品を同率で減らすため、厚生の指標としては粗い。
+
+\section{文明の物理的制約}\label{ux6587ux660eux306eux7269ux7406ux7684ux5236ux7d04}
+
+\subsection{エネルギー保存則}\label{ux30a8ux30cdux30ebux30aeux30fcux4fddux5b58ux5247}
+
+年平均の発電端電力 \(G\) は、送電損失率 \(\ell\)
+のもとで全需要を賄わねばならない。
+\[(1-\ell)\,G \ \ge\ \sum_s e_s x_s + e_h qP + e_v P_v + e_a L_a + \epsilon_R R \tag{4.1}\]
+右辺は順に産業、家計、植物工場、自動化設備、低品位資源回収である。エネルギー量の充足は瞬間的な供給能力を保証しないため、最大需要に対する条件を別に課す(第6章)。
+
+燃料需要は電化係数 \(\varphi\)(燃料1
+GJの代替に要する電力)で電力に換算する。\(\varphi\)
+はヒートポンプでは1未満、合成燃料では1を超える。熱と電力は等価でないため、この換算は温度水準を失う近似である。
+
+\subsection{物質収支}\label{ux7269ux8ceaux53ceux652f}
+
+代表物質について、使用中ストック \(U\)、備蓄 \(S\)、散逸 \(W\)
+の3つの貯留を考える。寿命 \(\tau\) の製品から毎年 \(o=U/\tau\)
+が廃棄され、割合 \(\rho\) が回収される。 \[\begin{aligned}
+U(t+1)&=U(t)-o(t)+m(t)\\
+S(t+1)&=S(t)+\rho\,o(t)+g(t)-m(t)\\
+W(t+1)&=W(t)+(1-\rho)\,o(t)
+\end{aligned}\tag{4.2}\] \(m\) は投入、\(g\)
+は採取または外部流入である。3式を加えると \(U+S+W\) の増分は \(g\)
+のみとなり、質量が保存する。回収物は必ず \(S\)
+を経由するため、回収と投入が二重に計上されない。
+
+\(U\) を一定に保つ場合 \(m=o\) なので、\(g=0\) なら備蓄は毎年
+\((1-\rho)m\) ずつ減る。よって枯渇年数は
+\[T=\frac{S_0}{(1-\rho)\,m} \tag{4.3}\] である。\(\rho<1\) なら \(T\)
+は必ず有限であり、循環率の改善は寿命を延ばすが定常性を与えない。長期定常の条件は
+\(g\ge(1-\rho)m\) である。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={物質循環の3貯留モデル}]{figures/fig03_material_cycle.pdf}}
+\caption{物質循環の3貯留モデル}
+\end{figure}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={備蓄枯渇までの年数}]{figures/fig10_recycling_lifetime.pdf}}
+\caption{備蓄枯渇までの年数}
+\end{figure}
+
+\subsection{熱力学的制約}\label{ux71b1ux529bux5b66ux7684ux5236ux7d04}
+
+散逸した元素は、地殻の普通の岩石から回収し直すことが原理的には可能である(Level
+4)。元素 \(i\) の地殻濃度を \(c_i\)(\citeproc{ref-L081}{Rudnick and Gao
+2003})†、回収率を \(\eta_R\)
+とすると、同じ岩石から全元素を同時に回収できるので、必要岩石量は和ではなく最大値で決まる。
+\[R=\max_i \frac{(1-\rho_i)\,m_i}{c_i\,\eta_R} \tag{4.4}\]
+銅の濃度は約28
+ppmと低いため、基準パラメータでは銅が律速し、一人当たり年286
+tの岩石処理を要する。循環率90\%なら57
+tに減る。前者は、金属を実際に散逸させる文明が普通岩に頼ることの非現実性を示す数字と読むべきである。
+
+消費したエネルギーは最終的にほぼすべて熱になる。一辺 \(L=\sqrt A\)
+の領域上の混合層を箱とみなすと、昇温 \(\Delta T\)
+のもとで放射と水平移流が運び去る熱は
+\[Q_{\max}(A)=\Delta T\left(\lambda_r A+\rho_a c_p H u\sqrt A\right) \tag{4.5}\]
+となる。第2項は風が抜ける断面積 \(HL\)
+に比例する。面積当たりの許容排熱は規模が大きいほど \(A^{-1/2}\)
+で低下し、放射だけの極限 \(\lambda_r\Delta T\)
+に近づく。大きな文明ほど排熱に関して不利になる。関東地方の面積で
+\(\Delta T=1\) K とすると約19 W/m²、総量618
+GWである。比較として、人為起源排熱の現状は西欧平均で0.68
+W/m²、米国本土で0.39 W/m²とされる(\citeproc{ref-L053}{Flanner
+2009})。式(4.5)は海風、鉛直混合の日変化、蒸発を省いた桁の見積りである。移流された熱は域外の環境へ移るだけで消えない。惑星全体ではエネルギー消費の指数成長自体が居住性の制約となる(\citeproc{ref-L075}{Balbi
+and Lingam 2025})。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={許容排熱密度と面積}]{figures/fig20_heat.pdf}}
+\caption{許容排熱密度と面積}
+\end{figure}
+
+\subsection{情報処理の物理的制約}\label{ux60c5ux5831ux51e6ux7406ux306eux7269ux7406ux7684ux5236ux7d04}
+
+論理的に不可逆な操作には1ビット当たり \(k_BT\ln2\)
+程度の発熱が伴う(\citeproc{ref-L052}{Landauer 1961})。300
+Kで約\(2.9\times10^{-21}\) Jである。1
+GWを使っても理論上は毎秒約\(3.5\times10^{29}\)ビットの消去が可能であり、現在の計算機はこの限界から桁違いに遠い。したがって計算能力の現実的制約は物理限界でなく、計算機の製造・更新能力にある。
+
+\subsection{空間的制約}\label{ux7a7aux9593ux7684ux5236ux7d04}
+
+農地は食料、都市、発電と競合する。人工光栽培は農地を電力に置き換える。供給熱量
+\(f\) に対し、光合成有効放射から可食部への変換効率を
+\(\eta_p\)、LED効率を \(\eta_L\)、空調倍率を \(h\) とすると
+\[e_v=\frac{f\,h}{\eta_p\,\eta_L} \tag{4.6}\]
+である。基準値では一人当たり7.3
+kWとなり、日本の2009年の全電力消費(一人当たり約0.8
+kW)のおよそ9倍に当たる。10段栽培で年700
+t/haを超える小麦収量の可能性が報告されているが、エネルギー費用の低減が課題とされる(\citeproc{ref-L056}{Asseng
+et al. 2020})。
+
+\subsection{時間的制約}\label{ux6642ux9593ux7684ux5236ux7d04}
+
+設備の年間除却率 \(\delta\) のもとで更新を止めると、設備は
+\((1-\delta)^t\) で減る。WIODの日本の投資額と資本ストックの比から
+\(\delta=0.073\)
+と概算され、更新停止後10年で半減する。技術文明の時間的な余裕は、知識の喪失より先に設備の劣化によって限られる可能性がある。
+
+\section{文明の産業構造}\label{ux6587ux660eux306eux7523ux696dux69cbux9020}
+
+\subsection{必要産業の分類}\label{ux5fc5ux8981ux7523ux696dux306eux5206ux985e}
+
+WIODの56部門を21部門に集約した。鉱業、石油精製、電気・ガスは金額ではなく物理量で扱うため、産業部門から分離した。貿易可能な8部門(農林水産、食品、軽工業、化学・医薬、窯業土石、金属、電子・光学、機械・輸送機)には最小規模を課し、その他は域内供給とする。
+
+\subsection{生産ネットワーク}\label{ux751fux7523ux30cdux30c3ux30c8ux30efux30fcux30af}
+
+部門 \(j\) が産出1単位当たり部門 \(i\) から投入する額を \(a_{ij}\)
+とする。輸入品も含む投入係数を用いる。閉鎖系では輸入投入も域内で作る必要があるためである。これは輸入品が国内と同じ技術で作られるとみなす国内技術仮定(domestic
+technology
+assumption)であり、原油のように国内に対応する産業がない品目には適用できない。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={日本の産業間依存ネットワーク}]{figures/fig05_industry_network.pdf}}
+\caption{日本の産業間依存ネットワーク}
+\end{figure}
+
+係数が一定の閾値以上の投入を不可欠とみなすと、連鎖停止の結果は閾値
+\(\tau\) に強く依存する。\(\tau=0.01\)
+では48部門が一つの強連結成分をなし、ほぼどの部門の停止も全体に及ぶ。\(\tau=0.05\)
+では最大の影響を与えるのは鉱業と石油精製で、産出の52\%が失われる(EXP-008)。強連結成分の大きさは操業能力の指標として不十分である。\(\tau=0.03\)
+では、10\%の部門を無作為に止めると強連結成分は元の68\%の大きさを保つのに、操業できる産出は6\%しか残らない。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={部門停止と輸入停止の影響}]{figures/fig15_cascade.pdf}}
+\caption{部門停止と輸入停止の影響}
+\end{figure}
+
+\subsection{再帰的依存関係}\label{ux518dux5e30ux7684ux4f9dux5b58ux95a2ux4fc2}
+
+工作機械は工作機械で作られる。この再帰は、投資を最終需要でなく内生的な投入とみなすことで表せる。資本係数を
+\(k_j\)、除却率を \(\delta\)、投資財の部門構成を \(b\)
+とすると、定常状態の拡大投入係数は
+\[\tilde A=A+b\,(\delta k)^{\top} \tag{5.1}\]
+となる。すべての設備を更新しながら正の消費を生み出せる必要十分条件は
+\(\rho(\tilde A)<1\)
+である(ホーキンス・サイモン条件(\citeproc{ref-L010}{Hawkins and Simon
+1949})†の拡張)。日本の係数では \(\rho(A)=0.50\) に対し
+\(\rho(\tilde A)=0.59\)
+であり、集約した価値額の意味では再生産可能である。ただし21部門への集約は、特定の露光装置や軸受が国内に存在しないという事実を隠す。この条件は必要条件の一部とみなすべきである。
+
+\subsection{最小生産規模}\label{ux6700ux5c0fux751fux7523ux898fux6a21}
+
+最小規模の直接の統計はない。そこで、国内供給率が70\%以上である国のうち当該部門の産出が最小の国を探し、その産出額
+\(M_s\) を「概ね自給している国が現に存在する規模」とした(表5.1)。
+
+\begin{longtable}[]{@{}lrl@{}}
+\caption{表5.1 観測された最小複合体規模(国内供給率70\%以上、WIOD
+2014年、単位は十億ドル/年)}\tabularnewline
+\toprule\noalign{}
+部門 & 規模 \(M_s\) & 基準となった国 \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+部門 & 規模 \(M_s\) & 基準となった国 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+農林水産 & 1.0 & CYP \\
+食品 & 6.4 & HRV \\
+軽工業 & 81.0 & IDN \\
+化学・医薬 & 174.4 & BRA \\
+窯業土石 & 2.3 & GRC \\
+金属 & 69.7 & AUS \\
+電子・光学 & 39.8 & RUS \\
+機械・輸送機 & 229.0 & BRA \\
+\end{longtable}
+
+この指標には逆向きの偏りがある。残る3割の輸入に高度な品目が集中していれば真の最小規模を過小に、各国が最小化を目指していない分だけ過大に評価する。電子・光学機器の基準国がロシアになることは、供給率の高さが能力の高さを意味しないことの例でもある。閾値を80\%に上げると電子・光学機器を満たす国がなくなる(最大はロシアの75\%)。このため
+\(M_s\) に倍率 \(\kappa\in[0.1,3]\) を掛け、主要な不確実性として扱う。
+
+\subsection{設備の再生産可能性}\label{ux8a2dux5099ux306eux518dux751fux7523ux53efux80fdux6027}
+
+設備の更新には資材と労働と母機の三つが要る。本稿は前二者を量的に扱い、母機の同一性(どの装置がどの装置を作るか)は後続研究020に委ねる。
+
+\section{統合数理モデル}\label{ux7d71ux5408ux6570ux7406ux30e2ux30c7ux30eb}
+
+\subsection{状態変数}\label{ux72b6ux614bux5909ux6570}
+
+変数の一覧、単位、時間分解能、取得方法は \texttt{docs/variables.md}
+に示す。静的モデルの主要変数は、人口 \(P\)、部門産出 \(x_s\)、設備能力
+\(\bar x_s\)、輸入 \(D_s\)、輸出 \(E_s\)、国内生産の有無
+\(z_s\in\{0,1\}\)、露地と植物工場で養う人口 \(P_f,P_v\)、電源別電力
+\(G_{pv},G_f\)、核融合炉数 \(n_f\in\mathbb Z_{\ge0}\)、面積
+\(A\)、岩石処理量 \(R\)、総投資 \(I\)、自動化された労働 \(L_a\) である。
+
+\subsection{目的関数}\label{ux76eeux7684ux95a2ux6570}
+
+\[\min\ (P,\ A,\ G,\ D) \tag{6.1}\]
+4目的を重み付き和にはまとめない。各目的の単独最小化、辞書式最小化、\(\varepsilon\)制約法(\citeproc{ref-L047}{Mavrotas
+2009})†でパレート最適解を調べる。
+
+\subsection{制約条件}\label{ux5236ux7d04ux6761ux4ef6}
+
+\textbf{財の収支。} 産出は中間投入、消費、設備更新、輸出を賄う。
+\[x + D - E \ \ge\ A x + q\,c\,P + b\,I \tag{6.2}\]
+
+\textbf{能力と最小規模。} 余裕率 \(r\)
+を確保し、国内生産する部門は最小規模以上の能力を持つ。
+\[(1+r)\,x_s\le \bar x_s,\qquad \kappa M_s z_s\le \bar x_s \le \Omega z_s \tag{6.3}\]
+
+\textbf{労働。} 労働の割合 \(\sigma\)
+は稼働率によらず設備能力に比例し、残りは産出に比例すると仮定する。
+\[\sum_s l_s\!\left[(1-\sigma)x_s+\sigma\tfrac{\bar x_s}{1+r}\right]-L_a+L_E+L_R\ \le\ \lambda P \tag{6.4}\]
+\[L_a=\alpha\sum_s w_s l_s\!\left[(1-\sigma)x_s+\sigma\tfrac{\bar x_s}{1+r}\right] \tag{6.5}\]
+\(w_s\) は自動化可能な割合、\(\alpha\)
+はそのうち実際に代替された割合である。代替した労働1
+FTE当たり電力と設備を必要とし、それらは式(4.1)と(6.7)に加わる。自動化は無償ではない。
+
+\textbf{知識。} 研究開発部門の能力は最小要員を満たす。
+\[l_{RND}\,\bar x_{RND}\ge N_K \tag{6.6}\]
+
+\textbf{投資。} 余裕分を含む全設備の除却を補填する。\(k_s\)
+は実績の資本産出比なので平時の遊休をすでに含み、\(r\)
+はそれに上乗せする余裕である。
+\[I=\delta\sum_s k_s\bar x_s+\sum_{j\in\text{エネルギー等}}\frac{\text{設備費}_j}{\text{寿命}_j} \tag{6.7}\]
+
+\textbf{核融合。}
+年間発電量と、1基が停止しても最大需要を満たす条件を別々に課す。\(u\)
+は1基の正味出力、\(z_f\) は採用の有無である。
+\[G_f\le u\,\mathrm{CF}\,n_f,\qquad (n_f-z_f)\,u\ \ge\ \pi\,G_f \tag{6.8}\]
+
+\textbf{土地・水・熱。}
+\[(1-\nu)A\ \ge\ a_fP_f+a_vP_v+a_uP+\sum_s a_s\bar x_s+a_{pv}G_{pv}+a_n n_f+a_RR \tag{6.9}\]
+\[\theta\,\omega\,A\ \ge\ w_a a_f P_f+w_u(1-r_w)P \tag{6.10}\]
+\[G_f/\eta_f+\dot q_m P\ \le\ Q_{\max}(A) \tag{6.11}\] \(\nu\)
+は自然環境の留保割合、\(\omega\) は流出高、\(\theta\)
+は取水可能割合である。太陽光は元来その場で熱になる日射を利用するため、第一近似で(6.11)に含めない。\(Q_{\max}\)
+は凹関数なので(6.11)の実行可能集合は凸であり、弦による折れ線で安全側に近似する(誤差1.5\%以内をテストで確認)。
+
+\textbf{物質。}
+各元素の散逸分を輸入または岩石処理で補う(式(4.4)を線形不等式で表したもの)。
+\[g_i^{imp}+c_i\eta_R R\ \ge\ (1-\rho_i)\,m_i \tag{6.12}\]
+
+\textbf{外部依存。} 貿易財の輸入割合に上限 \(\bar d\)
+を課し、輸入額は輸出額以下とする。
+
+\subsection{動的モデル}\label{ux52d5ux7684ux30e2ux30c7ux30eb}
+
+静的モデルは定常状態だけを扱う。過渡は、1歳階級のコーホート人口、設備
+\(K\)、物質(式4.2)を結合した年次モデルで調べる。
+\[K(t+1)=(1-\delta)K(t)+\vartheta(t)\,u(t)\,I^{*}(t) \tag{6.13}\]
+\(I^*\) は目標設備への不足分、\(\vartheta\) は物質の充足率、\(u\)
+は労働の充足率である。サービス水準は \(s(t)=\min(u, K/K^*)\) とする。
+
+\subsection{多目的最適化}\label{ux591aux76eeux7684ux6700ux9069ux5316}
+
+整数変数は国内生産の選択と炉数だけであり、HiGHS(\citeproc{ref-L048}{Huangfu
+and Hall
+2017})で相対ギャップ\(10^{-4}\)まで解く。モンテカルロ計算では整数条件を緩和し、その誤差は最大0.08\%であった(EXP-009)。
+
+\subsection{モデルの数学的性質}\label{ux30e2ux30c7ux30ebux306eux6570ux5b66ux7684ux6027ux8cea}
+
+\textbf{命題1(規模不変性)。} \(M_s=0\)、\(N_K=0\)
+とし、整数条件を外すと、(6.2)--(6.12)のある実行可能解に対し、その \(t\)
+倍(\(0<t\le1\))も実行可能である。よって \(\inf P=0\) である。
+
+\emph{証明。} (6.11)以外の制約は全変数について1次同次であり、\(t\)
+倍で保たれる。(6.11)は \(Q_{\max}\) が凹で \(Q_{\max}(0)=0\) なので
+\(Q_{\max}(tA)\ge tQ_{\max}(A)\) となり保たれる。□
+
+したがって最小人口が正となるのは、最小規模、固定的な知識要員、整数性がある場合に限る。最小人口の数値は、これらの不可分性をどう測るかに直接支配される。
+
+\textbf{命題2(臨界生活水準)。} 生活水準 \(q\)
+を一人当たりで支えるのに要する労働の下限を \(n(q)\) とする(\(M_s=N_K=0\)
+としたときの値)。\(n(q)>\lambda\)
+ならば、人口をいくら増やしても実行不可能である。
+
+\emph{証明。}
+最小規模と固定要員は制約を加えるだけで必要労働を減らさない。よって任意の
+\(P\) で必要労働は \(n(q)P\) 以上であり、\(n(q)P>\lambda P\)
+は(6.4)に反する。□
+
+\(n(q^*)=\lambda\) となる \(q^*\) を臨界生活水準と呼ぶ。(\(n(q)\)
+は面積を自由とし、排熱制約が効かない電源構成で評価する。)
+
+\textbf{命題3(臨界点での挙動)。}
+単純化した場合(\(r=0\)、遊休設備の投資を無視)、必要労働は
+\[W(P)=n(q)P+\sigma\sum_s l_s\max(0,\ \kappa M_s-\xi_s(q)P) \tag{6.14}\]
+となる。\(\xi_s\) は一人当たり所要産出である。\(n(q)\le\lambda\) なら
+\(P\ge\max_s \kappa M_s/\xi_s\)
+で余剰項が消え、必ず実行可能となる。よって \(q\uparrow q^*\)
+のとき最小人口は無限大に発散せず、有限値にとどまったまま、\(q>q^*\)
+で解が突然消滅する。
+
+この性質は図15の数値解と整合する。縮小に伴う非線形性は、滑らかな悪化ではなく成立と不成立の間の不連続として現れる。
+
+\section{データと研究方法}\label{ux30c7ux30fcux30bfux3068ux7814ux7a76ux65b9ux6cd5}
+
+\subsection{使用データ}\label{ux4f7fux7528ux30c7ux30fcux30bf}
+
+主データは WIOD
+2016年版の国別産業連関表と社会経済勘定(\citeproc{ref-D001}{Groningen
+Growth and Development Centre 2016}; \citeproc{ref-L011}{Timmer et al.
+2015})、2013年版の環境勘定(2009年、日本の部門別エネルギー使用)(\citeproc{ref-D004}{Groningen
+Growth and Development Centre
+2013})、世界銀行の世界開発指標(\citeproc{ref-D010}{World Bank
+2026})である。いずれもCC BY 4.0で、取得日時とSHA-256を
+\texttt{data/metadata/}
+に記録した。e-Stat、USGS、FAOSTAT等は今回取得していない。
+
+\subsection{データ前処理}\label{ux30c7ux30fcux30bfux524dux51e6ux7406}
+
+元データは変更せず、2014年の43か国表を抽出した。日本の表は行方向の収支誤差が\(10^{-3}\)百万ドル未満である。台湾は世界銀行の人口統計にないため、人口を用いる比較から除いた。日本表で産出が0の部門(法務・会計など)は隣接部門に含まれているとみなし、集約時に統合した。
+
+\subsection{パラメータ推定}\label{ux30d1ux30e9ux30e1ux30fcux30bfux63a8ux5b9a}
+
+全72パラメータを根拠により
+A(処理済み実データから算出)、B(文献・公的資料)、C(本研究の仮定)、D(導出)に区分した。内訳はA
+2、B 8、C 59、D
+3である。\textbf{大半は仮定(C)であり、Bの多くも検索結果の抜粋で確認した段階で原文は未確認である。}
+探索範囲は統計的な信頼区間ではない。
+
+エネルギー原単位は2009年のエネルギー使用量を2014年の産出額で割ったもので、年次、価格、為替の不整合を含む。
+
+\subsection{シミュレーション手法}\label{ux30b7ux30dfux30e5ux30ecux30fcux30b7ux30e7ux30f3ux624bux6cd5}
+
+表7.1の10実験を実施した。乱数シード、設定とデータのハッシュ、環境は
+\texttt{results/EXP-xxx/run.json} に記録される。
+
+\begin{longtable}[]{@{}lll@{}}
+\caption{表7.1 実験一覧}\tabularnewline
+\toprule\noalign{}
+実験 & 内容 & データ区分 \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+実験 & 内容 & データ区分 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+EXP-001 & 日本の産業連関分析 & 実測 \\
+EXP-002 & 国際比較と最小規模の指標 & 実測 \\
+EXP-003 & シナリオ S0--S8 & 実測係数+仮定 \\
+EXP-004 & パレートフロント & 実測係数+仮定 \\
+EXP-005 & 一因子掃引、関東の面積での成立領域 & 実測係数+仮定 \\
+EXP-006 & モンテカルロ(各1500標本) & 実測係数+仮定 \\
+EXP-007 & 長期動態 & 計算例 \\
+EXP-008 & 連鎖停止 & 実測係数+仮定の閾値 \\
+EXP-009 & 検証 & 解析 \\
+EXP-010 & Sobol' 感度分析 & 実測係数+仮定 \\
+\end{longtable}
+
+\subsection{検証方法}\label{ux691cux8a3cux65b9ux6cd5}
+
+合成経済での解析解との一致、財・エネルギー・質量の収支の独立な再計算、非負性、能力制約、実行不可能性の検出、単調性、再現性、数値回帰を自動テストで確認した。これらは実装の正しさ(verification)の確認である。現実の再現(validation)は、閉鎖系の高度技術文明の観測例がないため直接には行えない。
+
+\subsection{不確実性評価}\label{ux4e0dux78baux5b9fux6027ux8a55ux4fa1}
+
+入力の不確実性はラテン超方格標本(EXP-006)とSobol'指数(\citeproc{ref-L064}{Saltelli
+et al.
+2010})†(EXP-010)で伝播させる。最小人口は実行不可能な標本では定義されないため、Sobol'指数は有界量
+\(P_{ref}/(P_{ref}+P_{\min})\)(\(P_{ref}=1000\)万人、実行不可能なら0)について計算した。モデル構造の誤差(集約、線形性、定常性)はこの方法では評価されない。
+
+\section{現代文明の基準モデル}\label{ux73feux4ee3ux6587ux660eux306eux57faux6e96ux30e2ux30c7ux30eb}
+
+\subsection{日本経済の産業構造}\label{ux65e5ux672cux7d4cux6e08ux306eux7523ux696dux69cbux9020}
+
+2014年の日本の産出は8.67兆ドル、就業者は61.2百万人である。輸入を国内技術で代替し輸出をなくした場合の必要就業者は62.7百万人と計算され、実績とほぼ同じである。貿易がおおむね均衡していれば、輸入に体化された労働と輸出に体化された労働が相殺するためであり、「自給しても労働は余り増えない」という一般的結論ではない。この計算は、存在しない資源を国内技術で生産できると仮定し、また必要な産業が規模の不利なく揃うとみなしている。
+
+\subsection{資源依存}\label{ux8cc7ux6e90ux4f9dux5b58}
+
+鉱業品(原油、ガス、石炭、鉱石を含む)の輸入比率は87\%である。
+
+\subsection{エネルギー依存}\label{ux30a8ux30cdux30ebux30aeux30fcux4f9dux5b58}
+
+世界銀行の統計では、日本のエネルギー純輸入比率は2014年に95.6\%、2024年に87.3\%である。2009年の最終的な電力消費は年平均106
+GW、燃料は350 GW、化学原料用ナフサは45
+GWであった。脱燃料化の量的な中心は、現在の電力の置換ではなく燃料の置換にある。
+
+\subsection{人口と労働}\label{ux4ebaux53e3ux3068ux52b4ux50cd}
+
+就業者は人口の48.1\%である。設備更新を含めて一人当たり消費を支えるのに要する労働は、エネルギー部門を除き人口の45.5\%であり、供給との差は小さい。後述の通り、この僅差が結果の感度を高めている。
+
+\subsection{土地利用}\label{ux571fux5730ux5229ux7528}
+
+耕地は402万ha(2024年)、森林は国土の68\%である。基準の食事構成での一人当たり農地は1,015
+m²と見積もった。現在の耕地は一人当たり約324
+m²であり、差は輸入食料・飼料が担う。
+
+\subsection{外部供給停止時の影響}\label{ux5916ux90e8ux4f9bux7d66ux505cux6b62ux6642ux306eux5f71ux97ff}
+
+備蓄と代替を無視し、投入係数が2\%以上の投入を不可欠とみなすと、輸入停止により操業可能な産出は13\%まで低下する(図7右)。鉱業品の国内供給率がそのまま全体を縛るためである。閾値を10\%とすると76\%が残る。現実は備蓄、代替、優先配分により両者の間を時間的に推移すると考えられるが、本稿ではその経路を推定していない。
+
+\section{数値実験}\label{ux6570ux5024ux5b9fux9a13}
+
+\subsection{実験条件}\label{ux5b9fux9a13ux6761ux4ef6}
+
+シナリオを表9.1に示す。S1--S7は工業製品、食料、燃料の輸入を認めず、一次金属等の原料輸入だけを認める。S8はそれも止める。S0では日本2014年の貿易財の輸入割合(20\%)を上限とし、どの産業を国内に持つかを最適化する。各解は、人口、面積、電力の順の辞書式最小解である。
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.0690}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.2069}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1034}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1034}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1034}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1034}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1034}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1034}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1034}}@{}}
+\caption{表9.1
+シナリオ別の最小解(中央値パラメータ)。「―」は実行不可能}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+シナリオ
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(q^*\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P\) (q=1) {[}百万人{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(A\) {[}千km²{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(G\) {[}GW{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P\) (q=0.7) {[}百万人{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(A\) {[}千km²{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(G\) {[}GW{]}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+シナリオ
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(q^*\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P\) (q=1) {[}百万人{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(A\) {[}千km²{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(G\) {[}GW{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P\) (q=0.7) {[}百万人{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(A\) {[}千km²{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(G\) {[}GW{]}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S0 & 現代技術・国際分業 & ― & 14.6 & 55.5 & 35 & 2.4 & 9.2 & 10 \\
+S1 & 現代技術・外部供給制限 & 0.93 & ― & ― & ― & 8.6 & 32.8 & 24 \\
+S2 & 高度自動化 & 1.34 & 5.1 & 19.5 & 29 & 3.1 & 11.7 & 16 \\
+S3 & 大規模核融合 & 0.99 & ― & ― & ― & 7.5 & 28.5 & 20 \\
+S4 & 高度資源循環 & 0.93 & ― & ― & ― & 8.6 & 28.6 & 24 \\
+S5 & 人工環境・立体農業 & 0.93 & ― & ― & ― & 8.6 & 32.8 & 24 \\
+S6 & 次世代巨大建築 & 0.91 & ― & ― & ― & 9.1 & 34.6 & 26 \\
+S7 & 統合(シナガワレイル) & 1.41 & 4.5 & 15.0 & 25 & 2.9 & 9.5 & 15 \\
+S8a & 完全外部停止・現代技術 & 0.84 & ― & ― & ― & 11.3 & 42.8 & 55 \\
+S8b & 完全外部停止・統合技術 & 1.39 & 4.6 & 15.4 & 28 & 2.9 & 9.6 &
+16 \\
+\end{longtable}
+
+\subsection{最小人口}\label{ux6700ux5c0fux4ebaux53e3}
+
+\(q=1\)
+では、技術を一つだけ変えたシナリオのうち実行可能なのは自動化(S2)だけであった。核融合単独(S3)の臨界生活水準は0.99で、わずかに1に届かない。中央値パラメータの
+S1 では \(q^*=0.93\)
+であり、1割に満たない不足が成否を分けている。\textbf{「現代技術では日本の生活水準を閉鎖系で維持できない」という判定は、この僅差に依存する。}
+実際、本稿の作成中に余裕設備の投資費用の計上漏れを修正したところ、S3の判定は成立から不成立へ変わった。他の値を固定したまま就業率を0.48から0.517へ上げるだけで実行可能になる。
+
+モンテカルロ計算(表9.2)では、S1の\(q=1\)で実行可能な標本は1\%にとどまる。消費を70\%に下げると88\%が実行可能になる。
+
+\begin{longtable}[]{@{}lrrrrr@{}}
+\caption{表9.2
+最小人口の不確実性(百万人)。分位点は実行不可能な標本を無限大とみなして計算した}\tabularnewline
+\toprule\noalign{}
+シナリオ & \(q\) & 実行可能な標本 & 5\% & 50\% & 95\% \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+シナリオ & \(q\) & 実行可能な標本 & 5\% & 50\% & 95\% \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S1 & 1.0 & 1\% & ∞(実行不可能) & ∞(実行不可能) & ∞(実行不可能) \\
+S1 & 0.7 & 88\% & 1.9 & 9.4 & ∞(実行不可能) \\
+S7 & 1.0 & 90\% & 0.7 & 4.9 & ∞(実行不可能) \\
+S8b & 1.0 & 83\% & 0.8 & 5.8 & ∞(実行不可能) \\
+\end{longtable}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={最小人口の累積分布}]{figures/fig17_uncertainty.pdf}}
+\caption{最小人口の累積分布}
+\end{figure}
+
+\subsection{最小面積}\label{ux6700ux5c0fux9762ux7a4d}
+
+人口最小解の所要面積は一人当たり約3,792
+m²で、農地だけでなく水に支配される。農地の取水を年0.9
+mと仮定したためであり、0.4 m以下なら制約は土地に移り、S1では約2,222
+m²となる(図9)。天水畑の割合という、文明論からは些末に見える変数が面積の推定を4割以上動かす。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={一人当たり面積を決める制約の切替わり}]{figures/fig07_area_constraint.pdf}}
+\caption{一人当たり面積を決める制約の切替わり}
+\end{figure}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={土地利用の内訳}]{figures/fig06_land_use.pdf}}
+\caption{土地利用の内訳}
+\end{figure}
+
+\subsection{必要エネルギー}\label{ux5fc5ux8981ux30a8ux30cdux30ebux30aeux30fc}
+
+人口最小解の電力需要は一人当たり2.8--6.0
+kWである(図11)。S7で面積を最小化すると食料の84\%が植物工場に移り、12.1
+kWへ増える。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={電力需要の内訳}]{figures/fig02_energy.pdf}}
+\caption{電力需要の内訳}
+\end{figure}
+
+\subsection{必要資源}\label{ux5fc5ux8981ux8cc7ux6e90}
+
+外部停止(S8)では散逸した銅の補填が岩石処理量を決める。S8aの\(q=0.7\)では一人当たり年200
+tを処理し、そのために電力需要の約4割を費やす。S8bでは循環率90\%により57
+tに減る。このシナリオの最小人口全体では年約2.7億tの岩石に相当する。計算上は可能でも、尾鉱の環境影響は評価していない。
+
+\subsection{必要産業}\label{ux5fc5ux8981ux7523ux696d}
+
+S0で輸入上限を20\%とすると、\(q=1\)では農業と化学を外部に委ねる解が選ばれた。依存率を許すほど最小人口は下がり、最後に残る自給分ほど高くつく(図12)。計算した上限の格子では、\(q=1\)は依存率10\%の許容で初めて実行可能になり、最小人口は35.8百万人、30\%で10.9百万人となる。輸入品の構成は価格1の下での最適化の結果であり、産業政策上の推奨ではない。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={外部依存率と最小人口}]{figures/fig13_dependence.pdf}}
+\caption{外部依存率と最小人口}
+\end{figure}
+
+\subsection{パレート最適解}\label{ux30d1ux30ecux30fcux30c8ux6700ux9069ux89e3}
+
+S7では、面積を15.0千km²から4.9千km²へ減らすと、最小人口は4.5百万人から6.9百万人へ、電力は25
+GWから83
+GWへ増える(図13)。農地を電力と設備に置き換えるほど、それを支える労働者が要る。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={面積・人口・電力のパレートフロント}]{figures/fig12_pareto.pdf}}
+\caption{面積・人口・電力のパレートフロント}
+\end{figure}
+
+\subsection{感度分析}\label{ux611fux5ea6ux5206ux6790}
+
+S1では生活水準が支配的で(総合指数0.86)、S7では生活水準(0.38)、最小規模倍率
+\(\kappa\)(0.34)、自動化率(0.28)が大きい(図14)。S7の三者の差は推定誤差と同程度で、順位は確定できない。生活水準は規範的に選ぶ量なので、知識の不足としての不確実性は
+\(\kappa\) が最大である。\(\kappa\)
+を約0.1から3まで動かすとS7の最小人口は約0.7から14百万人へ、ほぼ比例して動く。最小規模の基準とする国内供給率を70\%から50\%に緩めるだけでも1.2百万人に下がる。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Sobol' 感度指数}]{figures/fig14_sensitivity.pdf}}
+\caption{Sobol' 感度指数}
+\end{figure}
+
+\subsection{臨界条件}\label{ux81e8ux754cux6761ux4ef6}
+
+最小人口は \(q\)
+とともに増え、臨界値で突然解がなくなる(図15)。命題3の通り発散ではなく消滅である。臨界生活水準は自動化率0で0.93、0.6で1.34である。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={生活水準と最小人口}]{figures/fig19_critical_living.pdf}}
+\caption{生活水準と最小人口}
+\end{figure}
+
+外部停止後の長期動態の計算例(初期人口2000万人、\(q=0.7\))を図16に示す。循環率0.9、備蓄10年分では、人口が一定でもサービス水準は132年で80\%を割る。合計特殊出生率が1.42のまま推移すると、物質がいかに豊富でも約203年、1.15では約134年で最小規模を維持する労働が不足する。人口の再生産は物質循環と同格の制約である。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={外部供給停止後の長期動態}]{figures/fig18_longrun.pdf}}
+\caption{外部供給停止後の長期動態}
+\end{figure}
+
+\section{技術進歩による制約の緩和}\label{ux6280ux8853ux9032ux6b69ux306bux3088ux308bux5236ux7d04ux306eux7de9ux548c}
+
+\subsection{核融合発電}\label{ux6838ux878dux5408ux767aux96fb}
+
+S3は、S1に比べ臨界生活水準を0.93から0.99へ引き上げる。効いているのは燃料の豊富さではなく、太陽光と蓄電の更新投資が減ることである。この優位は仮定した設備費(4--15千ドル/kW)に依存する。核融合炉は未実証(Level
+4)であり、現在の物理・技術水準ではトリチウム自給の要件を満たせないとの評価がある(\citeproc{ref-L060}{Abdou
+et al.
+2020})。本稿は自給の成立を仮定している。同等の費用と利用率を持つ他の電源でも同じ計算結果になり、核融合固有の利点を示したものではない。
+
+\subsection{人工知能}\label{ux4ebaux5de5ux77e5ux80fd}
+
+知識労働の自動化可能割合は0.3--0.6と仮定した。根拠は弱い。人工知能の計算機は電力よりも半導体の更新を通じて文明を縛るが、集約モデルではその区別ができない。
+
+\subsection{ロボティクス}\label{ux30edux30dcux30c6ux30a3ux30afux30b9}
+
+自動化は、今回調べた単独の技術のうち最小人口を最も下げた。S1の\(q=1\)では
+\(\alpha\ge0.15\) で実行可能になり(格子間隔0.05)、\(\alpha=0.6\)
+で5.1百万人となる(図17)。ただし固定要員、非自動化労働、ロボットの更新が残るため、\(\alpha=0.9\)
+でもゼロにはならない。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={自動化率と最小人口}]{figures/fig08_automation.pdf}}
+\caption{自動化率と最小人口}
+\end{figure}
+
+\subsection{資源循環}\label{ux8cc7ux6e90ux5faaux74b0}
+
+原料輸入が可能なS4では、循環は最小人口を変えず、水の再利用により面積だけを減らす。循環の価値は外部停止下で現れる。S8の臨界生活水準は、循環率5割の現代技術で0.84まで下がる。
+
+\subsection{立体型都市}\label{ux7acbux4f53ux578bux90fdux5e02}
+
+農地と水が面積を支配する条件では、都市の立体化は所要面積をほとんど減らさず、資本費の分だけ最小人口を増やした(S6)。立体化が意味を持つのは、食料生産を農地から切り離した後である。
+
+\subsection{次世代建築技術}\label{ux6b21ux4e16ux4ee3ux5efaux7bc9ux6280ux8853}
+
+電磁力を利用した構造は、性能、停電時の安全性、エネルギー収支の根拠がなく、モデルに含めていない(Level
+5)。
+
+\subsection{技術間の相互作用}\label{ux6280ux8853ux9593ux306eux76f8ux4e92ux4f5cux7528}
+
+\(q=0.7\)での最小人口の低下は、自動化単独で64\%、核融合単独で13\%、統合(S7)で67\%である。統合の効果は個別の低下率を独立に掛け合わせた値とほぼ同じか小さく、大きな相乗効果は見られない。面積については異なる。植物工場は大電力と結びついて初めて面積を減らすが、増えた排熱が新たな下限を作る(図18)。許容昇温0.3
+Kでは、電力を増やしても一人当たり面積は約1,428 m²で下げ止まる。1
+Kでは約764
+m²である。\textbf{エネルギーが豊富でも面積制約はなくならず、土地から排熱へと置き換わる。}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={電力供給と必要面積}]{figures/fig09_energy_area.pdf}}
+\caption{電力供給と必要面積}
+\end{figure}
+
+\section{シナガワレイルへの適用}\label{ux30b7ux30caux30acux30efux30ecux30a4ux30ebux3078ux306eux9069ux7528}
+
+本章の数値は中央値パラメータによる条件付きの計算であり、設計値ではない。
+
+\subsection{設計要求}\label{ux8a2dux8a08ux8981ux6c42}
+
+関東地方1都6県と同程度の面積(32,424
+km²)で、外部の工業製品、食料、燃料に依存せず、\(q\approx1\)
+を維持することを要求とする。
+
+\subsection{成立条件}\label{ux6210ux7acbux6761ux4ef6}
+
+図19に成立領域を示す。\(q=1\)を満たすのに必要な自動化率は、現代技術(S1)で0.450以上、核融合(S3)で0.375以上、統合技術(S7)で0.375以上である(格子間隔0.075)。現代技術のS1は、\(q=0.7\)まで下げても最小人口の所要面積が32.8千km²となり、関東の32.4千km²をわずかに超える。灌漑強度を0.3
+m/年とすればこの超過は解消する。関東の面積を課さない場合よりも条件が厳しいのは、水と土地が人口の上限を与え、規模の利益を得る前に頭打ちになるためである。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={関東地方の面積での成立領域}]{figures/fig11_feasible_region.pdf}}
+\caption{関東地方の面積での成立領域}
+\end{figure}
+
+\subsection{産業構成}\label{ux7523ux696dux69cbux6210}
+
+自律を求める限り8つの貿易財部門すべてが必要で、人口が数百万人の規模では、軽工業、化学、金属、電子、機械、研究開発の設備が最小規模に縛られて遊休する。小さな文明の弱点は資源よりも、稼働率の低い産業を抱える労働負担である。
+
+\subsection{都市規模}\label{ux90fdux5e02ux898fux6a21}
+
+統合技術で面積を関東に固定したときの人口は、下限4.5百万人、上限31.7百万人となった。上限では食料をすべて人工光で作り、電力は年平均417
+GW(日本の2009年の電力消費の約4倍)に達し、土地と排熱が同時に限界となる。露地農業に頼る
+S2 では上限は8.6百万人である。
+
+すなわち、この上限を超える人口を抱えたまま自律する関東規模の文明は、統合技術を仮定しても本モデルでは支持されない。
+
+\subsection{インフラ構成}\label{ux30a4ux30f3ux30d5ux30e9ux69cbux6210}
+
+形状については次の定性的な示唆だけが得られる。(i)
+農地を残すなら都市の高層化は面積をほとんど節約しない。(ii)
+高密度化を進めると排熱が限界になるため、風の抜ける細長い形や水辺との接触が有利になりうる。(ii)は式(4.5)の断面積の項からの推論で、形状の計算はしていない。
+
+\subsection{未解決の技術的課題}\label{ux672aux89e3ux6c7aux306eux6280ux8853ux7684ux8ab2ux984c}
+
+トリチウム自給、半導体製造装置の小規模内製、主食の人工光栽培の実証値、AIによる専門労働の代替限界、散逸金属の回収が挙げられる。電磁力建築と巨大建築の寸法は本稿から導けない。
+
+\section{考察}\label{ux8003ux5bdf}
+
+\subsection{支配的制約}\label{ux652fux914dux7684ux5236ux7d04}
+
+中央値の周辺では、人口を決めるのは労働であり、その内訳は最小産業規模と生活水準である。面積を決めるのは水または農地、エネルギーが豊富な場合は排熱である。長期には物質の散逸と人口の再生産が加わる。エネルギーの総量は、単独では最小人口の支配的な制約ではなかった。
+
+\subsection{文明の最小規模}\label{ux6587ux660eux306eux6700ux5c0fux898fux6a21}
+
+最小人口について本稿が言えるのは次の範囲である。経験的指標 \(M_s\)
+を真の最小規模とみなすなら数百万人、\(\kappa\)
+の範囲を認めるなら百万人未満から数千万人であり、標本の一部では成立しない。データは範囲を狭めない。むしろ、43か国のどれも電子部門を8割自給できていない事実は、真の最小規模が観測された国々の規模を超える可能性を残す。
+
+\subsection{モデルの妥当性}\label{ux30e2ux30c7ux30ebux306eux59a5ux5f53ux6027}
+
+次の循環に注意が要る。最小規模を既存国の産出額で測れば、最小人口はその国々の人口と同程度の大きさになりやすい。本稿の人口推定は独立な予測ではなく、「現存する産業の規模を縮小できない場合に何が起きるか」の計算である。
+
+日本の係数を使うことにも偏りがある。部門別の労働生産性は国により異なり、他国の係数を使えば必要労働は増減しうる。また、国内技術仮定は存在しない産業を平均的な生産性で立ち上げられるとみなす点で楽観的である。
+
+\subsection{研究の限界}\label{ux7814ux7a76ux306eux9650ux754c}
+
+主な限界を挙げる。(1) 21部門への集約が品目レベルの不可欠性を隠す。(2)
+規模の経済を固定労働比率だけで表し、小規模化による技術選択の変化を扱わない。(3)
+価格1での線形代替を仮定する。(4)
+季節変動と季節間貯蔵を扱わず、太陽光中心のシナリオに楽観的である。(5)
+水力、風力、地熱、核分裂を含めず、この点では悲観的である。(6)
+労働時間を固定している。(7)
+教育と技能の獲得期間を動学に含めていない。(8)
+医療、行政、教育に最小規模を課していない。(9)
+災害は余裕率でしか表していない。(10)
+技術パラメータの大半は未検証の仮定である。詳しくは
+\texttt{logs/limitations.md} に示す。
+
+\subsection{宇宙文明への拡張可能性}\label{ux5b87ux5b99ux6587ux660eux3078ux306eux62e1ux5f35ux53efux80fdux6027}
+
+地球外では大気、水、放熱の無償の供給がなくなり、式(6.9)--(6.11)が置き換わる。恒星間移動ではさらに質量当たりの制約が加わる。最小規模と知識継承の部分は原理的に共通である。ただし110人という入植者数の推定(\citeproc{ref-L031}{Salotti
+2020})と本稿の値の隔たりは、生存と技術文明の再生産が別の問題であることを示している。超光速移動は既知の物理と重大な不整合があり(Level
+6)、扱わない。
+
+\section{結論}\label{ux7d50ux8ad6}
+
+最小成立文明の問いを統合モデルとして定式化し、縮約モデルで成立条件の構造を調べた。最小人口は不可分性によってのみ正の値をとり、生活水準には規模の拡大で超えられない上限がある。現代技術での自律は日本の2014年の生活水準に対してぎりぎり不足し、自動化がこの制約を最も強く緩める。豊富なエネルギーは土地制約を排熱制約に置き換える。数値としての最小人口は、成立する標本に限っても5--95\%区間で37倍の幅を持ち、特定の値を主張できる段階にない。
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\caption{表13.1 研究課題への暫定的な回答}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+RQ
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+本稿での到達点
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+確度
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+RQ
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+本稿での到達点
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+確度
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+01 必要産業 & 8つの貿易財部門すべて。品目レベルは未解明 & 低 \\
+02 最小人口 &
+条件付きで数百万人。範囲は百万人未満から数千万人、または不成立 & 低 \\
+03 最小面積 & 一人当たり約2,200--3,800 m²(露地農業)。水の仮定に依存 &
+中〜低 \\
+04 必要エネルギー & 一人当たり電力 約3--6 kW、植物工場依存で約12 kW &
+中〜低 \\
+05 資源循環 & \(\rho<1\) なら備蓄は有限。定常には補填が必要 &
+高(原理)/低(数値) \\
+06 自動化 & 単独技術で最大の効果。ゼロにはならない & 中 \\
+07 エネルギーと面積 & 排熱により下げ止まる & 中 \\
+08 支配的制約 & 労働(最小規模・生活水準)、次いで水・土地 & 中 \\
+09 停止の影響 & 鉱業・石油精製など上流。閾値に強く依存 & 低 \\
+10 再生産条件 &
+\(\rho(\tilde A)<1\)、人口置換、散逸補填。母機の閉包は未検証 & 中〜低 \\
+11 臨界現象 & 発散でなく不連続な消滅 & 高(モデル内) \\
+12 関東での技術水準 & 統合技術で自動化率 約0.375以上(\(q=1\)) & 低 \\
+\end{longtable}
+
+\section{後続研究の体系}\label{ux5f8cux7d9aux7814ux7a76ux306eux4f53ux7cfb}
+
+後続48研究の暫定案と依存関係を図20と \texttt{papers/index.md}
+に示す。確定した計画ではない。感度分析に基づけば、最優先は最小産業規模の同定(019)、次いで固定要員と自動化限界(039、036)、人口再生産(044)、流域水収支(032)である。核融合や巨大建築の詳細化は構想上は重要だが、本稿の範囲では最小人口の不確実性をほとんど減らさない。
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={後続研究の依存関係(暫定案)}]{figures/fig21_followups.pdf}}
+\caption{後続研究の依存関係(暫定案)}
+\end{figure}
+
+\section*{付録}\label{ux4ed8ux9332}
+\addcontentsline{toc}{section}{付録}
+
+\subsection*{A
+数式導出の補足}\label{a-ux6570ux5f0fux5c0eux51faux306eux88dcux8db3}
+\addcontentsline{toc}{subsection}{A 数式導出の補足}
+
+\textbf{式(5.1)の導出。} 定常状態では設備ストック \(k_jx_j\) のうち毎年
+\(\delta k_jx_j\) を更新する。更新投資の部門構成を
+\(b\)(\(\sum_i b_i=1\))とすると、部門 \(i\) への投資需要は
+\(b_i\sum_j\delta k_jx_j\) である。財の収支
+\(x=Ax+b(\delta k)^\top x+y\) を整理して \((I-\tilde A)x=y\)
+を得る。非負行列 \(\tilde A\) について \(\rho(\tilde A)<1\) は
+\((I-\tilde A)^{-1}=\sum_n\tilde A^n\ge0\)
+と同値である。設備構成が部門によらず共通の \(b\)
+であるという仮定は粗い。
+
+\textbf{式(4.5)の導出。} 高さ \(H\)、幅 \(L\) の断面を風速 \(u\)
+の空気が通過し、出口で \(\Delta T\)
+だけ昇温しているとすると、運び去る熱は \(\rho_ac_p\,(HL)\,u\,\Delta T\)
+である。放射復元は面積に比例し \(\lambda_rL^2\Delta T\) である。和をとり
+\(L=\sqrt A\) とした。\(\lambda_r\) の目安は黒体の \(4\sigma T^3=5.4\)
+W/m²/K(288 K)で、温室効果により実効値は小さくなる。
+
+\textbf{合成経済での解析解。} 投入と設備がなく、部門数
+\(N\)、各部門の一人当たり消費 \(c\)、労働係数 \(l\)
+が共通で、1部門だけに最小規模 \(M\)
+がある場合、\(\lambda P=lcNP+\sigma l(M-cP)\) より
+\(P^*=\sigma lM/(\lambda-lcN+\sigma lc)\)
+となる。テストではこの値と数値解が相対誤差\(10^{-5}\)で一致する。
+
+\subsection*{B データ定義}\label{b-ux30c7ux30fcux30bfux5b9aux7fa9}
+\addcontentsline{toc}{subsection}{B データ定義}
+
+\texttt{data/data\_catalog.csv} と \texttt{docs/variables.md} を参照。
+
+\subsection*{C
+アルゴリズム}\label{c-ux30a2ux30ebux30b4ux30eaux30baux30e0}
+\addcontentsline{toc}{subsection}{C アルゴリズム}
+
+\texttt{algorithms/} に各手法の背景、計算量、適用条件、使用例を記した。
+
+\subsection*{D
+主張から結果への追跡表}\label{d-ux4e3bux5f35ux304bux3089ux7d50ux679cux3078ux306eux8ffdux8de1ux8868}
+\addcontentsline{toc}{subsection}{D 主張から結果への追跡表}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1842}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0789}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1579}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.3421}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1316}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1053}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+主張
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+式
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+データ・設定
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+実装
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+実験
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+図表
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+輸入依存率は人口とともに低下 & ― & D001, D010 &
+\texttt{experiments/run.py} exp002 & EXP-002 & 図1 \\
+S1は\(q=1\)で実行不可能 & 6.2--6.12 & parameters, S1 &
+\texttt{optimization/mvc.py} & EXP-003, 006 & 表9.1, 9.2 \\
+臨界生活水準 & 命題2 & 同上 & exp003 \texttt{critical\_q} & EXP-003, 005
+& 図15 \\
+面積は水が支配 & 6.9, 6.10 & irrigation & \texttt{optimization/mvc.py} &
+EXP-005 & 図9 \\
+排熱が面積の下限を作る & 4.5, 6.11 & heat\_* & \texttt{models/heat.py} &
+EXP-005 & 図18 \\
+備蓄は有限期間 & 4.3 & ― & \texttt{models/materials.py} & EXP-007 &
+図4 \\
+銅が岩石量を律速 & 4.4 & L081, use\_cu & \texttt{models/materials.py} &
+EXP-009 & 4.3節 \\
+連鎖停止は閾値に依存 & ― & D001, τ & \texttt{analysis/network.py} &
+EXP-008 & 図7 \\
+最小規模が最大の不確実性 & ― & 探索範囲 &
+\texttt{analysis/uncertainty.py} & EXP-010 & 図14 \\
+\end{longtable}
+}
+
+\subsection*{E
+パラメータ一覧}\label{e-ux30d1ux30e9ux30e1ux30fcux30bfux4e00ux89a7}
+\addcontentsline{toc}{subsection}{E パラメータ一覧}
+
+\begin{longtable}[]{@{}lrllcc@{}}
+\caption{表E.1 パラメータ。区分
+A=実データから算出、B=文献・公的資料、C=仮定、D=導出}\tabularnewline
+\toprule\noalign{}
+記号名 & 基準値 & 範囲 & 単位 & 区分 & Level \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+記号名 & 基準値 & 範囲 & 単位 & 区分 & Level \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+living\_standard & 1.0 & 0.5--1.2 & - & C & 1 \\
+employment\_ratio & 0.481 & 0.42--0.52 & FTE/人 & A & 1 \\
+scale\_multiplier & 1.0 & 0.1--3.0 & - & C & 5 \\
+fixed\_share & 0.3 & 0.1--0.6 & - & C & 5 \\
+knowledge\_staff & 0.15 & 0.03--0.6 & 百万FTE & C & 5 \\
+reserve\_margin & 0.1 & 0.0--0.3 & - & C & 5 \\
+energy\_intensity & 1.0 & 0.7--1.3 & - & C & 1 \\
+electrification & 0.6 & 0.4--1.5 & GJe/GJfuel & C & 3 \\
+feedstock\_elec & 2.0 & 1.5--3.0 & GJe/GJ & C & 3 \\
+grid\_loss & 0.05 & 0.03--0.08 & - & C & 2 \\
+peak\_factor & 1.4 & 1.2--1.7 & - & C & 1 \\
+pv\_cf & 0.13 & 0.11--0.16 & - & C & 2 \\
+pv\_land & 10.0 & 6.0--15.0 & m2/kWp & C & 2 \\
+pv\_capex & 1.8 & 0.8--2.5 & k\$/kWp & C & 2 \\
+pv\_life & 25 & 20--35 & 年 & C & 2 \\
+storage\_hours & 18 & 10--72 & h & C & 3 \\
+storage\_capex & 0.25 & 0.1--0.4 & k\$/kWh & C & 2 \\
+storage\_life & 15 & 10--20 & 年 & C & 2 \\
+storage\_loss & 0.1 & 0.05--0.2 & - & C & 2 \\
+fusion\_unit & 0.5 & 0.3--1.0 & GWe(net)/基 & B & 4 \\
+fusion\_cf & 0.7 & 0.4--0.85 & - & C & 5 \\
+fusion\_capex & 8.0 & 4.0--15.0 & k\$/kWe & B & 5 \\
+fusion\_life & 40 & 25--60 & 年 & C & 5 \\
+fusion\_eff\_net & 0.3 & 0.2--0.4 & - & C & 4 \\
+fusion\_staff & 0.001 & 0.0005--0.002 & 百万FTE/GWe & C & 5 \\
+fusion\_land & 0.002 & 0.001--0.004 & 千km2/GWe & C & 5 \\
+fuel\_eff & 0.45 & 0.4--0.55 & - & C & 2 \\
+fuel\_price & 11.0 & 6.0--16.0 & \$/GJ & D & 1 \\
+fuel\_capex & 1.0 & 0.7--1.5 & k\$/kWe & C & 2 \\
+food\_supply & 2650 & 2200--2900 & kcal/人/日 & C & 1 \\
+crop\_yield & 4.96 & 4.0--7.0 & kcal/m2/日 & B & 1 \\
+livestock\_factor & 1.9 & 1.0--2.8 & - & C & 1 \\
+vf\_photosynthesis & 0.035 & 0.02--0.06 & - & C & 3 \\
+vf\_led & 0.65 & 0.5--0.8 & - & C & 2 \\
+vf\_hvac & 1.3 & 1.15--1.6 & - & B & 2 \\
+vf\_par & 167 & 100--300 & W/m2(日平均) & C & 3 \\
+vf\_layers & 10 & 5--30 & 段 & B & 3 \\
+vf\_capex & 1.5 & 0.7--3.0 & k\$/m2栽培面 & C & 5 \\
+irrigation & 0.9 & 0.5--1.3 & m/年 & C & 1 \\
+urban\_water & 205 & 120--260 & m3/人/年 & C & 1 \\
+water\_reuse & 0.0 & 0.0--0.9 & - & C & 2 \\
+runoff & 1.18 & 0.6--1.5 & m/年 & A & 1 \\
+runoff\_use & 0.25 & 0.15--0.4 & - & C & 1 \\
+land\_home & 95 & 60--130 & m2/人 & B & 1 \\
+land\_public & 48 & 30--70 & m2/人 & B & 1 \\
+land\_road & 113 & 50--130 & m2/人 & B & 1 \\
+land\_industry & 0.63 & 0.4--1.2 & km2/十億\$ & D & 1 \\
+nature\_share & 0.3 & 0.1--0.67 & - & C & 1 \\
+stacking & 1.0 & 1.0--10.0 & - & C & 5 \\
+stacking\_capex & 0.15 & 0.05--0.4 & - & C & 5 \\
+automation & 0.0 & 0.0--0.9 & - & C & 5 \\
+robot\_power & 3.0 & 1.0--10.0 & kW/代替FTE & C & 5 \\
+robot\_capex & 100 & 30--300 & k\$/代替FTE & C & 5 \\
+robot\_life & 8 & 5--12 & 年 & C & 5 \\
+recycle\_fe & 0.5 & 0.3--0.95 & - & C & 2 \\
+recycle\_cu & 0.5 & 0.3--0.95 & - & C & 2 \\
+recycle\_al & 0.5 & 0.3--0.95 & - & C & 2 \\
+recycle\_p & 0.2 & 0.1--0.9 & - & C & 3 \\
+recycle\_ag & 0.5 & 0.2--0.95 & - & C & 2 \\
+use\_fe & 211 & 150--250 & t/百万\$(金属部門) & D & 1 \\
+use\_cu & 8.0 & 4--12 & kg/人/年 & C & 1 \\
+use\_al & 30 & 15--40 & kg/人/年 & C & 1 \\
+use\_p & 2.5 & 1.5--4.0 & kg/人/年 & C & 1 \\
+use\_ag & 0.005 & 0.002--0.02 & kg/人/年 & C & 1 \\
+rock\_recovery & 0.5 & 0.2--0.8 & - & C & 4 \\
+rock\_energy & 0.3 & 0.1--1.0 & GJe/t岩石 & C & 4 \\
+rock\_staff & 20 & 10--50 & FTE/Mt & C & 4 \\
+rock\_capex & 20 & 10--50 & \$/(t/年) & C & 4 \\
+heat\_dT & 1.0 & 0.5--3.0 & K & C & 1 \\
+heat\_rad & 3.0 & 1.5--5.0 & W/m2/K & C & 1 \\
+mix\_height & 800 & 300--1500 & m & C & 1 \\
+wind\_speed & 3.0 & 1.5--5.0 & m/s & C & 1 \\
+\end{longtable}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={水循環の模式図}]{figures/fig04_water_cycle.pdf}}
+\caption{水循環の模式図}
+\end{figure}
+
+\section*{参考文献}\label{ux53c2ux8003ux6587ux732e}
+\addcontentsline{toc}{section}{参考文献}
+
+\protect\phantomsection\label{refs}
+\begin{CSLReferences}{1}{1}
+\bibitem[\citeproctext]{ref-L060}
+Abdou, Mohamed, Marco Riva, Alice Ying, et al. 2020. {``{Physics and
+technology considerations for the deuterium--tritium fuel cycle and
+conditions for tritium fuel self sufficiency}.''} \emph{Nuclear Fusion}
+61 (1): 013001. \url{https://doi.org/10.1088/1741-4326/abbf35}.
+
+\bibitem[\citeproctext]{ref-L037}
+Acemoglu, Daron, Vasco M. Carvalho, Asuman Ozdaglar, and Alireza
+Tahbaz-Salehi. 2012. {``{The Network Origins of Aggregate
+Fluctuations}.''} \emph{Econometrica} 80 (5): 1977--2016.
+\url{https://doi.org/10.3982/ECTA9623}.
+
+\bibitem[\citeproctext]{ref-L034}
+Albert, Réka, Hawoong Jeong, and Albert-László Barabási. 2000. {``{Error
+and attack tolerance of complex networks}.''} \emph{Nature} 406 (6794):
+378--82. \url{https://doi.org/10.1038/35019019}.
+
+\bibitem[\citeproctext]{ref-L056}
+Asseng, Senthold, Jose R. Guarin, Mahadev Raman, et al. 2020. {``{Wheat
+yield potential in controlled-environment vertical farms}.''}
+\emph{Proceedings of the National Academy of Sciences} 117 (32):
+19131--35. \url{https://doi.org/10.1073/pnas.2002655117}.
+
+\bibitem[\citeproctext]{ref-L075}
+Balbi, Amedeo, and Manasvi Lingam. 2025. {``{Waste Heat and
+Habitability: Constraints from Technological Energy Consumption}.''}
+\emph{Astrobiology} 25 (1): 1--21.
+\url{https://doi.org/10.1089/ast.2024.0082}.
+
+\bibitem[\citeproctext]{ref-L072}
+Boyd, Matt, and Nick Wilson. 2022. {``{Island refuges for surviving
+nuclear winter and other abrupt sunlight‐reducing catastrophes}.''}
+\emph{Risk Analysis} 43 (9): 1824--42.
+\url{https://doi.org/10.1111/risa.14072}.
+
+\bibitem[\citeproctext]{ref-L035}
+Buldyrev, Sergey V., Roni Parshani, Gerald Paul, H. Eugene Stanley, and
+Shlomo Havlin. 2010. {``{Catastrophic cascade of failures in
+interdependent networks}.''} \emph{Nature} 464 (7291): 1025--28.
+\url{https://doi.org/10.1038/nature08932}.
+
+\bibitem[\citeproctext]{ref-L036}
+Callaway, Duncan S., M. E. J. Newman, Steven H. Strogatz, and Duncan J.
+Watts. 2000. {``{Network Robustness and Fragility: Percolation on Random
+Graphs}.''} \emph{Physical Review Letters} 85 (25): 5468--71.
+\url{https://doi.org/10.1103/PhysRevLett.85.5468}.
+
+\bibitem[\citeproctext]{ref-L039}
+Carvalho, Vasco M, Makoto Nirei, Yukiko U Saito, and Alireza
+Tahbaz-Salehi. 2020. {``{Supply Chain Disruptions: Evidence from the
+Great East Japan Earthquake*}.''} \emph{The Quarterly Journal of
+Economics} 136 (2): 1255--321.
+\url{https://doi.org/10.1093/qje/qjaa044}.
+
+\bibitem[\citeproctext]{ref-L014}
+Chertow, Marian R. 2000. {``{I NDUSTRIAL S YMBIOSIS : Literature and
+Taxonomy}.''} \emph{Annual Review of Energy and the Environment} 25 (1):
+313--37. \url{https://doi.org/10.1146/annurev.energy.25.1.313}.
+
+\bibitem[\citeproctext]{ref-L015}
+Ehrenfeld, John, and Nicholas Gertler. 1997. {``{Industrial Ecology in
+Practice: The Evolution of Interdependence at Kalundborg}.''}
+\emph{Journal of Industrial Ecology} 1 (1): 67--79.
+\url{https://doi.org/10.1162/jiec.1997.1.1.67}.
+
+\bibitem[\citeproctext]{ref-L076}
+Farges, Bérangère, Laurent Poughon, Catherine Creuly, Jean-François
+Cornet, Claude-Gilles Dussap, and Christophe Lasseur. 2008. {``{Dynamic
+Aspects and Controllability of the MELiSSA Project: A Bioregenerative
+System to Provide Life Support in Space}.''} \emph{Applied Biochemistry
+and Biotechnology} 151 (2-3): 686--99.
+\url{https://doi.org/10.1007/s12010-008-8292-2}.
+
+\bibitem[\citeproctext]{ref-L053}
+Flanner, Mark G. 2009. {``{Integrating anthropogenic heat flux with
+global climate models}.''} \emph{Geophysical Research Letters} 36 (2):
+2008GL036465. \url{https://doi.org/10.1029/2008GL036465}.
+
+\bibitem[\citeproctext]{ref-L005}
+Frosch, Robert A., and Nicholas E. Gallopoulos. 1989. {``{Strategies for
+Manufacturing}.''} \emph{Scientific American} 261 (3): 144--52.
+\url{https://doi.org/10.1038/scientificamerican0989-144}.
+
+\bibitem[\citeproctext]{ref-D004}
+Groningen Growth and Development Centre. 2013. \emph{{World Input-Output
+Database 2013 Release, 1995--2011 (Environmental Accounts)}}.
+DataverseNL. \url{https://doi.org/10.34894/XDTAUZ}.
+
+\bibitem[\citeproctext]{ref-D001}
+Groningen Growth and Development Centre. 2016. \emph{{World Input-Output
+Database 2016 Release, 2000--2014}}. DataverseNL.
+\url{https://doi.org/10.34894/PJ2M1C}.
+
+\bibitem[\citeproctext]{ref-L018}
+Haas, Willi, Fridolin Krausmann, Dominik Wiedenhofer, and Markus Heinz.
+2015. {``{How Circular is the Global Economy?: An Assessment of Material
+Flows, Waste Production, and Recycling in the European Union and the
+World in 2005}.''} \emph{Journal of Industrial Ecology} 19 (5): 765--77.
+\url{https://doi.org/10.1111/jiec.12244}.
+
+\bibitem[\citeproctext]{ref-L070}
+Haimes, Yacov Y., and Pu Jiang. 2001. {``{Leontief-Based Model of Risk
+in Complex Interconnected Infrastructures}.''} \emph{Journal of
+Infrastructure Systems} 7 (1): 1--12.
+\url{https://doi.org/10.1061/(ASCE)1076-0342(2001)7:1(1)}.
+
+\bibitem[\citeproctext]{ref-L038}
+Hallegatte, Stéphane. 2008. {``{An Adaptive Regional Input‐Output Model
+and its Application to the Assessment of the Economic Cost of
+Katrina}.''} \emph{Risk Analysis} 28 (3): 779--99.
+\url{https://doi.org/10.1111/j.1539-6924.2008.01046.x}.
+
+\bibitem[\citeproctext]{ref-L010}
+Hawkins, David, and Herbert A. Simon. 1949. {``{Note: Some Conditions of
+Macroeconomic Stability}.''} \emph{Econometrica} 17 (3/4): 245.
+\url{https://doi.org/10.2307/1905526}.
+
+\bibitem[\citeproctext]{ref-L026}
+Hendrickx, Larissa, Heleen De Wever, Veronik Hermans, et al. 2006.
+{``{Microbial ecology of the closed artificial ecosystem MELiSSA
+(Micro-Ecological Life Support System Alternative): Reinventing and
+compartmentalizing the Earth's food and oxygen regeneration system for
+long-haul space exploration missions}.''} \emph{Research in
+Microbiology} 157 (1): 77--86.
+\url{https://doi.org/10.1016/j.resmic.2005.06.014}.
+
+\bibitem[\citeproctext]{ref-L048}
+Huangfu, Q., and J. A. J. Hall. 2017. {``{Parallelizing the dual revised
+simplex method}.''} \emph{Mathematical Programming Computation} 10 (1):
+119--42. \url{https://doi.org/10.1007/s12532-017-0130-5}.
+
+\bibitem[\citeproctext]{ref-L016}
+Jacobsen, Noel Brings. 2006. {``{Industrial Symbiosis in Kalundborg,
+Denmark: A Quantitative Assessment of Economic and Environmental
+Aspects}.''} \emph{Journal of Industrial Ecology} 10 (1-2): 239--55.
+\url{https://doi.org/10.1162/108819806775545411}.
+
+\bibitem[\citeproctext]{ref-L004}
+Kennedy, Christopher A., Iain Stewart, Angelo Facchini, et al. 2015.
+{``{Energy and material flows of megacities}.''} \emph{Proceedings of
+the National Academy of Sciences} 112 (19): 5985--90.
+\url{https://doi.org/10.1073/pnas.1504315112}.
+
+\bibitem[\citeproctext]{ref-L002}
+Kennedy, Christopher, John Cuddihy, and Joshua Engel‐Yan. 2007. {``{The
+Changing Metabolism of Cities}.''} \emph{Journal of Industrial Ecology}
+11 (2): 43--59. \url{https://doi.org/10.1162/jie.2007.1107}.
+
+\bibitem[\citeproctext]{ref-L003}
+Kennedy, C., S. Pincetl, and P. Bunje. 2011. {``{The study of urban
+metabolism and its applications to urban planning and design}.''}
+\emph{Environmental Pollution} 159 (8-9): 1965--73.
+\url{https://doi.org/10.1016/j.envpol.2010.10.022}.
+
+\bibitem[\citeproctext]{ref-L071}
+King, Nick, and Aled Jones. 2021. {``{An Analysis of the Potential for
+the Formation of {`Nodes of Persisting Complexity'}}.''}
+\emph{Sustainability} 13 (15): 8161.
+\url{https://doi.org/10.3390/su13158161}.
+
+\bibitem[\citeproctext]{ref-L052}
+Landauer, R. 1961. {``{Irreversibility and Heat Generation in the
+Computing Process}.''} \emph{IBM Journal of Research and Development} 5
+(3): 183--91. \url{https://doi.org/10.1147/rd.53.0183}.
+
+\bibitem[\citeproctext]{ref-L008}
+Leontief, Wassily. 1970. {``{Environmental Repercussions and the
+Economic Structure: An Input-Output Approach}.''} \emph{The Review of
+Economics and Statistics} 52 (3): 262.
+\url{https://doi.org/10.2307/1926294}.
+
+\bibitem[\citeproctext]{ref-L007}
+Leontief, Wassily W. 1936. {``{Quantitative Input and Output Relations
+in the Economic Systems of the United States}.''} \emph{The Review of
+Economics and Statistics} 18 (3): 105.
+\url{https://doi.org/10.2307/1927837}.
+
+\bibitem[\citeproctext]{ref-L047}
+Mavrotas, George. 2009. {``{Effective implementation of the ε-constraint
+method in Multi-Objective Mathematical Programming problems}.''}
+\emph{Applied Mathematics and Computation} 213 (2): 455--65.
+\url{https://doi.org/10.1016/j.amc.2009.03.037}.
+
+\bibitem[\citeproctext]{ref-L009}
+Miller, Ronald E., and Peter D. Blair. 2009. \emph{{Input-Output
+Analysis}}. Cambridge University Press.
+\url{https://doi.org/10.1017/CBO9780511626982}.
+
+\bibitem[\citeproctext]{ref-L057}
+Millward-Hopkins, Joel, Julia K. Steinberger, Narasimha D. Rao, and
+Yannick Oswald. 2020. {``{Providing decent living with minimum energy: A
+global scenario}.''} \emph{Global Environmental Change} 65: 102168.
+\url{https://doi.org/10.1016/j.gloenvcha.2020.102168}.
+
+\bibitem[\citeproctext]{ref-L013}
+Nakamura, Shinichiro, and Yasushi Kondo. 2002. {``{Input‐Output Analysis
+of Waste Management}.''} \emph{Journal of Industrial Ecology} 6 (1):
+39--63. \url{https://doi.org/10.1162/108819802320971632}.
+
+\bibitem[\citeproctext]{ref-L021}
+Reck, Barbara K., and T. E. Graedel. 2012. {``{Challenges in Metal
+Recycling}.''} \emph{Science} 337 (6095): 690--95.
+\url{https://doi.org/10.1126/science.1217501}.
+
+\bibitem[\citeproctext]{ref-L081}
+Rudnick, R. L., and S. Gao. 2003. {``{Composition of the Continental
+Crust}.''} In \emph{Treatise on Geochemistry}. Elsevier.
+\url{https://doi.org/10.1016/B0-08-043751-6/03016-4}.
+
+\bibitem[\citeproctext]{ref-L031}
+Salotti, Jean-Marc. 2020. {``{Minimum Number of Settlers for Survival on
+Another Planet}.''} \emph{Scientific Reports} 10 (1): 9700.
+\url{https://doi.org/10.1038/s41598-020-66740-0}.
+
+\bibitem[\citeproctext]{ref-L064}
+Saltelli, Andrea, Paola Annoni, Ivano Azzini, Francesca Campolongo,
+Marco Ratto, and Stefano Tarantola. 2010. {``{Variance based sensitivity
+analysis of model output. Design and estimator for the total sensitivity
+index}.''} \emph{Computer Physics Communications} 181 (2): 259--70.
+\url{https://doi.org/10.1016/j.cpc.2009.09.018}.
+
+\bibitem[\citeproctext]{ref-L023}
+Severinghaus, Jeffrey P., Wallace S. Broecker, William F. Dempster,
+Taber MacCallum, and Martin Wahlen. 1994. {``{Oxygen loss in biosphere
+2}.''} \emph{Eos, Transactions American Geophysical Union} 75 (3):
+33--37. \url{https://doi.org/10.1029/94EO00285}.
+
+\bibitem[\citeproctext]{ref-L030}
+Smith, Cameron M. 2014. {``{Estimation of a genetically viable
+population for multigenerational interstellar voyaging: Review and data
+for project Hyperion}.''} \emph{Acta Astronautica} 97: 16--29.
+\url{https://doi.org/10.1016/j.actaastro.2013.12.013}.
+
+\bibitem[\citeproctext]{ref-L012}
+Stadler, Konstantin, Richard Wood, Tatyana Bulavskaya, et al. 2018.
+{``{EXIOBASE 3: Developing a Time Series of Detailed Environmentally
+Extended Multi‐Regional Input‐Output Tables}.''} \emph{Journal of
+Industrial Ecology} 22 (3): 502--15.
+\url{https://doi.org/10.1111/jiec.12715}.
+
+\bibitem[\citeproctext]{ref-L011}
+Timmer, Marcel P., Erik Dietzenbacher, Bart Los, Robert Stehrer, and
+Gaaitzen J. de Vries. 2015. {``{An Illustrated User Guide to the World
+Input--Output Database: the Case of Global Automotive Production}.''}
+\emph{Review of International Economics} 23 (3): 575--605.
+\url{https://doi.org/10.1111/roie.12178}.
+
+\bibitem[\citeproctext]{ref-L067}
+Tröndle, Tim, Stefan Pfenninger, and Johan Lilliestam. 2019.
+{``{Home-made or imported: On the possibility for renewable electricity
+autarky on all scales in Europe}.''} \emph{Energy Strategy Reviews} 26:
+100388. \url{https://doi.org/10.1016/j.esr.2019.100388}.
+
+\bibitem[\citeproctext]{ref-L027}
+Wheeler, Raymond M. 2017. {``{Agriculture for Space: People and Places
+Paving the Way}.''} \emph{Open Agriculture} 2 (1): 14--32.
+\url{https://doi.org/10.1515/opag-2017-0002}.
+
+\bibitem[\citeproctext]{ref-L074}
+Williams, David, Jason Dake, and Gregory Gentry. 2012. {``{International
+Space Station Environmental Control and Life Support System Status for
+the Prior Year: 2010 - 2011}.''} \emph{42nd International Conference on
+Environmental Systems}. \url{https://doi.org/10.2514/6.2012-3612}.
+
+\bibitem[\citeproctext]{ref-L001}
+Wolman, Abel. 1965. {``{The Metabolism of Cities}.''} \emph{Scientific
+American} 213 (3): 178--90.
+\url{https://doi.org/10.1038/scientificamerican0965-178}.
+
+\bibitem[\citeproctext]{ref-D010}
+World Bank. 2026. \emph{{World Development Indicators}}.
+\href{https://api.worldbank.org/v2/}{Https://api.worldbank.org/v2/}.
+
+\end{CSLReferences}
+
+\end{document}

@@ -1,0 +1,11 @@
+{
+  "id": "D012",
+  "file": "wb_AG.LND.ARBL.HA.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.HA?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: AG.LND.ARBL.HA 耕地面積 [ha]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:26+00:00",
+  "bytes": 1378998,
+  "sha256": "f661173c30eb1316ed73c36311969a303a8a7a6e83490c19b558248fcbd76dde"
+}

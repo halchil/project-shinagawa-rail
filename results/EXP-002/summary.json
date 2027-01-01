@@ -1,0 +1,16 @@
+{
+  "n": 42,
+  "slope": -0.231138,
+  "intercept": -0.412575,
+  "r": -0.861648,
+  "slope_ci95": [
+    -0.26986,
+    -0.192682
+  ],
+  "slope_controlled": -0.240661,
+  "income_coef": -0.0469174,
+  "min_import_share": 0.0591364,
+  "min_import_country": "CHN",
+  "electronics_max_domestic_share": 0.748083,
+  "electronics_max_country": "RUS"
+}

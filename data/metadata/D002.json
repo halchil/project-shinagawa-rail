@@ -1,0 +1,11 @@
+{
+  "id": "D002",
+  "file": "wiod2016_sea.xlsx",
+  "url": "https://dataverse.nl/api/access/datafile/199095",
+  "license": "CC BY 4.0",
+  "title": "WIOD 2016 Release: Socio-Economic Accounts",
+  "doi": "10.34894/PJ2M1C",
+  "retrieved_at": "2026-12-31T03:15:13+00:00",
+  "bytes": 5536437,
+  "sha256": "8cf5ed3d1b7d7ddae93037cc5e1c1d0a2721b9a7679dcc076b85ac5220c576ce"
+}

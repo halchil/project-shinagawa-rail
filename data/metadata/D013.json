@@ -1,0 +1,11 @@
+{
+  "id": "D013",
+  "file": "wb_AG.LND.FRST.K2.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.K2?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: AG.LND.FRST.K2 森林面積 [km2]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:26+00:00",
+  "bytes": 1371471,
+  "sha256": "c8e7d4375a85d663ea90308ac7464110524392c9e4f1d5317d47837d7b8abe68"
+}

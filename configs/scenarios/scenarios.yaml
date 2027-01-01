@@ -1,0 +1,13 @@
+# 比較シナリオ。S1-S8 は S1 を基準に差分のみ指定する。
+# allow: 外部から許容する流れ。sun/air/water/heat-rejection は全シナリオで許容。
+#   goods: 工業製品・食料の輸入上限(国内総供給に対する割合, S0は日本2014年の貿易財実績)
+S0: {name: "現代技術・国際分業", allow: {goods: observed, fuel: true, materials: true}, tech: {fusion: false, vertical_farm: false}, params: {}}
+S1: {name: "現代技術・外部供給制限", allow: {goods: 0.0, fuel: false, materials: true}, tech: {fusion: false, vertical_farm: false}, params: {}}
+S2: {name: "高度自動化", allow: {goods: 0.0, fuel: false, materials: true}, tech: {fusion: false, vertical_farm: false}, params: {automation: 0.6}}
+S3: {name: "大規模核融合", allow: {goods: 0.0, fuel: false, materials: true}, tech: {fusion: true, vertical_farm: false}, params: {}}
+S4: {name: "高度資源循環", allow: {goods: 0.0, fuel: false, materials: true}, tech: {fusion: false, vertical_farm: false}, params: {recycle_fe: 0.9, recycle_cu: 0.9, recycle_al: 0.9, recycle_p: 0.8, recycle_ag: 0.9, water_reuse: 0.7}}
+S5: {name: "人工環境・立体農業", allow: {goods: 0.0, fuel: false, materials: true}, tech: {fusion: false, vertical_farm: true}, params: {}}
+S6: {name: "次世代巨大建築", allow: {goods: 0.0, fuel: false, materials: true}, tech: {fusion: false, vertical_farm: false}, params: {stacking: 4.0}}
+S7: {name: "統合(シナガワレイル)", allow: {goods: 0.0, fuel: false, materials: true}, tech: {fusion: true, vertical_farm: true}, params: {automation: 0.6, recycle_fe: 0.9, recycle_cu: 0.9, recycle_al: 0.9, recycle_p: 0.8, recycle_ag: 0.9, water_reuse: 0.7, stacking: 4.0}}
+S8a: {name: "完全外部停止・現代技術", allow: {goods: 0.0, fuel: false, materials: false}, tech: {fusion: false, vertical_farm: false}, params: {}}
+S8b: {name: "完全外部停止・統合技術", allow: {goods: 0.0, fuel: false, materials: false}, tech: {fusion: true, vertical_farm: true}, params: {automation: 0.6, recycle_fe: 0.9, recycle_cu: 0.9, recycle_al: 0.9, recycle_p: 0.8, recycle_ag: 0.9, water_reuse: 0.7, stacking: 4.0}}

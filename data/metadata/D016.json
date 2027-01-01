@@ -1,0 +1,11 @@
+{
+  "id": "D016",
+  "file": "wb_EG.IMP.CONS.ZS.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/EG.IMP.CONS.ZS?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: EG.IMP.CONS.ZS エネルギー純輸入比率 [% of use]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:28+00:00",
+  "bytes": 1522219,
+  "sha256": "14516a08a2565c0d2f8eb5fde497ff6a488a5277da13b1318952e35e7f7c6384"
+}

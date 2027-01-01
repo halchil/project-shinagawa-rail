@@ -1,0 +1,40 @@
+{
+  "experiment": "EXP-003",
+  "title": "比較シナリオ S0-S8",
+  "data_class": "仮定+実測係数",
+  "settings": {
+    "objective": "辞書式 P→A→E"
+  },
+  "run_at": "2026-12-31T03:52:39+00:00",
+  "config_sha256": {
+    "baseline.yaml": "b247c3c0ac95bd48",
+    "parameters.yaml": "88f697631fccf78c",
+    "scenarios/scenarios.yaml": "75343d103967dc7f"
+  },
+  "data_sha256": {
+    "D001": "ac0b35c89a09e99e",
+    "D002": "8cf5ed3d1b7d7dda",
+    "D003": "0d5b270867d604f4",
+    "D004": "e6655a8fb8317bb3",
+    "D010": "1c044be3b06a93e0",
+    "D011": "5830bca1ae6df9ec",
+    "D012": "f661173c30eb1316",
+    "D013": "c8e7d4375a85d663",
+    "D014": "b783ff55222b5de2",
+    "D015": "38c550c136ac053f",
+    "D016": "14516a08a2565c0d",
+    "D017": "d61281cefb18c447",
+    "D018": "0a79c1d220ef4d4e",
+    "D019": "90561c87deb7d691",
+    "D020": "3b951db3c22b667f"
+  },
+  "python": "3.13.18",
+  "os": "Windows",
+  "packages": {
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "networkx": "3.7",
+    "shinagawa-rail": "0.1.0"
+  }
+}

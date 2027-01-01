@@ -1,0 +1,21 @@
+[project]
+name = "wh02"
+version = "0.1.0"
+description = "WH-02: 初回到達を許す物理的条件の比較(検算コード)"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "sympy>=1.13",
+    "matplotlib>=3.8",
+    "mpmath>=1.3",
+    "pytest>=8",
+    "pytest-xdist>=3.9.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["code"]

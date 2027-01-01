@@ -1,0 +1,17 @@
+code/derive.py -> 0
+code/local4d.py -> 0
+code/numeric.py 30 -> 0
+code/numeric.py 60 -> 0
+code/numeric.py 90 -> 0
+code/numeric.py misc -> 0
+code/numeric.py throat -> 0
+code/fig5.py -> 0
+-m pytest -q -n 4 -> 0
+bringing up nodes...
+bringing up nodes...
+
+.......                                                                  [100%]
+7 passed in 7.35s
+
+code/figures.py -> 0
+PDF 9 ページ、未解決 0、置換文字 0、Overfull 0

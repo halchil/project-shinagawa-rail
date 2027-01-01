@@ -1,0 +1,8 @@
+# 基準設定
+model: MVC-R1
+reference_country: JPN
+reference_year: 2014
+currency: "USD (2014年名目, WIOD為替)"
+self_sufficiency_threshold: 0.7   # M_s の経験的基準: 国内供給率がこの値以上の国のうち最小の産出額
+kanto_area_km2: 32424             # 関東地方1都6県の面積(比較用。モデルの制約には使わない)
+seed: 20261231

@@ -1,0 +1,281 @@
+\documentclass[a4paper,10pt]{ltjsarticle}
+\usepackage[haranoaji]{luatexja-preset}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,array,tabularx,geometry,caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\geometry{margin=23mm}
+\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small}
+\newtheorem{prop}{命題}
+\newtheorem{ex}{反例}
+\renewcommand{\proofname}{証明}
+\newcommand{\pd}{\partial}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\title{ワームホールの喉に物質源は必要か\\{\large beyond Horndeski 理論の静的な喉における作用の一次変分}}
+\author{プロジェクト・シナガワレイル　WH-03\thanks{作業稿。査読を受けていない。導出・計算・執筆は AI(Claude)が行い、人による検証は済んでいない。}}
+\date{2026年12月31日}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Bakopoulos、Charmousis、Kanti が2022年に発表した静的球対称ワームホールは、物質を加えない真空解とされる。本稿は、喉を含む領域で作用の一次変分が消えるかを、互いに独立な二つの方法で調べた。一つは対称性を課さない4次元作用の直接変分、もう一つは球対称の縮約作用から求めた接合条件である。
+計量は喉で滑らかだが、理論関数が $\sqrt{-X}$ に比例する非解析的な項をもち、スカラー場の勾配が零になる喉で角をつくる。その結果、場を鏡映対称に延長すると、一次変分に $-2P_N\,\delta N-2P_R\,\delta R$ が残る。係数は $P_N=4r_0(1-\lambda)(1+2\alpha\lambda/r_0^2)$ などの閉形式で与えられ、許される全パラメータで正である。両方法の値は相対差 {{ABrel}} 以下で一致した。必要な源は、負の面密度と正の接線圧力をもつ薄殻で、スカラー源と $\delta'$ 型の分布は要らない。
+スカラー場を奇関数として延長すると、喉の片側で場の方程式が破れる。平方根の符号を片側で変えると跳びは消えるが、単一の共変な理論ではなくなる。したがって、調べた三つの延長はどれも単一理論の真空弱解ではない。
+先行する WH-02 の命題4は、数値は正しいが証明に誤りがあった。変換後の作用と種の作用への代入は、喉に殻を残す全微分の分だけ異なる。この自由度を使うと命題の文面への反例が作れるため、成り立つ範囲に限った修正版を示す。
+\end{abstract}
+
+\renewcommand{\abstractname}{Abstract}
+\begin{abstract}
+The static, spherically symmetric wormhole published by Bakopoulos, Charmousis and Kanti in 2022 is presented as a vacuum solution. We test whether the first variation of the action vanishes on a region containing the throat, using two independent routes: direct variation of the four-dimensional action without imposing symmetry on the variation, and junction conditions derived from the reduced action.
+The metric is smooth at the throat, but the theory functions contain non-analytic terms proportional to $\sqrt{-X}$, which have a corner where the scalar gradient vanishes. For the mirror-symmetric extension the first variation retains $-2P_N\,\delta N-2P_R\,\delta R$, with $P_N=4r_0(1-\lambda)(1+2\alpha\lambda/r_0^2)$ and a similar closed form for $P_R$; both are positive for all allowed parameters. The two routes agree to a relative difference below {{ABrel}}. The required source is a thin shell with negative surface energy density and positive tangential pressure; no scalar source and no $\delta'$ distribution is needed.
+Extending the scalar as an odd function violates the bulk equations on one side. Flipping the sign of the square root on one side removes the jump, but the result is no longer a solution of a single covariant theory. None of the three extensions examined is a vacuum weak solution of a single theory.
+For Proposition 4 of our earlier note WH-02, the numbers are confirmed but the proof is flawed: the transformed action and the seed action evaluated on the inverse-mapped metric differ by a total derivative that leaves a shell at the throat. This freedom yields a counterexample to the proposition as worded, and we state a corrected version with a restricted scope.
+\end{abstract}
+
+\section{喉の外で方程式が成り立っても、喉で何が残り得るのか}
+ワームホールの解は、多くの場合、喉の外側の半分を求めてから、その写しを貼り合わせて作られる。場の方程式は、貼り合わせた面を除いた全ての点で確かめられる。では、貼り合わせた面そのものには何が残り得るだろうか。
+
+電磁気学の例では、平面の両側で電場が一様なら、どちらの側でも $\nabla\cdot\boldsymbol E=0$ である。それでも電場の向きが面で反転していれば、面には電荷がある。微分方程式を面の外で確かめるだけでは、この電荷は見つからない。一般相対論の薄殻も同じで、計量の一階微分の跳びが面上の物質を表す\cite{israel1966}。
+
+原論文\cite{bakopoulos2022}は、計量関数が喉で $C^2$ 級になめらかなので「追加の物質分布は要らない」と結論した。二階の理論で係数がなめらかなら、この推論は正しい。しかし修正重力では、曲率や場の微分に理論関数 $G_i(X)$ が掛かる。\textbf{計量も場もなめらかなのに、理論関数のほうが喉で角をもてば、運動量は跳ぶ。}本稿の対象ではこれが起きている。
+
+問いは三つある。
+\begin{description}\setlength{\itemsep}{0pt}
+\item[Q1] 原論文の具体解は、喉の両側を覆う単一の理論の真空弱解か。
+\item[Q2] WH-02 の命題4(写像で作った喉には局在源が要る)の証明は成立するか。
+\item[Q3] 局在源が必要なら、その成分と符号は何か。
+\end{description}
+「真空弱解」とは、単一の作用について、コンパクトな台をもつ滑らかな変分に対する一次変分が全て零になる配位をいう。扱うのは静的な喉の成立だけで、安定性、形成、同じ外部空間への接続、先着、物質輸送は扱わない。
+
+\section{先行研究と確認した範囲}
+\begin{table}[htb]\centering\small
+\caption{文献と確認範囲。詳細は \texttt{results/refs\_check.csv}。}\label{t:lit}
+\begin{tabularx}{\linewidth}{lLL}\toprule
+文献 & 本稿に関係する内容 & 確認した範囲 \\\midrule
+Bakopoulos ら\cite{bakopoulos2022} & 対象の解。喉に物質は不要と主張 & arXiv v2 の全文と v1 との差分。出版版 PDF は未確認\\
+Babichev ら\cite{babichev2022} & 写像の非可逆点 $r_*$ が外にあると、変分原理がうまく定義できないと指摘。$D(\phi,X)$ で $r_*$ を隠す。喉は座標特異性とする & arXiv 版の該当節と付録\\
+Padilla・Sivanesan\cite{padilla2012} & Horndeski 理論の境界項と接合条件 & arXiv 版の方法の節まで\\
+Bakopoulos ら\cite{bakopoulos2022b}、Mironov ら\cite{mironov2022} & 同種の喉の構成、安定性の条件 & 該当箇所のみ\\
+Avilés ら\cite{aviles2020} & スカラーテンソル理論の接合条件 & 書誌のみ\\\bottomrule
+\end{tabularx}\end{table}
+
+既に報告されていたのは、$r_*$ で変分原理が破綻することである\cite{babichev2022}。喉での運動量の跳びを論じた文献は、原論文を引用する文献(OpenAlex に登録された44件)の題名と要旨、および beyond Horndeski、DHOST、接合条件、薄殻を組み合わせた検索では見つからなかった。各文献の本文までは調べていないので、新規性は主張しない。原論文への訂正やコメントも、arXiv の版履歴と Crossref の記録では見つからなかった。
+
+文献\cite{padilla2012}の接合条件は二階の Horndeski 理論のもので、$F_4,F_5$ を含む理論にそのままは使えない。種の Horndeski 理論には使えるが、その値が変換後の理論の値と異なることを\ref{s:td}節で示す。
+
+\section{定義}
+\subsection{規約}
+符号は $(-,+,+,+)$、$X=-\frac12\pd_\mu\phi\,\pd^\mu\phi$、作用は $S=\frac1{2\kappa}\int\sqrt{-g}\,\mathcal L\,d^4x$ とする($\mathcal L$ の曲率項は $G_4R$)。計量を
+\begin{equation}
+ds^2=-N^2dt^2+A^2d\ell^2+R^2d\Omega^2
+\end{equation}
+と置き、変分が終わるまで $N,A,R,\varphi=\phi(\ell)$ を独立に保つ。縮約作用は $S=\frac{4\pi}{2\kappa}\int dt\,d\ell\,L$ で、以下の $P,Q$ の値には $4\pi/2\kappa$ を含めない。法線の向きは両側とも $+\pd_\ell$、跳びは $[P]=P(0^+)-P(0^-)$ とする。数値は特に断らない限り $M=1$、$\alpha=0.3M^2$、$\lambda=0.4$ で、原論文の許容条件 $\alpha\le M^2/\lambda^3(2-\lambda)^3={{amax}}M^2$ を満たす。このとき $r_0={{r0}}M$ である。
+
+\begin{table}[htb]\centering\small
+\caption{記法の対応。}\begin{tabular}{llll}\toprule
+量 & 本稿 & 原論文 & WH-02\\\midrule
+時間方向の計量 & $N^2$ & $h=H(l)$ & $N^2$\\
+動径方向の計量 & $A^{-2}$ & $F(l)$ & $A^{-2}$\\
+球の半径 & $R$ & $r=\sqrt{l^2+r_0^2}$ & $c$\\
+写像の因子の平方根 & $w=\sqrt{W^{-1}}$ & $\sqrt{W^{-1}}$ & $\sqrt{W^{-1}}$\\
+運動量 & $P_N,\ P_R$ & --- & $\pi_N,\ \pi_c$\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{種と写像}
+種は Horndeski 理論 $\bar G_2=8\alpha\bar X^2$、$\bar G_3=-8\alpha\bar X$、$\bar G_4=1+4\alpha\bar X$、$\bar G_5=-4\alpha\ln|\bar X|$ の解で、
+\begin{equation}
+h=1+\frac{r^2}{2\alpha}\Bigl(1-\sqrt{1+\tfrac{8\alpha M}{r^3}}\Bigr),\qquad \frac{d\phi}{dr}=\frac{\sqrt h-1}{r\sqrt h}
+\end{equation}
+である。写像 $g_{\mu\nu}=\bar g_{\mu\nu}-D(\bar X)\pd_\mu\phi\,\pd_\nu\phi$ で $g^{rr}=hW^{-1}$、$W^{-1}=1-b_1\sqrt{-2\bar X}$、$b_1=r_0/\lambda$ とする。喉は $W^{-1}(r_0)=0$ の点で、そこで $\sqrt h=1-\lambda$ となる。媒介変数 $\bar X=-y^2$ を使うと $w^2=1-\sqrt2b_1y$、$X=-y^2w^2$ で、変換後の関数は次のとおりである。
+\begin{gather}
+G_2=8\alpha y^4w,\quad G_4=(1-4\alpha y^2)w,\quad G_{3X}=\frac{16\alpha}{Jw},\quad G_{5X}=-\frac{8\alpha}{y^2Jw},\notag\\
+F_4=\frac{b_1(1-2\sqrt2b_1y)(1+4\alpha y^2)}{2^{3/2}y^3Jw^5},\quad
+F_5=-\frac{\sqrt2\,\alpha b_1(1-2\sqrt2b_1y)}{3\,y^{3}Jw^7},\quad J=3\sqrt2b_1y-2.\label{e:G}
+\end{gather}
+
+\subsection{$F_5$ の印刷式}
+原論文の付録 A の式(A.5)は、v1、v2 とも $F_5$ の分母を $y^5$ とする。本文の変換則(2.15)--(2.21)から導いた式と、縮退条件 $XG_{5X}F_4=3F_5(G_4-2XG_{4X})$(同(2.8))を解いた式は、どちらも印刷式の $y^2$ 倍、すなわち分母 $y^3$ になる。他の関数は印刷どおりだった。印刷式のままでは、喉の外の $\ell=0.5M$ でも $N$ の方程式の規格化残差が {{resprinted}} になり、解ではない。以下の結果は全て $y^3$ に直した理論についてのもので、\textbf{印刷式の検証結果ではない}。
+
+\subsection{喉での場と延長}\label{s:ext}
+$r=\sqrt{r_0^2+\ell^2}$ なので $d\varphi/d\ell=(\ell/r)\,d\phi/dr$ であり、喉で零になる。$X$ も零である。原論文は $\phi=\phi_1\ell+O(\ell^3)$、$\phi_1=\lambda/r_0(\lambda-1)$ と記すが、この $\phi_1$ は $d\phi/dr|_{r_0}$ に等しく({{phi1}}$/M$)、$d\varphi/d\ell$ ではない。$\phi_1\ne0$ なら $X(0)=-F(0)\phi_1^2/2\ne0$ となり、式(\ref{e:G})の $X=0$ と矛盾する。正しい展開は $\varphi=\phi_1\ell^2/2r_0+\cdots$ である。
+
+原論文は $\phi$ が $\ell$ の奇関数だとも述べている。計量の対称性だけでは $\phi$ の偶奇は決まらないので、三つの延長を分けて調べる(図\ref{f:th})。
+\begin{description}\setlength{\itemsep}{0pt}
+\item[E1(偶)] $\varphi(-\ell)=\varphi(\ell)$、両側で $w>0$。計量も場も喉で解析的になる。
+\item[E2(奇)] $\varphi(-\ell)=-\varphi(\ell)$、両側で $w>0$。原論文の記述に最も近い。
+\item[E3(符号反転)] $\varphi$ は偶で、左側だけ $w<0$ とする。
+\end{description}
+\begin{figure}[htb]\centering\includegraphics[width=.95\linewidth]{figures/fig1_throat.pdf}
+\caption{(a) 喉の両側の球の半径と、法線の向き。(b) スカラー場の勾配。どちらの延長でも喉で零になる。破線は原論文に印刷された展開係数。計算値。}\label{f:th}\end{figure}
+
+\section{理論関数の枝と非可逆点}
+$dX/dy=yJ$ なので、$W^{-1}=1/3$ となる $r_*={{rs}}M$ で $X$ は極小になる(図\ref{f:br})。$r_*$ は常に喉の外にある。無限遠から $r_*$ までと、$r_*$ から喉までは、同じ $X$ に異なる $G_i$ が対応する。したがって\textbf{喉の片側だけを見ても、一価関数 $G_i(X)$ をもつ理論の解ではない。}さらに $X<X_{\min}$ では実の $y$ がなく、$r_*$ で $X$ を下げる変分に対して作用が定義できない。$\pd L/\pd\varphi''$ は $1/(r-r_*)$ で発散する($r/r_*-1=\pm10^{-4}$ で ${{rspole}}$)。解の上では場の方程式の残差は $r_*$ の左右で零だが、この点をまたぐ変分問題は別に定義し直す必要がある。これは Babichev ら\cite{babichev2022}の指摘と同じ結論である。
+
+以下では変分の台を $|\ell|<\ell_*={{ls}}M$ に限り、喉側の枝だけを使う。\textbf{喉の問題は $r_*$ の問題とは独立に残る。}
+
+\begin{figure}[htb]\centering\includegraphics[width=.95\linewidth]{figures/fig2_branches.pdf}
+\caption{非可逆点 $r_*$ での折り返しと、理論関数の二つの枝。計算値。}\label{f:br}\end{figure}
+
+\section{二つの経路}
+\subsection{経路 A:4次元作用の直接変分}
+喉側の枝では $X\to0$ で $w=\sqrt{-X}/y$ なので、$G_4\propto\sqrt{-X}=|\varphi'|/\sqrt2A$ となる。角の原因はこの絶対値である。それでも作用密度は背景の上で有界で、一次変分の被積分関数も局所可積分になる。よって一次変分は、特異点の処方を決めなくても積分として定まる。
+
+計算では、各点の $g_{\mu\nu}$ と $\phi$ の一階・二階微分の配列から Christoffel 記号、Riemann テンソル、完全反対称テンソルの縮約を成分で求め、$\sqrt{-g}\mathcal L$ を評価した。変分 $\delta g_{\mu\nu}(t,\ell,\theta,\phi)$ の10成分と $\delta\phi$ には、時間にも角度にも依存する非対称な試験関数を使った。縮約作用、部分積分、境界項の式は使っていない。
+
+背景は静的球対称なので、一次変分は $\delta g_{\mu\nu}$ の時間積分と回転群の平均だけに依存する。残るのは $\delta N,\delta A,\delta R,\delta\varphi$ に対応する成分で、$\delta g_{t\ell}$ は時間反転で落ちる。したがって経路 B との比較は、一般のコンパクト台の変分を尽くす。
+
+\subsection{経路 B:縮約作用の接合条件}
+共変作用から $L(N,N',N'',A,A',R,R',R'',\varphi',\varphi'')$ を組み、各変数について
+\begin{equation}
+P_q=\frac{\pd L}{\pd q'}-\frac{d}{d\ell}\frac{\pd L}{\pd q''},\qquad Q_q=\frac{\pd L}{\pd q''}
+\end{equation}
+を求める。喉の両側を $\pm\epsilon$ で切ると、両側で方程式が成り立つとき
+\begin{equation}
+\delta S\propto-\sum_q\bigl([P_q]\,\delta q(0)+[Q_q]\,\delta q'(0)\bigr)+(\text{中心部})\label{e:jump}
+\end{equation}
+となる。被積分関数が有界なので、中心部の寄与は $O(\epsilon)$ で消える。$[P_q]$ が $\delta(\ell)$、$[Q_q]$ が $\delta'(\ell)$ の係数である。
+
+経路 A と B が共有するのは、式(\ref{e:G})と背景の式だけである。
+
+\section{結果}
+\subsection{喉の外}
+E1 の残差は両側とも、40、80、120桁と精度を上げるにつれて減り、120桁では調べた全ての点と方程式で規格化残差が {{res120}} 以下になった(喉から $10^{-6}M$ の点と $r_*$ の左右 $10^{-3}$ の点を含む)。40桁では喉から $10^{-6}M$ の点で桁落ちにより判定できない。$G_4$ または $F_5$ を相対 $10^{-6}$ だけ変えると、残差は $\ell=0.5M$ で {{resG4}}、{{resF5}} になり、この程度の誤りは検出できる。
+
+E2 では左側の方程式が破れる。$\ell=-0.5M$ で $N$ の方程式の残差は {{resodd}}(規格化 {{resoddrel}})で、桁数を変えても変わらない。理論が $\phi\to-\phi$ で不変でないためである。左側で $w$ の符号も変えると全ての関数の符号が一斉に変わるだけなので、残差の大きさは同じである。$\alpha\to0$ では $G_3,G_5,F_5$ が消え、この障害はなくなる。
+
+\subsection{喉の運動量}
+$w\to0$ の極限を記号計算で取ると、
+\begin{align}
+P_N(0^+)&=4r_0(1-\lambda)\Bigl(1+\frac{2\alpha\lambda}{r_0^2}\Bigr),\label{e:PN}\\
+P_R(0^+)&=2\Bigl[(2-2\lambda+\lambda^2)-\frac{\alpha\lambda^3(4-3\lambda)}{r_0^2}\Bigr],\label{e:PR}\\
+P_\varphi&=0,\qquad P_A,\,Q_N,\,Q_R,\,Q_\varphi\to0,\qquad Q_A=0\label{e:P0}
+\end{align}
+を得る。基準値では $P_N={{PN}}M$、$P_R={{PR}}$ である。E1 では反転 $\ell\to-\ell$ で $L$ が不変なので $P_q$ は奇関数で、跳びは片側値の2倍になる。
+
+\begin{prop}\label{p:pos}
+$0<\lambda<1$、$0\le\alpha\le M^2/\lambda^3(2-\lambda)^3$ なら、$P_N(0^+)>0$ かつ $P_R(0^+)>0$ である。
+\end{prop}
+\begin{proof}
+$P_N$ は各因子が正である。$P_R$ については、$r_0\ge M/\lambda(2-\lambda)$ と $\alpha$ の上限から $\alpha/r_0^2\le1/\lambda(2-\lambda)$ なので、$P_R/2\ge(2-2\lambda+\lambda^2)-\lambda^2(4-3\lambda)/(2-\lambda)=2(1-\lambda)^2(\lambda+2)/(2-\lambda)>0$。
+\end{proof}
+
+\subsection{独立な検算}
+\begin{table}[htb]\centering\small
+\caption{経路 A(4次元の直接積分)と、経路 B の閉形式から作った予測。試験関数は乱数で決めた非対称なもの。}\label{t:AB}
+\begin{tabular}{lrrr}\toprule 変分した成分 & 経路 A & 経路 B の予測 & 差\\\midrule
+{{tableAB}}
+\bottomrule\end{tabular}\end{table}
+
+表\ref{t:AB}のとおり、二つの経路は一致した。喉を含まない台では経路 A の値は {{Aoff}} で、零と区別できない。同じ台で $F_5$ を印刷式にすると {{Aoffprinted}} になる。$|\ell|<\epsilon$ を除いて積分したときの差は $\epsilon^2$ に比例して消える(図\ref{f:weak}(b))。試験関数の台の幅を $1$、$0.5$、$0.25$ と変えても値は変わらなかった。
+
+理論関数だけをなめらかにする正則化も試した。I では $w\to\sqrt{w^2+\varepsilon^2}$、II では $w\to(w^4+\varepsilon^4)^{1/4}$ とし、背景は固定する。喉で値1、微分0の偶関数を使うと、$\delta N$ の一次変分は $\varepsilon=10^{-5}$ で {{wI}}$M$ と {{wII}}$M$、$\delta R$ では {{wRI}} と {{wRII}} になり、$-2P_N={{m2PN}}M$、$-2P_R={{m2PR}}$ に収束する。値0、微分1の奇関数では零になる。$\delta\varphi$ と $\delta A$ では $\varepsilon\to0$ で零に向かう。
+
+対照として、一般相対論の Schwarzschild 解を二つ貼った薄殻を同じ道具で計算し、Israel の接合条件から得る面密度と圧力を $a=3M,10M$ で再現した。平坦な計量では零になる。
+
+\begin{figure}[htb]\centering\includegraphics[width=.95\linewidth]{figures/fig3_weak.pdf}
+\caption{弱形式の収束。(a) 正則化 I、II は $-2P_N$ に収束し、III は別の値に収束する。(b) 経路 A で喉の近くを除いたときの差。計算値。}\label{f:weak}\end{figure}
+
+\subsection{作用の微分可能性}
+$N$ 方向の結果は特に強い。$L$ は $N$ とその微分について一次なので、$S[N+\eta]-S[N]$ は有限の大きさの $\eta$ でも $-2P_N\eta(0)$ に厳密に等しい。一方 $\pd^2L/\pd R'^2\simeq{{logRR}}/|\ell|$ なので、$\delta R'(0)\ne0$ の変分では二次の項が対数発散する。一次の係数は有限だが、有限の摂動では作用が発散する。この喉のまわりの線形摂動論は、そのままでは定義できない可能性がある。安定性の議論には、許される摂動の空間を先に決めることが要る。
+
+\subsection{必要な源}
+$g$ に最小結合する物質の殻 $T^\mu{}_\nu=\operatorname{diag}(-\sigma,0,p,p)\,\delta(\ell)/A$ を加えて全体の一次変分を零にすると、
+\begin{equation}
+\kappa\sigma=-\frac{P_N}{r_0^2}<0,\qquad \kappa p=\frac{P_R}{2(1-\lambda)r_0}>0
+\end{equation}
+が必要になる。基準値では $\kappa\sigma={{sig}}/M$、$\kappa p={{p}}/M$ である。$\alpha\to0$ では、同じ $r_0$ で二つの Schwarzschild 外部を貼った殻の値に一致する。殻には動径方向の圧力がないので、動径方向のヌルエネルギー条件は常に破れる。接線方向の $\sigma+p$ の符号は決まらない(表\ref{t:scan})。スカラー源 $P_\varphi$、動径圧力 $P_A$、$\delta'$ 型の分布 $Q_q$ はいずれも零である。
+
+\begin{table}[htb]\centering\small
+\caption{パラメータを変えた計算。$P_N,P_R$ の数値と閉形式の差は最大 {{scanmax}}。}\label{t:scan}
+\begin{tabular}{rrrrrrrr}\toprule $\alpha/M^2$ & $\lambda$ & $r_0/M$ & $r_*/r_0$ & $P_N/M$ & $P_R$ & $M\kappa\sigma$ & $M\kappa p$\\\midrule
+{{tablescan}}
+\bottomrule\end{tabular}\end{table}
+
+\subsection{符号を反転する延長}
+E3 では全ての理論関数が左側で符号を変え、$P_N$、$P_R$ は両側で同じ値になる。跳びも源もない。しかし、これは単一の共変理論の解ではない。
+\begin{prop}
+$\mathcal L$ が $g,\phi$ とその微分から作られるスカラーで、点に陽に依存しないとする。鏡映 $\ell\to-\ell$ で不変な配位では、$\sqrt{-g}\,\mathcal L$ は $\ell$ の偶関数である。
+\end{prop}
+これは微分同相不変性から直ちに従う。E3 の作用密度は奇関数なので、$\mathcal L$ が $\phi$ に依存することを許しても、単一の $\mathcal L$ からは得られない。E3 は、左右で全体の符号が逆の二つの作用を貼り合わせたものである。このとき重力とスカラーの二次作用も左右で逆符号になる。縮退していない運動項が一方で正なら他方では負なので、両側を同時に健全にはできない。ただし、どちらの側にゴーストがあるかは、$G_4$ の符号だけでは決まらない。二次作用は計算していない。
+
+\section{WH-02 の命題4}\label{s:td}
+\subsection{証明の最初の誤り}
+WH-02 の証明は「写した理論の作用は、種の作用に $\bar A=Aw$ を代入したもの」という文から始まる。これは場の方程式の段階では正しい。場の方程式を満たさない任意の $N,A,R,\varphi$ で比べても、$E_N$ と $E_R$ は二つの作用で {{offdiff}} の差で一致した。どちらの作用も $N$ について一次同次なので、差は全微分に限られる。ところが、この全微分は喉で消えない。一階微分だけの形に直して比べると、
+\begin{equation}
+L_{\text{変換後}}-L_{\text{種}}[\bar A]=\frac{d}{d\ell}\Bigl[\sgn(\ell)\,\bigl(c_0NR^2+2c_1N\bigr)\Bigr],\qquad c_0=-\frac{8\alpha}{3b_1^3},\quad c_1=\frac{4\alpha}{b_1}
+\label{e:td}
+\end{equation}
+となる。共変な形では、$n^\mu=-\pd^\mu\phi/\sqrt{-2X}$(喉から外へ向く単位法線)、${}^{(3)}\!R$ を $\phi$ 一定面の曲率として
+\begin{equation}
+\nabla_\mu\bigl[n^\mu(c_0+c_1{}^{(3)}\!R)\bigr]\label{e:cov}
+\end{equation}
+である。$\pd\phi\ne0$ の領域では場の方程式に寄与しないが、$\pd\phi=0$ の喉では $n^\mu$ が向きを変えるので、面 $\ell=0$ に宇宙項と曲率項をもつ殻が残る。
+
+差が生じる理由は、二つの作用が $\varphi'\to0$ の近くで別の関数だからである。種の作用を使う正則化(III:$\bar A=A\sqrt{w^2+\varepsilon^2}$)では、喉の層の中で $\bar X$ が $-1/2b_1^2$ から $0$ まで動き、変換後の理論が使わない領域を通る。$\bar X=0$ で境界項を零にそろえるこの構成は、文献\cite{padilla2012}の境界項の規約に対応する。その結果 III の一次変分は {{wIII}}$M$ に収束し、変換後の作用の ${{m2PN}}M$ と異なる。式(\ref{e:td})から予想される値は {{m2PNseed}}$M$ である。種の作用に二階微分を残したまま点ごとに代入すると被積分関数が可積分でなくなり、$P_N$ も $\bar G_5$ に加えた定数に依存するので、値は決まらない。
+
+WH-02 の数値 $\pi_N=7.54M$ と一次変分 $-15.08M$ は、変換後の作用から計算されており、本稿の独立計算と一致する(差は {{cmpN}} と {{cmpW}})。\textbf{誤っているのは証明の論拠で、数値ではない。}証明の文面どおりに種の運動量を使うと {{PNseed}}$M$ となり、{{seedpct}}\% ずれる。
+
+\subsection{文面への反例}
+\begin{ex}
+変換後の作用に、式(\ref{e:cov})の形の項を係数 $c_0={{cc0}}$、$c_1={{cc1}}$($M=1$)で加える。種の解、写像、喉の外の場の方程式、鏡映対称な延長、$w>0$ は全て元と同じで、種の運動量も零でない。しかし喉では $P_N+c_0r_0^2+2c_1=0$、$P_R+2c_0(1-\lambda)r_0=0$ となり、源なしに一次変分が消える。
+\end{ex}
+\noindent 命題4の「写した理論」を場の方程式だけで指定すると、この作用も対象に入り、結論は成り立たない。喉の外の方程式だけでは、喉の源の有無は決まらない。
+
+この反例は原論文の解を救うものではない。式(\ref{e:G})の関数を指定すれば作用は決まり、付加項は含まれない。また係数は一つの質量に合わせた値で、同じ理論で質量を変えると、すぐに源が必要になる(図\ref{f:surf})。付加項は、$\phi$ の勾配が消える面に張力を置くことに等しく、薄殻を物質側から作用側へ移したものとも読める。
+
+\begin{figure}[htb]\centering\includegraphics[width=.95\linewidth]{figures/fig4_surface_term.pdf}
+\caption{同じ理論で質量だけを変えたときの喉の運動量。付加項を加えた作用では、一つの質量でだけ両成分が消える。計算値。}\label{f:surf}\end{figure}
+
+\subsection{修正版}
+\begin{prop}[命題4の修正版]\label{p:new}
+作用 $S[g,\phi]$ を、変換後の理論関数(付加的な全微分を含む)まで指定する。静的球対称の配位について、(i) $0<|\ell|<\ell_1$ で場の方程式が成り立ち、(ii) $\pd L/\pd q$、$\pd L/\pd q'$、$\pd L/\pd q''$ が喉の近くで有界、(iii) 配位が鏡映で不変(計量も $\phi$ も偶)であるとする。このとき一次変分は $-2\sum_qP_q(0^+)\delta q(0)$ に比例し、局在源なしの弱解であるための必要十分条件は、$q=N,A,R,\varphi$ の全てで $P_q(0^+)=0$ となることである。ここで $P_q$ は\textbf{変換後の作用}の運動量であり、種の運動量ではない。
+\end{prop}
+\begin{proof}
+(ii) から中心部の寄与は消え、式(\ref{e:jump})が成り立つ。(iii) と微分同相不変性から $L$ は偶関数で、$P_q$ は奇、$Q_q$ は偶である。よって $[P_q]=2P_q(0^+)$、$[Q_q]=0$ となる。$\delta q(0)$ は互いに独立に選べる。
+\end{proof}
+\noindent 式(\ref{e:G})の理論の E1 は (i)--(iii) を満たし、命題\ref{p:pos}から源が必要になる。
+
+仮定を外したときに何が起きるかを表\ref{t:hyp}にまとめる。$P_N=0$ だけでは真空解に足りず、$P_R$ も要る点は WH-02 で抜けていた。
+\begin{table}[htb]\centering\small
+\caption{仮定を外したときの結果。}\label{t:hyp}
+\begin{tabularx}{\linewidth}{lLL}\toprule 外す仮定 & 結果 & 元の証明への影響\\\midrule
+作用の指定 & 反例1。源が消せる & 結論が破れる\\
+$w>0$ & E3。跳びは消えるが単一の理論でない & 結論が破れる(WH-02 も明記)\\
+$\phi$ が偶 & E2。左側で場の方程式が破れる & 源の議論の前に解でない。証明の「作用密度は不変」も使えない\\
+$\pi_N\ne0$ & $P_R$ が残れば源が要る & $\pi_N=0$ は源なしの十分条件ではない\\\bottomrule
+\end{tabularx}\end{table}
+
+\subsection{非可逆点を隠した解}
+Babichev ら\cite{babichev2022}の解では $r_*$ が喉の内側に隠れ、上の枝の問題は起きない。正則化 III を使うと、$a=0.5$、$M=3\sqrt{|\alpha|}$ で $\delta N$、$\delta R$ の一次変分は {{etN}}、{{etR}}($\sqrt{|\alpha|}=1$)となり、零にならない。ただし、これは種の作用への代入という処方の値である。同文献の付録にある変換後の作用との間に式(\ref{e:cov})に相当する差があるかは調べていない。\textbf{この解に源が必要かどうかは未確定とする。}
+
+\section{判定}
+\begin{table}[htb]\centering\small
+\caption{延長ごとの判定($F_5$ は $y^3$ の理論)。}\label{t:q1}
+\begin{tabularx}{\linewidth}{lLLL}\toprule 延長 & 単一の理論か & 喉の外の方程式 & 喉の一次変分\\\midrule
+E1 偶、$w>0$ & 喉の近くでは単一。$r_*$ を含むと一価でない & 成立 & 有限かつ非零。源が必要\\
+E2 奇、$w>0$ & 同上 & 左側で不成立($\alpha\ne0$) & 評価するまでもなく解でない\\
+E3 偶、左で $w<0$ & 単一の理論でない & 各側の作用については成立 & 跳びなし\\\bottomrule
+\end{tabularx}\end{table}
+
+\noindent\textbf{Q1}　否。調べた三つの延長は、いずれも単一理論の真空弱解ではない。原論文は $\phi$ を奇関数と記すが、その場合は喉の片側で場の方程式が成り立たない。\\
+\textbf{Q2}　証明は成立しない。最初の文が喉では正しくなく、文面への反例もある。原論文の具体解に対する結論と数値は、独立計算で確認された。適用範囲を限った命題\ref{p:new}に置き換える。\\
+\textbf{Q3}　負の面密度と正の接線圧力をもつ薄殻。スカラー源、動径圧力、$\delta'$ は不要である。
+
+\section{限界と次の計算}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item 出版版 PDF は確認していない。$F_5$ の表記が出版版で直されている可能性がある。
+\item E2 の残差は、一組のパラメータの数値で示した。$\alpha\ne0$ の全範囲で破れることは証明していない。
+\item 場の方程式を課さない比較は、二つの点と一組の場で行った。式(\ref{e:td})は一階形の導出と、喉での三つの値($P_N$、$P_R$、III の極限)で確認した。
+\item 二次作用、安定性、ゴーストの有無は計算していない。
+\item 物質が $g$ 以外の計量に結合する場合、源の読み方は変わる。
+\item 経路 A と B は理論関数と背景の式を共有する。両方に共通する入力の誤りは、喉の外の残差で検査した。
+\end{itemize}
+判定を最も進める次の計算は、Babichev らの付録にある変換後の作用を使い、$r_*$ を隠した喉で $P_N$ と $P_R$ を求めることである。両方が零なら、$r_*$ にも喉にも障害のない真空の喉の最初の候補になる。どちらかが零でなければ、写像で作る喉のうち最も条件のよい例も源を必要とする。
+
+\section{再現方法}
+\texttt{WH03/} で \texttt{uv sync} の後、\texttt{uv run python -X utf8 code/build\_paper.py --all} を実行すると、計算、図、検査、本文への数値の差し込み、PDF の作成までを行う。独立計算の結果は、WH-02 のコードと結果を開く前に固定し、そのハッシュを \texttt{results/independent\_frozen.json} に残した。ただし、指示書に書かれた二つの数値と、WH-02 本文の7.4節と付録は、固定の前に読んでいる。
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}
