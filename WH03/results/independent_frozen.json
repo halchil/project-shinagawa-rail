@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-31T22:39:36 python 3.13.18",
+ "note": "WH-02 の code/results を開く前に固定した独立計算",
+ "sha256": {
+  "derive": "02f4c59eeb153ddb03e3a9dfe1af1648adfa8d204cafd5aacf9982d0c9fba38b",
+  "residual40": "30cc683278ee185db70907bfeb5de60190dcb4255405cc2a62456c5996e8ba05",
+  "residual80": "afd1e9bd77d3df458624adee3d2db2dbbb43c26a30d00e2badb05fb70e87cdee",
+  "residual120": "7df937576157508bc62a9cbec38b66750af50c95306cc28ef781b5dec6b7ab04",
+  "momenta": "0cca048060f4815144eabf9c34be530b032eb27d636dae6f4ae1a07944ed8a53",
+  "offshell": "f84bfe56bee4076d4e5e88e1219e4fc017f67213036f06ae32038e3db632168b",
+  "counter": "69e73fc6a51d41738dbbed6e979709457f462003ae07295267fb01449e3d0085",
+  "eternal": "dee660aafe9fdad5b065df7f43be82909506b118b14218ee771284068f16d33a",
+  "control": "0fdaf0f27ff85b3996edec37b524c08b1ce7bac9973354d230241873e6f64494",
+  "pathA_comps": "5232a5a65668152a6cbebfb6f67803bb24e32bfdec7201f5ab46b7227d3a3cdb",
+  "pathA_seeds": "35ba9fc9dc1a0ed5d627df24d836f7473eca27fd0fd3d2f36d0ef94127e0ea50",
+  "pathA_conv": "15959299e964348a5dd84cea8b7c1a5557faee114c75e8fa3e7cdd84860ce30a",
+  "pathA_control": "0d86c32301444c12df2503e303c59887e946526d2b20b959e4741a3f444a53f8",
+  "regular_I": "f2e1b289cd6fd618a86d9c3b3bd23ee2692bf490799fd0893e5874b0d498d3b6",
+  "regular_II": "267e32c016ed15d461806eb93accb0bc9fd997275b5662d38c28021a971361a3",
+  "regular_III": "f63bf75e25aed92dcf8277002cfc317041adbb9230ba8e00e00dd7334fa15a58"
+ }
+}

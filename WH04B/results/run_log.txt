@@ -1,0 +1,33 @@
+code/quad.py -> 0
+code/lowfreq.py .3_.4_1_0.1 -> 0
+code/lowfreq.py .3_.4_3_0.1 -> 0
+code/lowfreq.py .3_.4_10_0.1 -> 0
+code/lowfreq.py .05_.2_3_0.1 -> 0
+code/lowfreq.py ellis -> 0
+code/checks.py throat -> 0
+code/checks.py background -> 0
+code/checks.py candC -> 0
+code/checks.py candD 0 -> 0
+code/checks.py candD 1 -> 0
+code/checks.py candD 2 -> 0
+code/checks.py candD 3 -> 0
+code/checks.py candD 4 -> 0
+code/checks.py candD 5 -> 0
+code/checks.py tensor -> 0
+code/checks.py wh03b -> 0
+code/checks.py fold -> 0
+code/checks.py param -> 0
+code/checks.py variation -> 0
+code/checks.py covariant -> 0
+code/checks.py literature -> 0
+code/checks.py geometry -> 0
+code/figures.py -> 0
+-m pytest -q -n 3 -> 0
+bringing up nodes...
+bringing up nodes...
+
+................                                                         [100%]
+16 passed in 5.19s
+
+PDF 12 ページ、未解決 0、置換文字 0、Overfull 0
+PDF 12 ページ、未解決 0、置換文字 0、Overfull 0

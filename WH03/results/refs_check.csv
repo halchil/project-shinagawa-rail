@@ -1,0 +1,8 @@
+﻿key,DOI,題名照合,Crossref 題名,掲載,巻,年,確認した範囲,使った箇所,未確認
+bakopoulos2022,10.1088/1475-7516/2022/05/022,一致,Traversable wormholes in beyond Horndeski theories,Journal of Cosmology and Astroparticle Physics,2022,2022,"arXiv v1, v2 の TeX ソース。v2 は全文、v1 は主要式と付録Aの差分","式(2.8), (2.13)-(2.21), 第3-4節, 付録A,B",出版版 PDF は未確認
+babichev2022,10.1103/PhysRevD.106.064039,一致,"Conformally coupled theories and their deformed compact objects: From black holes, radiating spacetimes to eternal wormholes",Physical Review D,106,2022,arXiv 版 TeX ソースのうち第III節(ディスフォーマル変換と喉)、結論、付録B,p.10-11 の条件3と脚注、p.18-19 の付録B,他の節は一部だけ。出版版 PDF は未確認
+padilla2012,10.1007/JHEP08(2012)122,一致,Boundary terms and junction conditions for generalized scalar-tensor theories,Journal of High Energy Physics,2012,2012,arXiv 版 TeX ソースの要旨、序論、第II節(方法)、Outlook,作用、境界項 B の規約、接合条件の一般形,第III節の結果の式は追っていない
+bakopoulos2022b,10.1007/JHEP08(2022)055,一致,Compact objects of spherical symmetry in beyond Horndeski theories,Journal of High Energy Physics,2022,2022,"arXiv 版 PDF を語句検索(throat, matter)",喉の節,通読していない
+mironov2022,10.1103/PhysRevD.107.104061,一致,In hot pursuit of a stable wormhole in beyond Horndeski theory,Physical Review D,107,2023,"arXiv 版 PDF を語句検索(throat, F4)",作用の定義と喉の記述,通読していない
+aviles2020,10.1088/1361-6382/ab728a,一致,Junction conditions in scalar–tensor theories,Classical and Quantum Gravity,37,2020,書誌と検索抜粋のみ,,本文未読
+israel1966,10.1007/BF02710419,一致,Singular hypersurfaces and thin shells in general relativity,Il Nuovo Cimento B Series 10,44,1966,書誌のみ,,本文未読。薄殻の値は一般相対論の対照計算で再導出した

@@ -1,0 +1,5952 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="547.2pt" height="230.4pt" viewBox="0 0 547.2 230.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 230.4 
+L 547.2 230.4 
+L 547.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.50024 190.89928 
+L 184.120924 190.89928 
+L 184.120924 17.799068 
+L 33.50024 17.799068 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pf69159ed33)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAANEAAADwCAYAAACeyoF8AAAD9UlEQVR4nO3cW24bVBSG0eNLIIL5j4DhMIWWywMgVErahtRJfENhCp/2g8VaA/hlWfly/LQ3P/x4uK4hv38+T02v93+dxrZ/+nhZk35+98vY9uNv78e2L89f5rbPL2Pb6zz3t/JmO7oO/wMigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigmj/5+PcydyPT3Pbn57Hrh+vD58Oa9L5ZW7/ej7Oba+573yzNmPb1+1uTfISQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQbT/9eG0pnw+zF3M/Ptpbvv4PHsB9fXxYd2ize5ubPs6trzW5jJ3ifeNlwgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUG0f/fhvKYcjnPHYb8c5k7DHr8+rUnXy9x3vtkM/l8c3d7Nbe9m3wovEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigmj/x8PLmnI+Hee2X+Y+98vjw7pV22/u58av345NX86ndau8RBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBDtX5/+Wbd4AfV4+Dq2fTnPfe4327u5S6KTJq+U7ra7dau8RBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCKL98fmwppxfn8e2T89zZ4S3u7s1abOfOyN8uZzHtjebuf+51+tl3SovEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigmh/epk7I3wdPGm7v//+Jj/3fzabuenzaWx78lvZXK+D65PbXiLI/JyDSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCaH93/92ast3vx7bXmjvFezkd16Tr5TK2fZk8gTx4/njU7BVhLxFUfs5BJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIVvMv6LOVSksxXKoAAAAASUVORK5CYII=" id="imagea4e8d4059c" transform="scale(1 -1) translate(0 -172.8)" x="33.84" y="-18" width="150.48" height="172.8"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <!-- 0.03 -->
+      <g style="fill: #666666" transform="translate(34.868056 200.55846) scale(0.07 -0.07)">
+       <defs>
+        <path id="BIZ-UDGothic-12" d="M 1606 5131 
+Q 2869 5131 2869 2422 
+Q 2869 -281 1600 -281 
+Q 341 -281 341 2422 
+Q 341 5131 1606 5131 
+z
+M 1597 4656 
+Q 897 4656 897 2406 
+Q 897 206 1603 206 
+Q 2313 206 2313 2419 
+Q 2313 4656 1597 4656 
+z
+" transform="scale(0.015625)"/>
+        <path id="BIZ-UDGothic-10" d="M 447 738 
+L 1344 738 
+L 1344 -159 
+L 447 -159 
+L 447 738 
+z
+" transform="scale(0.015625)"/>
+        <path id="BIZ-UDGothic-15" d="M 953 2803 
+L 1325 2803 
+Q 1763 2803 2013 3100 
+Q 2216 3347 2216 3809 
+Q 2216 4141 2053 4363 
+Q 1844 4650 1475 4650 
+Q 969 4650 641 4084 
+L 334 4447 
+Q 522 4750 831 4928 
+Q 1159 5119 1509 5119 
+Q 1997 5119 2341 4822 
+Q 2766 4456 2766 3819 
+Q 2766 3272 2491 2966 
+Q 2219 2669 1850 2597 
+L 1850 2572 
+Q 2856 2350 2856 1234 
+Q 2856 653 2550 250 
+Q 2163 -263 1466 -263 
+Q 734 -263 244 459 
+L 563 825 
+Q 922 231 1459 231 
+Q 1847 231 2116 578 
+Q 2306 825 2306 1259 
+Q 2306 1819 2025 2084 
+Q 1756 2344 1313 2344 
+L 953 2344 
+L 953 2803 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <!-- 0.053 -->
+      <g style="fill: #666666" transform="translate(49.853687 200.55846) scale(0.07 -0.07)">
+       <defs>
+        <path id="BIZ-UDGothic-17" d="M 609 5025 
+L 2619 5025 
+L 2619 4538 
+L 1081 4538 
+L 981 2753 
+L 1006 2753 
+Q 1244 3103 1684 3103 
+Q 2197 3103 2516 2613 
+Q 2797 2178 2797 1463 
+Q 2797 831 2559 394 
+Q 2206 -256 1509 -256 
+Q 831 -256 359 325 
+L 659 697 
+Q 1028 238 1513 238 
+Q 1803 238 2003 500 
+Q 2259 847 2259 1478 
+Q 2259 1991 2100 2306 
+Q 1916 2675 1578 2675 
+Q 1356 2675 1163 2481 
+Q 1013 2331 928 2094 
+L 469 2181 
+L 609 5025 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(200 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <!-- 0.095 -->
+      <g style="fill: #666666" transform="translate(66.589319 200.55846) scale(0.07 -0.07)">
+       <defs>
+        <path id="BIZ-UDGothic-1b" d="M 2225 2234 
+Q 2128 2009 1978 1881 
+Q 1722 1656 1384 1656 
+Q 925 1656 619 2091 
+Q 306 2531 306 3303 
+Q 306 4147 647 4647 
+Q 972 5125 1506 5125 
+Q 2125 5125 2456 4484 
+Q 2763 3891 2763 2706 
+Q 2763 1206 2231 525 
+Q 1756 -84 819 -347 
+L 569 84 
+Q 1425 309 1800 794 
+Q 2206 1316 2253 2234 
+L 2225 2234 
+z
+M 1506 4650 
+Q 1294 4650 1131 4475 
+Q 844 4169 844 3347 
+Q 844 2825 997 2475 
+Q 1166 2097 1475 2097 
+Q 1747 2097 1934 2378 
+Q 1997 2472 2066 2656 
+Q 2181 2972 2181 3284 
+Q 2181 3788 2016 4234 
+Q 1931 4456 1753 4572 
+Q 1638 4650 1506 4650 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(200 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <!-- 0.17 -->
+      <g style="fill: #666666" transform="translate(85.07495 200.55846) scale(0.07 -0.07)">
+       <defs>
+        <path id="BIZ-UDGothic-13" d="M 1447 -159 
+L 1447 4441 
+Q 1159 4263 634 4072 
+L 531 4506 
+Q 1122 4709 1575 5056 
+L 1972 5056 
+L 1972 -159 
+L 1447 -159 
+z
+" transform="scale(0.015625)"/>
+        <path id="BIZ-UDGothic-19" d="M 409 5025 
+L 2919 5025 
+L 2919 4591 
+Q 2234 2603 1806 -159 
+L 1269 -159 
+Q 1494 1484 2350 4519 
+L 916 4519 
+L 916 3372 
+L 409 3372 
+L 409 5025 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-13" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <!-- 0.3 -->
+      <g style="fill: #666666" transform="translate(103.560582 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <!-- 0.53 -->
+      <g style="fill: #666666" transform="translate(118.546213 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <!-- 0.95 -->
+      <g style="fill: #666666" transform="translate(135.281845 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <!-- 1.7 -->
+      <g style="fill: #666666" transform="translate(153.767476 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-13"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <!-- 3 -->
+      <g style="fill: #666666" transform="translate(174.003108 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-15"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_10">
+     <!-- 輸送インフラ予算 -->
+     <g style="fill: #191919" transform="translate(72.810582 213.318225) scale(0.09 -0.09)">
+      <defs>
+       <path id="BIZ-UDGothic-12d0" d="M 1197 3809 
+L 1197 4322 
+L 197 4322 
+L 197 4756 
+L 1197 4756 
+L 1197 5472 
+L 1625 5472 
+L 1625 4756 
+L 2616 4756 
+L 2616 4322 
+L 1625 4322 
+L 1625 3809 
+L 2475 3809 
+L 2475 1522 
+L 1625 1522 
+L 1625 978 
+L 2684 978 
+L 2684 544 
+L 1625 544 
+L 1625 -609 
+L 1197 -609 
+L 1197 544 
+L 153 544 
+L 153 978 
+L 1197 978 
+L 1197 1522 
+L 359 1522 
+L 359 3809 
+L 1197 3809 
+z
+M 1209 3406 
+L 741 3406 
+L 741 2875 
+L 1209 2875 
+L 1209 3406 
+z
+M 1613 3406 
+L 1613 2875 
+L 2091 2875 
+L 2091 3406 
+L 1613 3406 
+z
+M 1209 2503 
+L 741 2503 
+L 741 1925 
+L 1209 1925 
+L 1209 2503 
+z
+M 1613 2503 
+L 1613 1925 
+L 2091 1925 
+L 2091 2503 
+L 1613 2503 
+z
+M 4294 3047 
+L 4294 -91 
+Q 4294 -341 4200 -434 
+Q 4116 -519 3894 -519 
+Q 3703 -519 3544 -494 
+L 3466 -72 
+Q 3613 -97 3772 -97 
+Q 3875 -97 3888 -38 
+Q 3897 -16 3897 31 
+L 3897 838 
+L 3256 838 
+L 3256 -609 
+L 2847 -609 
+L 2847 3047 
+L 4294 3047 
+z
+M 3256 2644 
+L 3256 2138 
+L 3897 2138 
+L 3897 2644 
+L 3256 2644 
+z
+M 3256 1759 
+L 3256 1216 
+L 3897 1216 
+L 3897 1759 
+L 3256 1759 
+z
+M 3544 3891 
+L 5316 3891 
+L 5316 3481 
+L 3544 3481 
+L 3544 3891 
+z
+M 4678 2875 
+L 5088 2875 
+L 5088 563 
+L 4678 563 
+L 4678 2875 
+z
+M 2538 3750 
+Q 3484 4281 4088 5472 
+L 4575 5472 
+Q 4997 4778 5656 4294 
+Q 5916 4103 6303 3878 
+L 6053 3469 
+Q 4997 4097 4350 5006 
+Q 3766 3981 2828 3391 
+L 2538 3750 
+z
+M 5550 3091 
+L 5978 3091 
+L 5978 -97 
+Q 5978 -550 5522 -550 
+Q 5234 -550 4972 -531 
+L 4856 -78 
+Q 5166 -116 5403 -116 
+Q 5503 -116 5528 -72 
+Q 5550 -34 5550 44 
+L 5550 3091 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-ebd" d="M 3728 3797 
+L 2238 3797 
+L 2238 4231 
+L 4334 4231 
+Q 4681 4853 4894 5459 
+L 5388 5269 
+Q 5097 4666 4819 4231 
+L 5834 4231 
+L 5834 3797 
+L 4222 3797 
+L 4222 2841 
+L 6103 2841 
+L 6103 2406 
+L 4209 2406 
+Q 4188 2206 4147 2044 
+Q 4953 1556 5906 800 
+L 5559 391 
+Q 4838 1041 4003 1647 
+Q 3578 769 2447 384 
+L 2134 794 
+Q 3588 1253 3709 2406 
+L 2025 2406 
+L 2025 2841 
+L 3728 2841 
+L 3728 3797 
+z
+M 1644 756 
+Q 1928 463 2244 300 
+Q 2766 34 3622 34 
+L 6278 34 
+Q 6169 -144 6103 -453 
+L 3597 -453 
+Q 2569 -453 1975 -81 
+Q 1650 125 1416 375 
+Q 1009 -128 472 -569 
+L 172 -75 
+Q 697 275 1150 703 
+L 1150 2291 
+L 216 2291 
+L 216 2759 
+L 1644 2759 
+L 1644 756 
+z
+M 1381 3816 
+Q 931 4438 397 4934 
+L 766 5247 
+Q 1281 4809 1778 4172 
+L 1381 3816 
+z
+M 3141 4250 
+Q 2859 4816 2566 5209 
+L 2963 5434 
+Q 3269 5044 3550 4488 
+L 3141 4250 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-1cf" d="M 3175 -250 
+L 3175 3053 
+Q 2169 2372 903 1900 
+L 622 2350 
+Q 1988 2813 3016 3544 
+Q 4066 4294 4819 5184 
+L 5256 4909 
+Q 4559 4128 3688 3431 
+L 3688 -250 
+L 3175 -250 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-21e" d="M 2822 3638 
+Q 1928 4044 922 4288 
+L 1088 4775 
+Q 2291 4488 3003 4128 
+L 2822 3638 
+z
+M 972 416 
+Q 2234 528 2959 800 
+Q 4838 1503 5325 4038 
+L 5759 3725 
+Q 5469 2350 4853 1544 
+Q 4178 656 3009 259 
+Q 2288 16 1100 -116 
+L 972 416 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-200" d="M 819 4603 
+L 5547 4603 
+Q 5506 3066 5178 2169 
+Q 4816 1172 3938 575 
+Q 3213 84 1972 -203 
+L 1709 253 
+Q 3400 572 4159 1447 
+Q 4950 2353 4984 4144 
+L 819 4144 
+L 819 4603 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-214" d="M 1131 4922 
+L 5088 4922 
+L 5088 4469 
+L 1131 4469 
+L 1131 4922 
+z
+M 684 3406 
+L 5681 3406 
+Q 5544 2034 5059 1272 
+Q 4628 597 3856 228 
+Q 3159 -103 2119 -266 
+L 1888 194 
+Q 3413 388 4134 1009 
+Q 4909 1678 5063 2953 
+L 684 2953 
+L 684 3406 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-12eb" d="M 3553 3725 
+Q 3788 3584 4209 3316 
+L 3894 3078 
+L 5850 3078 
+L 6125 2784 
+Q 5481 1766 4941 1197 
+L 4472 1459 
+Q 4966 1953 5406 2631 
+L 3500 2631 
+L 3500 -50 
+Q 3500 -359 3338 -478 
+Q 3197 -581 2847 -581 
+Q 2450 -581 1856 -525 
+L 1753 -25 
+Q 2294 -103 2722 -103 
+Q 2906 -103 2947 -47 
+Q 2981 0 2981 116 
+L 2981 2631 
+L 250 2631 
+L 250 3078 
+L 3697 3078 
+Q 2559 3856 1631 4281 
+L 1997 4584 
+Q 2606 4288 3172 3950 
+Q 3903 4388 4428 4788 
+L 913 4788 
+L 913 5234 
+L 5034 5234 
+L 5325 4922 
+Q 4559 4313 3553 3725 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-c4d" d="M 1863 1419 
+L 1069 1419 
+L 1069 3922 
+L 5331 3922 
+L 5331 1419 
+L 4581 1419 
+L 4581 1000 
+L 6241 1000 
+L 6241 603 
+L 4581 603 
+L 4581 -606 
+L 4075 -606 
+L 4075 603 
+L 2319 603 
+Q 2222 166 1906 -125 
+Q 1559 -441 825 -631 
+L 538 -228 
+Q 1609 -13 1813 603 
+L 159 603 
+L 159 1000 
+L 1863 1000 
+L 1863 1419 
+z
+M 2353 1419 
+L 2353 1000 
+L 4075 1000 
+L 4075 1419 
+L 2353 1419 
+z
+M 4838 1772 
+L 4838 2163 
+L 1575 2163 
+L 1575 1772 
+L 4838 1772 
+z
+M 4838 2509 
+L 4838 2866 
+L 1575 2866 
+L 1575 2509 
+L 4838 2509 
+z
+M 4838 3213 
+L 4838 3569 
+L 1575 3569 
+L 1575 3213 
+L 4838 3213 
+z
+M 2116 4606 
+Q 2263 4378 2388 4119 
+L 1913 3984 
+Q 1766 4363 1606 4606 
+L 1178 4606 
+Q 894 4181 544 3878 
+L 197 4184 
+Q 791 4653 1100 5497 
+L 1600 5419 
+Q 1516 5209 1409 4997 
+L 3038 4997 
+L 3038 4606 
+L 2116 4606 
+z
+M 4759 4606 
+Q 4919 4394 5069 4153 
+L 4600 3997 
+Q 4428 4331 4231 4606 
+L 3797 4606 
+Q 3581 4247 3306 3972 
+L 2938 4241 
+Q 3438 4722 3691 5503 
+L 4178 5425 
+Q 4088 5175 4003 4997 
+L 6119 4997 
+L 6119 4606 
+L 4759 4606 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#BIZ-UDGothic-12d0"/>
+      <use xlink:href="#BIZ-UDGothic-ebd" transform="translate(100 0)"/>
+      <use xlink:href="#BIZ-UDGothic-1cf" transform="translate(200 0)"/>
+      <use xlink:href="#BIZ-UDGothic-21e" transform="translate(300 0)"/>
+      <use xlink:href="#BIZ-UDGothic-200" transform="translate(400 0)"/>
+      <use xlink:href="#BIZ-UDGothic-214" transform="translate(500 0)"/>
+      <use xlink:href="#BIZ-UDGothic-12eb" transform="translate(600 0)"/>
+      <use xlink:href="#BIZ-UDGothic-c4d" transform="translate(700 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <!-- 1.00 -->
+      <g style="fill: #666666" transform="translate(16.00024 30.495336) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-13"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <!-- 0.88 -->
+      <g style="fill: #666666" transform="translate(16.00024 49.728693) scale(0.07 -0.07)">
+       <defs>
+        <path id="BIZ-UDGothic-1a" d="M 1069 2484 
+Q 775 2663 591 2978 
+Q 403 3297 403 3750 
+Q 403 4291 678 4669 
+Q 1009 5125 1566 5125 
+Q 2113 5125 2447 4706 
+Q 2738 4338 2738 3794 
+Q 2738 3231 2481 2906 
+Q 2269 2634 2041 2534 
+L 2041 2516 
+Q 2847 2116 2847 1153 
+Q 2847 622 2597 256 
+Q 2244 -269 1569 -269 
+Q 906 -269 566 209 
+Q 306 575 306 1128 
+Q 306 2059 1069 2456 
+L 1069 2484 
+z
+M 1575 2713 
+Q 1863 2825 2028 3088 
+Q 2213 3381 2213 3763 
+Q 2213 4125 2069 4384 
+Q 1888 4709 1566 4709 
+Q 1306 4709 1134 4475 
+Q 941 4206 941 3756 
+Q 941 3350 1113 3097 
+Q 1256 2888 1459 2769 
+Q 1563 2709 1575 2713 
+z
+M 1541 2303 
+Q 850 1984 850 1150 
+Q 850 794 981 547 
+Q 1178 191 1566 191 
+Q 1941 191 2144 547 
+Q 2297 813 2297 1175 
+Q 2297 1513 2138 1791 
+Q 1966 2088 1728 2213 
+Q 1613 2275 1606 2278 
+Q 1563 2306 1547 2306 
+Q 1547 2306 1541 2303 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12"/>
+     <g id="text_13">
+      <!-- 0.75 -->
+      <g style="fill: #666666" transform="translate(16.00024 68.96205) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13"/>
+     <g id="text_14">
+      <!-- 0.62 -->
+      <g style="fill: #666666" transform="translate(16.00024 88.195407) scale(0.07 -0.07)">
+       <defs>
+        <path id="BIZ-UDGothic-18" d="M 897 2491 
+Q 1044 2794 1284 2956 
+Q 1500 3103 1734 3103 
+Q 2197 3103 2509 2694 
+Q 2856 2241 2856 1497 
+Q 2856 659 2516 191 
+Q 2188 -263 1669 -263 
+Q 1038 -263 691 397 
+Q 378 994 378 2144 
+Q 378 3144 931 4013 
+Q 1409 4763 2119 5119 
+L 2356 4722 
+Q 1728 4391 1300 3706 
+Q 938 3128 872 2491 
+L 897 2491 
+z
+M 1675 2688 
+Q 1353 2688 1147 2297 
+Q 966 1950 966 1509 
+Q 966 994 1147 603 
+Q 1322 219 1675 219 
+Q 1975 219 2138 547 
+Q 2319 913 2319 1484 
+Q 2319 2138 2094 2447 
+Q 1919 2688 1675 2688 
+z
+" transform="scale(0.015625)"/>
+        <path id="BIZ-UDGothic-14" d="M 403 -159 
+L 403 328 
+Q 497 894 769 1375 
+Q 988 1763 1413 2272 
+L 1541 2428 
+Q 1900 2859 2009 3044 
+Q 2206 3381 2206 3766 
+Q 2206 4072 2088 4291 
+Q 1897 4641 1516 4641 
+Q 1003 4641 697 3963 
+L 325 4263 
+Q 472 4606 722 4819 
+Q 1081 5122 1544 5122 
+Q 2169 5122 2509 4650 
+Q 2763 4300 2763 3791 
+Q 2763 3319 2506 2853 
+Q 2444 2741 2022 2253 
+Q 1978 2203 1900 2106 
+L 1741 1916 
+Q 1372 1475 1175 1056 
+Q 966 622 953 353 
+L 2797 353 
+L 2797 -159 
+L 403 -159 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <!-- 0.50 -->
+      <g style="fill: #666666" transform="translate(16.00024 107.428764) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <!-- 0.38 -->
+      <g style="fill: #666666" transform="translate(16.00024 126.662121) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_16"/>
+     <g id="text_17">
+      <!-- 0.25 -->
+      <g style="fill: #666666" transform="translate(16.00024 145.895478) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-14" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_17"/>
+     <g id="text_18">
+      <!-- 0.12 -->
+      <g style="fill: #666666" transform="translate(16.00024 165.128835) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-13" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_18"/>
+     <g id="text_19">
+      <!-- 0.00 -->
+      <g style="fill: #666666" transform="translate(16.00024 184.362191) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_20">
+     <!-- 域内生産比率 s -->
+     <g style="fill: #191919" transform="translate(10.919185 135.849174) rotate(-90) scale(0.09 -0.09)">
+      <defs>
+       <path id="BIZ-UDGothic-870" d="M 4991 1753 
+Q 5322 2359 5594 3206 
+L 6031 3016 
+Q 5600 1822 5134 1122 
+Q 5150 1072 5178 975 
+Q 5309 513 5500 216 
+Q 5553 134 5591 134 
+Q 5722 134 5863 1131 
+L 6259 856 
+Q 6053 -550 5659 -550 
+Q 5506 -550 5319 -331 
+Q 5003 28 4800 588 
+Q 4794 613 4784 638 
+Q 4234 -56 3375 -616 
+L 3041 -256 
+Q 4056 372 4619 1166 
+Q 4347 2241 4288 3884 
+L 2050 3884 
+L 2050 3463 
+L 1391 3463 
+L 1391 1156 
+Q 1709 1278 2106 1472 
+L 2166 1025 
+Q 1256 544 313 238 
+L 128 716 
+Q 503 828 909 972 
+L 909 3463 
+L 206 3463 
+L 206 3916 
+L 909 3916 
+L 909 5438 
+L 1391 5438 
+L 1391 3916 
+L 2038 3916 
+L 2038 4313 
+L 4269 4313 
+Q 4247 4853 4238 5472 
+L 4713 5472 
+Q 4722 4663 4734 4313 
+L 6191 4313 
+L 6191 3884 
+L 4753 3884 
+Q 4803 2691 4991 1753 
+z
+M 4031 3256 
+L 4031 1466 
+L 2316 1466 
+L 2316 3256 
+L 4031 3256 
+z
+M 2750 2859 
+L 2750 1863 
+L 3597 1863 
+L 3597 2859 
+L 2750 2859 
+z
+M 1913 634 
+Q 3188 869 4219 1216 
+L 4250 819 
+Q 3234 438 2088 184 
+L 1913 634 
+z
+M 5575 4372 
+Q 5347 4822 5050 5228 
+L 5406 5428 
+Q 5725 5031 5959 4594 
+L 5575 4372 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-107e" d="M 2925 4416 
+L 2925 5472 
+L 3431 5472 
+L 3431 4416 
+L 5838 4416 
+L 5838 84 
+Q 5838 -234 5681 -366 
+Q 5538 -488 5172 -488 
+Q 4613 -488 4059 -447 
+L 3963 50 
+Q 4669 0 5084 0 
+Q 5266 0 5306 81 
+Q 5331 131 5331 231 
+L 5331 3956 
+L 3428 3956 
+Q 3413 3531 3319 3144 
+L 3372 3103 
+Q 4384 2313 5153 1428 
+L 4775 1056 
+Q 4159 1800 3181 2709 
+Q 2766 1641 1516 903 
+L 1209 1306 
+Q 2403 1956 2759 3044 
+Q 2903 3475 2922 3956 
+L 1063 3956 
+L 1063 -556 
+L 550 -556 
+L 550 4416 
+L 2925 4416 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-e20" d="M 1581 4225 
+L 3013 4225 
+L 3013 5472 
+L 3525 5472 
+L 3525 4225 
+L 5828 4225 
+L 5828 3756 
+L 3525 3756 
+L 3525 2272 
+L 5656 2272 
+L 5656 1813 
+L 3525 1813 
+L 3525 128 
+L 6131 128 
+L 6131 -331 
+L 338 -331 
+L 338 128 
+L 3013 128 
+L 3013 1813 
+L 888 1813 
+L 888 2272 
+L 3013 2272 
+L 3013 3756 
+L 1375 3756 
+Q 1091 3200 703 2731 
+L 294 3059 
+Q 816 3688 1109 4419 
+Q 1256 4791 1381 5288 
+L 1888 5178 
+Q 1747 4653 1581 4225 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-c4c" d="M 3463 4863 
+L 6016 4863 
+L 6016 4441 
+L 4769 4441 
+Q 4622 3991 4441 3622 
+L 6131 3622 
+L 6131 3213 
+L 1172 3213 
+L 1172 2609 
+Q 1172 1334 1059 700 
+Q 934 6 550 -563 
+L 166 -200 
+Q 503 313 600 1066 
+Q 666 1575 666 2431 
+L 666 3622 
+L 1953 3622 
+Q 1809 4075 1650 4441 
+L 416 4441 
+L 416 4863 
+L 2969 4863 
+L 2969 5469 
+L 3463 5469 
+L 3463 4863 
+z
+M 2163 4441 
+Q 2313 4088 2463 3622 
+L 3938 3622 
+Q 4131 4038 4250 4441 
+L 2163 4441 
+z
+M 2359 2344 
+L 3453 2344 
+L 3453 2972 
+L 3947 2972 
+L 3947 2344 
+L 5809 2344 
+L 5809 1947 
+L 3947 1947 
+L 3947 1216 
+L 5591 1216 
+L 5591 819 
+L 3947 819 
+L 3947 19 
+L 6166 19 
+L 6166 -397 
+L 1206 -397 
+L 1206 19 
+L 3453 19 
+L 3453 819 
+L 1903 819 
+L 1903 1216 
+L 3453 1216 
+L 3453 1947 
+L 2175 1947 
+L 2147 1897 
+Q 1956 1547 1684 1241 
+L 1322 1544 
+Q 1844 2150 2063 2966 
+L 2544 2869 
+Q 2453 2566 2359 2344 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-113e" d="M 1325 3419 
+L 2988 3419 
+L 2988 2959 
+L 1325 2959 
+L 1325 328 
+Q 2438 628 3022 847 
+L 3053 400 
+Q 1875 -72 319 -419 
+L 141 59 
+Q 413 116 800 200 
+L 800 5250 
+L 1325 5250 
+L 1325 3419 
+z
+M 3922 3309 
+Q 4856 3728 5613 4353 
+L 5988 3963 
+Q 4875 3181 3922 2819 
+L 3922 384 
+Q 3922 188 4100 147 
+Q 4266 109 4809 109 
+Q 5209 109 5384 156 
+Q 5538 197 5584 325 
+Q 5638 478 5681 1266 
+L 5688 1416 
+L 6200 1234 
+Q 6172 509 6097 147 
+Q 6016 -241 5659 -328 
+Q 5363 -400 4600 -400 
+Q 3906 -400 3678 -294 
+Q 3403 -169 3403 213 
+L 3403 5363 
+L 3922 5363 
+L 3922 3309 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-1334" d="M 3066 3028 
+Q 3547 3584 3834 4000 
+L 4225 3725 
+Q 3466 2778 2744 2131 
+Q 3344 2147 3931 2194 
+L 3975 2197 
+Q 3866 2394 3675 2650 
+L 4044 2838 
+Q 4456 2266 4716 1741 
+L 4294 1538 
+Q 4216 1728 4150 1853 
+L 4075 1841 
+Q 3791 1803 3425 1772 
+L 3425 1159 
+L 6241 1159 
+L 6241 738 
+L 3425 738 
+L 3425 -606 
+L 2925 -606 
+L 2925 738 
+L 159 738 
+L 159 1159 
+L 2925 1159 
+L 2925 1731 
+Q 2522 1700 1881 1672 
+L 1759 2106 
+Q 1888 2109 1978 2109 
+Q 2053 2113 2159 2116 
+Q 2500 2413 2797 2738 
+Q 2244 3306 1863 3591 
+L 2150 3919 
+Q 2259 3822 2359 3738 
+Q 2675 4113 2897 4469 
+L 384 4469 
+L 384 4884 
+L 2925 4884 
+L 2925 5472 
+L 3425 5472 
+L 3425 4884 
+L 6003 4884 
+L 6003 4469 
+L 3425 4469 
+Q 3147 4003 2647 3472 
+Q 2925 3197 3066 3028 
+z
+M 1381 3116 
+Q 953 3603 522 3909 
+L 844 4238 
+Q 1356 3853 1713 3463 
+L 1381 3116 
+z
+M 4416 3431 
+Q 4922 3775 5419 4288 
+L 5778 3981 
+Q 5347 3559 4709 3122 
+L 4416 3431 
+z
+M 5734 1650 
+Q 5178 2128 4497 2547 
+L 4778 2853 
+Q 5603 2375 6047 2016 
+L 5734 1650 
+z
+M 338 1972 
+Q 1159 2378 1791 2869 
+L 1975 2497 
+Q 1391 2016 594 1550 
+L 338 1972 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-2" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-55" d="M 666 672 
+Q 1053 219 1559 219 
+Q 2222 219 2222 784 
+Q 2222 991 2041 1203 
+Q 1894 1372 1722 1466 
+L 1356 1663 
+Q 997 1859 803 2069 
+Q 556 2338 556 2716 
+Q 556 3109 794 3381 
+Q 1088 3713 1613 3713 
+Q 2194 3713 2675 3263 
+L 2431 2834 
+Q 2088 3244 1634 3244 
+Q 1391 3244 1238 3122 
+Q 1069 2991 1069 2750 
+Q 1069 2547 1175 2397 
+Q 1300 2225 1575 2075 
+L 1972 1856 
+Q 2759 1425 2759 769 
+Q 2759 378 2509 91 
+Q 2203 -263 1572 -263 
+Q 844 -263 378 281 
+L 666 672 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#BIZ-UDGothic-870"/>
+      <use xlink:href="#BIZ-UDGothic-107e" transform="translate(100 0)"/>
+      <use xlink:href="#BIZ-UDGothic-e20" transform="translate(200 0)"/>
+      <use xlink:href="#BIZ-UDGothic-c4c" transform="translate(300 0)"/>
+      <use xlink:href="#BIZ-UDGothic-113e" transform="translate(400 0)"/>
+      <use xlink:href="#BIZ-UDGothic-1334" transform="translate(500 0)"/>
+      <use xlink:href="#BIZ-UDGothic-2" transform="translate(600 0)"/>
+      <use xlink:href="#BIZ-UDGothic-55" transform="translate(650 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- 0.74 -->
+    <g style="fill: #ffffff" transform="translate(35.868056 29.695043) scale(0.06 -0.06)">
+     <defs>
+      <path id="BIZ-UDGothic-16" d="M 1875 5056 
+L 2503 5056 
+L 2503 1519 
+L 3041 1519 
+L 3041 1038 
+L 2503 1038 
+L 2503 -159 
+L 1991 -159 
+L 1991 1038 
+L 153 1038 
+L 153 1519 
+L 1875 5056 
+z
+M 2009 1519 
+L 2009 3113 
+Q 2009 3678 2047 4481 
+L 2022 4481 
+Q 1797 3838 1569 3375 
+L 653 1519 
+L 2009 1519 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- 0.73 -->
+    <g style="fill: #ffffff" transform="translate(52.603687 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- 0.73 -->
+    <g style="fill: #ffffff" transform="translate(69.339319 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- 0.74 -->
+    <g style="fill: #ffffff" transform="translate(86.07495 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <!-- 0.75 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <!-- 0.76 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_27">
+    <!-- 0.79 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_28">
+    <!-- 0.79 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <!-- 0.79 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_30">
+    <!-- 0.78 -->
+    <g style="fill: #ffffff" transform="translate(35.868056 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <!-- 0.79 -->
+    <g style="fill: #ffffff" transform="translate(52.603687 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_32">
+    <!-- 0.77 -->
+    <g style="fill: #ffffff" transform="translate(69.339319 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <!-- 0.78 -->
+    <g style="fill: #ffffff" transform="translate(86.07495 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_34">
+    <!-- 0.78 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <!-- 0.79 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_36">
+    <!-- 0.81 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <!-- 0.82 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_38">
+    <!-- 0.82 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <!-- 0.75 -->
+    <g style="fill: #ffffff" transform="translate(35.868056 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <!-- 0.77 -->
+    <g style="fill: #ffffff" transform="translate(52.603687 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_41">
+    <!-- 0.81 -->
+    <g style="fill: #ffffff" transform="translate(69.339319 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_42">
+    <!-- 0.81 -->
+    <g style="fill: #ffffff" transform="translate(86.07495 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_43">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_44">
+    <!-- 0.82 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_45">
+    <!-- 0.83 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_46">
+    <!-- 0.84 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_47">
+    <!-- 0.84 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_48">
+    <!-- 0.71 -->
+    <g style="fill: #ffffff" transform="translate(35.868056 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_49">
+    <!-- 0.73 -->
+    <g style="fill: #ffffff" transform="translate(52.603687 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_50">
+    <!-- 0.77 -->
+    <g style="fill: #ffffff" transform="translate(69.339319 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_51">
+    <!-- 0.83 -->
+    <g style="fill: #ffffff" transform="translate(86.07495 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_52">
+    <!-- 0.84 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_53">
+    <!-- 0.84 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_54">
+    <!-- 0.85 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_55">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_56">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_57">
+    <!-- 0.67 -->
+    <g style="fill: #ffffff" transform="translate(35.868056 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_58">
+    <!-- 0.69 -->
+    <g style="fill: #ffffff" transform="translate(52.603687 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_59">
+    <!-- 0.71 -->
+    <g style="fill: #ffffff" transform="translate(69.339319 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_60">
+    <!-- 0.81 -->
+    <g style="fill: #ffffff" transform="translate(86.07495 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_61">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_62">
+    <!-- 0.87 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_63">
+    <!-- 0.87 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_64">
+    <!-- 0.88 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_65">
+    <!-- 0.88 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_66">
+    <!-- 0.60 -->
+    <g style="fill: #191919" transform="translate(35.868056 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_67">
+    <!-- 0.62 -->
+    <g style="fill: #191919" transform="translate(52.603687 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_68">
+    <!-- 0.66 -->
+    <g style="fill: #ffffff" transform="translate(69.339319 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_69">
+    <!-- 0.75 -->
+    <g style="fill: #ffffff" transform="translate(86.07495 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_70">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_71">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_72">
+    <!-- 0.90 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_73">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_74">
+    <!-- 0.92 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_75">
+    <!-- 0.53 -->
+    <g style="fill: #191919" transform="translate(35.868056 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_76">
+    <!-- 0.56 -->
+    <g style="fill: #191919" transform="translate(52.603687 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_77">
+    <!-- 0.61 -->
+    <g style="fill: #191919" transform="translate(69.339319 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_78">
+    <!-- 0.71 -->
+    <g style="fill: #ffffff" transform="translate(86.07495 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_79">
+    <!-- 0.85 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_80">
+    <!-- 0.90 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_81">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_82">
+    <!-- 0.92 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_83">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_84">
+    <!-- 0.46 -->
+    <g style="fill: #191919" transform="translate(35.868056 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_85">
+    <!-- 0.51 -->
+    <g style="fill: #191919" transform="translate(52.603687 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_86">
+    <!-- 0.58 -->
+    <g style="fill: #191919" transform="translate(69.339319 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_87">
+    <!-- 0.68 -->
+    <g style="fill: #ffffff" transform="translate(86.07495 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_88">
+    <!-- 0.79 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_89">
+    <!-- 0.90 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_90">
+    <!-- 0.92 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_91">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_92">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_93">
+    <!-- 0.40 -->
+    <g style="fill: #191919" transform="translate(35.868056 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_94">
+    <!-- 0.46 -->
+    <g style="fill: #191919" transform="translate(52.603687 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_95">
+    <!-- 0.54 -->
+    <g style="fill: #191919" transform="translate(69.339319 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_96">
+    <!-- 0.61 -->
+    <g style="fill: #191919" transform="translate(86.07495 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_97">
+    <!-- 0.76 -->
+    <g style="fill: #ffffff" transform="translate(102.810582 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_98">
+    <!-- 0.88 -->
+    <g style="fill: #ffffff" transform="translate(119.546213 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_99">
+    <!-- 0.92 -->
+    <g style="fill: #ffffff" transform="translate(136.281845 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_100">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(153.017476 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_101">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(169.753108 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_102">
+    <!-- D3 広域災害 -->
+    <g style="fill: #191919" transform="translate(33.50024 11.799068) scale(0.1 -0.1)">
+     <defs>
+      <path id="BIZ-UDGothic-26" d="M 250 5025 
+L 1128 5025 
+Q 1806 5025 2294 4606 
+Q 3041 3966 3041 2434 
+Q 3041 988 2369 294 
+Q 1928 -159 1100 -159 
+L 250 -159 
+L 250 5025 
+z
+M 775 4538 
+L 775 334 
+L 1172 334 
+Q 1719 334 2041 744 
+Q 2491 1316 2491 2434 
+Q 2491 3572 2022 4147 
+Q 1706 4538 1197 4538 
+L 775 4538 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-b83" d="M 3622 4525 
+L 6091 4525 
+L 6091 4066 
+L 1184 4066 
+L 1184 2984 
+Q 1184 1591 1063 838 
+Q 947 97 606 -544 
+L 191 -172 
+Q 513 484 600 1328 
+Q 666 1941 666 2984 
+L 666 4525 
+L 3103 4525 
+L 3103 5472 
+L 3622 5472 
+L 3622 4525 
+z
+M 1791 209 
+L 1831 288 
+Q 2556 1738 3122 3641 
+L 3631 3500 
+Q 3006 1516 2334 247 
+L 2991 300 
+Q 4134 388 5119 528 
+Q 4719 1241 4278 1913 
+L 4716 2138 
+Q 5447 1100 6128 -238 
+L 5675 -550 
+Q 5534 -250 5334 134 
+Q 5300 128 5259 119 
+Q 3813 -147 1297 -331 
+L 1131 172 
+Q 1178 175 1791 209 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-c06" d="M 3431 2375 
+Q 3450 1506 4219 788 
+Q 4850 197 6200 -109 
+L 5875 -588 
+Q 3759 0 3219 1388 
+Q 2988 578 2353 88 
+Q 1731 -397 550 -622 
+L 269 -178 
+Q 1656 50 2241 616 
+Q 2919 1269 2919 2419 
+L 2919 2803 
+L 3431 2803 
+L 3431 2375 
+z
+M 494 4122 
+Q 1081 4800 1388 5422 
+L 1869 5222 
+Q 1522 4647 1091 4147 
+Q 1550 3709 1991 3138 
+L 1538 2828 
+Q 1191 3403 534 4078 
+L 494 4122 
+z
+M 2356 4128 
+Q 2916 4769 3225 5434 
+L 3694 5216 
+Q 3341 4619 2941 4156 
+Q 3419 3713 3859 3194 
+L 3456 2900 
+Q 2981 3531 2400 4084 
+L 2356 4128 
+z
+M 4263 4134 
+Q 4756 4697 5106 5422 
+L 5588 5209 
+Q 5253 4622 4853 4159 
+Q 5344 3731 5797 3188 
+L 5394 2859 
+Q 4913 3513 4263 4134 
+z
+M 672 1197 
+Q 1138 1734 1400 2497 
+L 1881 2363 
+Q 1584 1444 1106 916 
+L 672 1197 
+z
+M 4422 1356 
+Q 4906 1922 5259 2656 
+L 5772 2450 
+Q 5331 1681 4825 1119 
+L 4422 1356 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-954" d="M 3419 4441 
+L 3419 3909 
+L 5253 3909 
+L 5253 3525 
+L 3419 3525 
+L 3419 3072 
+L 5597 3072 
+L 5597 2688 
+L 3419 2688 
+L 3419 2241 
+L 6238 2241 
+L 6238 1838 
+L 159 1838 
+L 159 2241 
+L 2931 2241 
+L 2931 2688 
+L 788 2688 
+L 788 3072 
+L 2931 3072 
+L 2931 3525 
+L 1125 3525 
+L 1125 3909 
+L 2931 3909 
+L 2931 4441 
+L 916 4441 
+L 916 3794 
+L 416 3794 
+L 416 4831 
+L 2925 4831 
+L 2925 5472 
+L 3425 5472 
+L 3425 4831 
+L 5956 4831 
+L 5956 3794 
+L 5450 3794 
+L 5450 4441 
+L 3419 4441 
+z
+M 5363 1375 
+L 5363 -606 
+L 4850 -606 
+L 4850 -319 
+L 1550 -319 
+L 1550 -606 
+L 1038 -606 
+L 1038 1375 
+L 5363 1375 
+z
+M 1550 991 
+L 1550 84 
+L 4850 84 
+L 4850 991 
+L 1550 991 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDGothic-26"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-2" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-b83" transform="translate(150 0)"/>
+     <use xlink:href="#BIZ-UDGothic-870" transform="translate(250 0)"/>
+     <use xlink:href="#BIZ-UDGothic-c06" transform="translate(350 0)"/>
+     <use xlink:href="#BIZ-UDGothic-954" transform="translate(450 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 190.121404 190.89928 
+L 340.742087 190.89928 
+L 340.742087 17.799068 
+L 190.121404 17.799068 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5fdec08c8f)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAANEAAADwCAYAAACeyoF8AAADtklEQVR4nO3czYpcVRhG4V3VRyXg7XtF4tSp4sggJmbQdCed7vRf1ZGAI81s8Qmtz3MBb8GBVXv2Hb77/m5fQ97dnNak11dz+z/9Mbf9248/jG0/XP66Ju3n04vcnnQcXYf/ARFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBtL39MHe69c372bOwv1+fx7Y/Xl+NbT/dzW3v+9w3+esXhvdfHi8RRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRNvP757XlOtPs9cyLz8+jW1/ur4c296f7se21z77zffz9IXVl8dLBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIINp+eXO7ppweH9akffBk7uPN1dj2fnqc296nz/w6I/x3XiKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRATRdv9+7lzu6WnuXO5n59Pz2PbD1dux7f18Gtte++A2X+QlgkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigmh7vL1ZL/LS51rr6e7D4Po+tnw4bnPbF1+NbfNlXiKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRATR9nx/u8bsc6d4P3u+v5sbP17MTX/z7dg2/z4vEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigmg7PQye4l2Hwe21DheDp37Xq7HtdT7PbR9mvzn/5CWCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQbcft6zVl3/c16eI49x+wH7exbf5bvEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSESwmj8Bg4Z7966SaYYAAAAASUVORK5CYII=" id="image2113283433" transform="scale(1 -1) translate(0 -172.8)" x="190.08" y="-18" width="150.48" height="172.8"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_10">
+     <g id="line2d_19"/>
+     <g id="text_103">
+      <!-- 0.03 -->
+      <g style="fill: #666666" transform="translate(191.489219 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_20"/>
+     <g id="text_104">
+      <!-- 0.053 -->
+      <g style="fill: #666666" transform="translate(206.474851 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(200 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_21"/>
+     <g id="text_105">
+      <!-- 0.095 -->
+      <g style="fill: #666666" transform="translate(223.210483 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(200 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_22"/>
+     <g id="text_106">
+      <!-- 0.17 -->
+      <g style="fill: #666666" transform="translate(241.696114 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-13" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_23"/>
+     <g id="text_107">
+      <!-- 0.3 -->
+      <g style="fill: #666666" transform="translate(260.181746 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_24"/>
+     <g id="text_108">
+      <!-- 0.53 -->
+      <g style="fill: #666666" transform="translate(275.167377 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_25"/>
+     <g id="text_109">
+      <!-- 0.95 -->
+      <g style="fill: #666666" transform="translate(291.903009 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_26"/>
+     <g id="text_110">
+      <!-- 1.7 -->
+      <g style="fill: #666666" transform="translate(310.38864 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-13"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_27"/>
+     <g id="text_111">
+      <!-- 3 -->
+      <g style="fill: #666666" transform="translate(330.624272 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-15"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_112">
+     <!-- 輸送インフラ予算 -->
+     <g style="fill: #191919" transform="translate(229.431746 213.318225) scale(0.09 -0.09)">
+      <use xlink:href="#BIZ-UDGothic-12d0"/>
+      <use xlink:href="#BIZ-UDGothic-ebd" transform="translate(100 0)"/>
+      <use xlink:href="#BIZ-UDGothic-1cf" transform="translate(200 0)"/>
+      <use xlink:href="#BIZ-UDGothic-21e" transform="translate(300 0)"/>
+      <use xlink:href="#BIZ-UDGothic-200" transform="translate(400 0)"/>
+      <use xlink:href="#BIZ-UDGothic-214" transform="translate(500 0)"/>
+      <use xlink:href="#BIZ-UDGothic-12eb" transform="translate(600 0)"/>
+      <use xlink:href="#BIZ-UDGothic-c4d" transform="translate(700 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_10">
+     <g id="line2d_28"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_29"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_30"/>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_31"/>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_32"/>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_33"/>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_34"/>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_35"/>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_36"/>
+    </g>
+   </g>
+   <g id="text_113">
+    <!-- 0.84 -->
+    <g style="fill: #ffffff" transform="translate(192.489219 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_114">
+    <!-- 0.84 -->
+    <g style="fill: #ffffff" transform="translate(209.224851 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_115">
+    <!-- 0.85 -->
+    <g style="fill: #ffffff" transform="translate(225.960483 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_116">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(242.696114 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_117">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_118">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_119">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_120">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_121">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_122">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(192.489219 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_123">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(209.224851 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_124">
+    <!-- 0.87 -->
+    <g style="fill: #ffffff" transform="translate(225.960483 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_125">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(242.696114 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_126">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_127">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_128">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_129">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_130">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_131">
+    <!-- 0.83 -->
+    <g style="fill: #ffffff" transform="translate(192.489219 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_132">
+    <!-- 0.83 -->
+    <g style="fill: #ffffff" transform="translate(209.224851 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_133">
+    <!-- 0.88 -->
+    <g style="fill: #ffffff" transform="translate(225.960483 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_134">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(242.696114 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_135">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_136">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_137">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_138">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_139">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_140">
+    <!-- 0.79 -->
+    <g style="fill: #ffffff" transform="translate(192.489219 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_141">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(209.224851 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_142">
+    <!-- 0.85 -->
+    <g style="fill: #ffffff" transform="translate(225.960483 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_143">
+    <!-- 0.92 -->
+    <g style="fill: #ffffff" transform="translate(242.696114 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_144">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_145">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_146">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_147">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_148">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_149">
+    <!-- 0.74 -->
+    <g style="fill: #ffffff" transform="translate(192.489219 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_150">
+    <!-- 0.76 -->
+    <g style="fill: #ffffff" transform="translate(209.224851 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_151">
+    <!-- 0.78 -->
+    <g style="fill: #ffffff" transform="translate(225.960483 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_152">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(242.696114 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_153">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_154">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_155">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_156">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_157">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_158">
+    <!-- 0.68 -->
+    <g style="fill: #ffffff" transform="translate(192.489219 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_159">
+    <!-- 0.71 -->
+    <g style="fill: #ffffff" transform="translate(209.224851 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_160">
+    <!-- 0.71 -->
+    <g style="fill: #ffffff" transform="translate(225.960483 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_161">
+    <!-- 0.84 -->
+    <g style="fill: #ffffff" transform="translate(242.696114 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_162">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_163">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_164">
+    <!-- 0.97 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_165">
+    <!-- 0.97 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_166">
+    <!-- 0.97 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_167">
+    <!-- 0.58 -->
+    <g style="fill: #191919" transform="translate(192.489219 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_168">
+    <!-- 0.61 -->
+    <g style="fill: #191919" transform="translate(209.224851 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_169">
+    <!-- 0.66 -->
+    <g style="fill: #ffffff" transform="translate(225.960483 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_170">
+    <!-- 0.78 -->
+    <g style="fill: #ffffff" transform="translate(242.696114 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_171">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_172">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_173">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_174">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_175">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_176">
+    <!-- 0.49 -->
+    <g style="fill: #191919" transform="translate(192.489219 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_177">
+    <!-- 0.55 -->
+    <g style="fill: #191919" transform="translate(209.224851 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_178">
+    <!-- 0.61 -->
+    <g style="fill: #191919" transform="translate(225.960483 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_179">
+    <!-- 0.71 -->
+    <g style="fill: #ffffff" transform="translate(242.696114 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_180">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_181">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_182">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_183">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_184">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_185">
+    <!-- 0.44 -->
+    <g style="fill: #191919" transform="translate(192.489219 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_186">
+    <!-- 0.49 -->
+    <g style="fill: #191919" transform="translate(209.224851 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_187">
+    <!-- 0.56 -->
+    <g style="fill: #191919" transform="translate(225.960483 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_188">
+    <!-- 0.64 -->
+    <g style="fill: #191919" transform="translate(242.696114 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_189">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(259.431746 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_190">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(276.167377 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_191">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(292.903009 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_192">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(309.63864 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_193">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(326.374272 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_194">
+    <!-- D12 独立な局所障害 -->
+    <g style="fill: #191919" transform="translate(190.121404 11.799068) scale(0.1 -0.1)">
+     <defs>
+      <path id="BIZ-UDGothic-1064" d="M 1516 2463 
+Q 1053 1447 416 763 
+L 134 1178 
+Q 897 1953 1419 3156 
+Q 1369 3441 1284 3697 
+Q 897 3250 409 2834 
+L 141 3225 
+Q 713 3675 1103 4172 
+Q 841 4706 391 5075 
+L 722 5338 
+Q 1134 5009 1400 4578 
+Q 1675 5009 1881 5447 
+L 2297 5197 
+Q 1956 4566 1625 4125 
+Q 2047 3122 2047 1550 
+Q 2047 366 1844 -178 
+Q 1694 -591 1209 -591 
+Q 931 -591 594 -531 
+L 500 -31 
+Q 878 -103 1119 -103 
+Q 1316 -103 1381 -9 
+Q 1416 44 1441 147 
+Q 1553 653 1553 1553 
+Q 1553 1969 1516 2463 
+z
+M 3934 4238 
+L 3934 5472 
+L 4403 5472 
+L 4403 4238 
+L 5888 4238 
+L 5888 1831 
+L 4403 1831 
+L 4403 275 
+Q 4647 303 4766 319 
+Q 5009 347 5478 413 
+Q 5253 959 5025 1391 
+L 5434 1569 
+Q 5900 772 6272 -344 
+L 5816 -588 
+Q 5744 -303 5619 41 
+Q 4163 -256 2338 -416 
+L 2178 53 
+Q 3259 134 3800 200 
+L 3934 216 
+L 3934 1831 
+L 2503 1831 
+L 2503 4238 
+L 3934 4238 
+z
+M 2950 3797 
+L 2950 2272 
+L 3934 2272 
+L 3934 3797 
+L 2950 3797 
+z
+M 5428 2272 
+L 5428 3797 
+L 4403 3797 
+L 4403 2272 
+L 5428 2272 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-1335" d="M 3438 4300 
+L 5928 4300 
+L 5928 3841 
+L 469 3841 
+L 469 4300 
+L 2919 4300 
+L 2919 5472 
+L 3438 5472 
+L 3438 4300 
+z
+M 3638 322 
+Q 3659 378 3694 472 
+Q 4188 1816 4581 3541 
+L 5106 3366 
+Q 4691 1666 4147 322 
+L 6150 322 
+L 6150 -147 
+L 250 -147 
+L 250 322 
+L 3638 322 
+z
+M 1984 563 
+Q 1675 2031 1256 3284 
+L 1741 3444 
+Q 2134 2378 2503 728 
+L 1984 563 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-19f" d="M 3953 3225 
+L 4459 3225 
+L 4459 1466 
+Q 5169 1153 5963 609 
+L 5694 178 
+Q 5063 638 4459 947 
+Q 4444 -288 3200 -288 
+Q 2634 -288 2272 -47 
+Q 1872 219 1872 700 
+Q 1872 1044 2106 1303 
+Q 2484 1722 3297 1722 
+Q 3600 1722 3953 1638 
+L 3953 3225 
+z
+M 3953 1166 
+Q 3572 1300 3222 1300 
+Q 2878 1300 2659 1188 
+Q 2341 1022 2341 709 
+Q 2341 450 2581 288 
+Q 2806 134 3197 134 
+Q 3638 134 3838 478 
+Q 3953 678 3953 959 
+L 3953 1166 
+z
+M 631 4306 
+L 1784 4306 
+Q 1925 4769 2059 5297 
+L 2559 5228 
+Q 2431 4763 2291 4306 
+L 3481 4306 
+L 3481 3859 
+L 2144 3859 
+Q 1591 2253 869 1172 
+L 441 1422 
+Q 1116 2409 1638 3859 
+L 631 3859 
+L 631 4306 
+z
+M 5747 2994 
+Q 5084 3722 4234 4313 
+L 4531 4653 
+Q 5344 4131 6091 3378 
+L 5747 2994 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-a85" d="M 4597 1984 
+L 4597 397 
+L 2391 397 
+L 2391 -63 
+L 1897 -63 
+L 1897 1984 
+L 4597 1984 
+z
+M 2391 1588 
+L 2391 800 
+L 4109 800 
+L 4109 1588 
+L 2391 1588 
+z
+M 5519 5166 
+L 5519 3603 
+L 1359 3603 
+L 1359 2906 
+L 6031 2906 
+Q 5991 591 5803 -100 
+Q 5716 -416 5484 -522 
+Q 5306 -606 4950 -606 
+Q 4613 -606 3994 -556 
+L 3900 -88 
+Q 4544 -153 4834 -153 
+Q 5122 -153 5216 -72 
+Q 5463 138 5522 2391 
+L 5525 2491 
+L 1356 2491 
+Q 1344 1531 1225 928 
+Q 1075 156 628 -497 
+L 225 -141 
+Q 659 506 784 1338 
+Q 853 1784 853 2350 
+L 853 5166 
+L 5519 5166 
+z
+M 5006 4756 
+L 1359 4756 
+L 1359 4013 
+L 5006 4013 
+L 5006 4756 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-d38" d="M 3872 2894 
+Q 3869 1744 3725 1066 
+Q 3538 191 2938 -538 
+L 2559 -197 
+Q 2934 256 3109 734 
+Q 3378 1484 3378 3053 
+L 3378 4966 
+Q 4634 5094 5653 5453 
+L 5966 5063 
+Q 4959 4709 3872 4578 
+L 3872 3347 
+L 6241 3347 
+L 6241 2894 
+L 5391 2894 
+L 5391 -606 
+L 4897 -606 
+L 4897 2894 
+L 3872 2894 
+z
+M 2850 3938 
+L 2850 1575 
+L 2369 1575 
+L 2369 1922 
+L 1022 1922 
+Q 1022 1897 1022 1859 
+Q 1013 853 869 288 
+Q 766 -113 513 -534 
+L 116 -197 
+Q 444 425 509 1213 
+Q 544 1609 544 2247 
+L 544 3938 
+L 2850 3938 
+z
+M 2369 3522 
+L 1025 3522 
+L 1025 2338 
+L 2369 2338 
+L 2369 3522 
+z
+M 294 5172 
+L 3150 5172 
+L 3150 4738 
+L 294 4738 
+L 294 5172 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-d8f" d="M 4328 1131 
+L 4328 703 
+L 6241 703 
+L 6241 288 
+L 4328 288 
+L 4328 -609 
+L 3841 -609 
+L 3841 288 
+L 1953 288 
+L 1953 703 
+L 3841 703 
+L 3841 1131 
+L 2497 1131 
+L 2497 3047 
+L 5691 3047 
+L 5691 1131 
+L 4328 1131 
+z
+M 2956 2688 
+L 2956 2291 
+L 5225 2291 
+L 5225 2688 
+L 2956 2688 
+z
+M 2956 1931 
+L 2956 1503 
+L 5225 1503 
+L 5225 1931 
+L 2956 1931 
+z
+M 378 5197 
+L 1872 5197 
+L 2122 4978 
+Q 1844 3928 1531 3206 
+Q 1797 2878 1963 2413 
+Q 2141 1919 2141 1447 
+Q 2141 1059 2028 888 
+Q 1884 666 1513 666 
+Q 1309 666 1116 700 
+L 1006 1166 
+Q 1259 1122 1447 1122 
+Q 1628 1122 1666 1238 
+Q 1697 1325 1697 1541 
+Q 1697 2394 1084 3144 
+Q 1344 3791 1597 4750 
+L 847 4750 
+L 847 -606 
+L 378 -606 
+L 378 5197 
+z
+M 4306 4922 
+L 5953 4922 
+L 5953 4519 
+L 5303 4519 
+Q 5153 4088 5034 3834 
+L 6203 3834 
+L 6203 3431 
+L 1991 3431 
+L 1991 3834 
+L 3069 3834 
+Q 2978 4172 2831 4519 
+L 2278 4519 
+L 2278 4922 
+L 3822 4922 
+L 3822 5472 
+L 4306 5472 
+L 4306 4922 
+z
+M 3294 4519 
+Q 3413 4238 3509 3834 
+L 4569 3834 
+Q 4722 4163 4819 4519 
+L 3294 4519 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDGothic-26"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-2" transform="translate(150 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1064" transform="translate(200 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1335" transform="translate(300 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19f" transform="translate(400 0)"/>
+     <use xlink:href="#BIZ-UDGothic-a85" transform="translate(500 0)"/>
+     <use xlink:href="#BIZ-UDGothic-d38" transform="translate(600 0)"/>
+     <use xlink:href="#BIZ-UDGothic-d8f" transform="translate(700 0)"/>
+     <use xlink:href="#BIZ-UDGothic-954" transform="translate(800 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 346.742567 190.89928 
+L 497.363251 190.89928 
+L 497.363251 17.799068 
+L 346.742567 17.799068 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pafde1bf487)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAANEAAADwCAYAAACeyoF8AAADzklEQVR4nO3cQW4jZRRG0b+C9y+WxBYYwggkQKBWCOkknQTbVaizhasndcg5C/hsWbquGr3t+x+ejjXk50+Xqen14+9z23e3d2vS5eV5bPvY97Ht7eZmbHtt23qvBn8V+BhEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBNHp9mnu7Owf93Pbj08vY9vnL09r0r5f58aPsavQa9sH/3NvnBGGD8vrHEQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCA6/fTpsqb8ense2359fBjbvl7mvvdXx+AF1G2buyR6bIPXVQ8XUOHD8joHkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQE0emX231NeX38PLf98M/Y9n6dO6385pg7x7vW5Pbgqd9te7e/uScRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKC6PT0+X5Nebm/G9u+vD6Pba/9ut6twXO8xzF3cnrtk+ePvx5XdkYYvlle5yASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRATR6fGv39aU85fHse3jelnv1XEMXvscvFJ67IPbx/DV2cHv7kkEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggOj3//ecas8+dht3PL2Pbaw2e+X07mTt30nZdz2PTx+T2MfibvH2AM8LwzfI6B5GIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBNFpf3lYU47rv3Pbk6d+j+PdnrQd/+5Dtm34/3xw35MIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBJCKIRASRiCASEUQigkhEEIkIIhFBdDr26xqzfTc3PbY8Pc7/jScRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRRCKCSEQQiQgiEUEkIohEBJGIIBIRrOY/xtKUPnTUbjgAAAAASUVORK5CYII=" id="imagedbd0e25670" transform="scale(1 -1) translate(0 -172.8)" x="347.04" y="-18" width="150.48" height="172.8"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_19">
+     <g id="line2d_37"/>
+     <g id="text_195">
+      <!-- 0.03 -->
+      <g style="fill: #666666" transform="translate(348.110383 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_38"/>
+     <g id="text_196">
+      <!-- 0.053 -->
+      <g style="fill: #666666" transform="translate(363.096015 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(200 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_39"/>
+     <g id="text_197">
+      <!-- 0.095 -->
+      <g style="fill: #666666" transform="translate(379.831646 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(200 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_40"/>
+     <g id="text_198">
+      <!-- 0.17 -->
+      <g style="fill: #666666" transform="translate(398.317278 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-13" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_41"/>
+     <g id="text_199">
+      <!-- 0.3 -->
+      <g style="fill: #666666" transform="translate(416.802909 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_42"/>
+     <g id="text_200">
+      <!-- 0.53 -->
+      <g style="fill: #666666" transform="translate(431.788541 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_43"/>
+     <g id="text_201">
+      <!-- 0.95 -->
+      <g style="fill: #666666" transform="translate(448.524172 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_44"/>
+     <g id="text_202">
+      <!-- 1.7 -->
+      <g style="fill: #666666" transform="translate(467.009804 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-13"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_45"/>
+     <g id="text_203">
+      <!-- 3 -->
+      <g style="fill: #666666" transform="translate(487.245435 200.55846) scale(0.07 -0.07)">
+       <use xlink:href="#BIZ-UDGothic-15"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_204">
+     <!-- 輸送インフラ予算 -->
+     <g style="fill: #191919" transform="translate(386.052909 213.318225) scale(0.09 -0.09)">
+      <use xlink:href="#BIZ-UDGothic-12d0"/>
+      <use xlink:href="#BIZ-UDGothic-ebd" transform="translate(100 0)"/>
+      <use xlink:href="#BIZ-UDGothic-1cf" transform="translate(200 0)"/>
+      <use xlink:href="#BIZ-UDGothic-21e" transform="translate(300 0)"/>
+      <use xlink:href="#BIZ-UDGothic-200" transform="translate(400 0)"/>
+      <use xlink:href="#BIZ-UDGothic-214" transform="translate(500 0)"/>
+      <use xlink:href="#BIZ-UDGothic-12eb" transform="translate(600 0)"/>
+      <use xlink:href="#BIZ-UDGothic-c4d" transform="translate(700 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_19">
+     <g id="line2d_46"/>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_47"/>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_48"/>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_49"/>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_50"/>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_51"/>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_52"/>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_53"/>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_54"/>
+    </g>
+   </g>
+   <g id="text_205">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(349.110383 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_206">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(365.846015 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_207">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(382.581646 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_208">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_209">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_210">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_211">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_212">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_213">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 29.695043) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_214">
+    <!-- 0.92 -->
+    <g style="fill: #ffffff" transform="translate(349.110383 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_215">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(365.846015 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_216">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(382.581646 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_217">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_218">
+    <!-- 0.94 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_219">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_220">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_221">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_222">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 48.9284) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_223">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(349.110383 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_224">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(365.846015 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_225">
+    <!-- 0.91 -->
+    <g style="fill: #ffffff" transform="translate(382.581646 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_226">
+    <!-- 0.92 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_227">
+    <!-- 0.92 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_228">
+    <!-- 0.93 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_229">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_230">
+    <!-- 0.95 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_231">
+    <!-- 0.96 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 68.161757) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_232">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(349.110383 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_233">
+    <!-- 0.85 -->
+    <g style="fill: #ffffff" transform="translate(365.846015 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_234">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(382.581646 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_235">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_236">
+    <!-- 0.86 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_237">
+    <!-- 0.87 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_238">
+    <!-- 0.88 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_239">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_240">
+    <!-- 0.89 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 87.395114) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_241">
+    <!-- 0.70 -->
+    <g style="fill: #ffffff" transform="translate(349.110383 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_242">
+    <!-- 0.77 -->
+    <g style="fill: #ffffff" transform="translate(365.846015 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_243">
+    <!-- 0.82 -->
+    <g style="fill: #ffffff" transform="translate(382.581646 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_244">
+    <!-- 0.82 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_245">
+    <!-- 0.82 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_246">
+    <!-- 0.82 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-14" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_247">
+    <!-- 0.83 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_248">
+    <!-- 0.83 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_249">
+    <!-- 0.84 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 106.628471) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_250">
+    <!-- 0.64 -->
+    <g style="fill: #191919" transform="translate(349.110383 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_251">
+    <!-- 0.71 -->
+    <g style="fill: #ffffff" transform="translate(365.846015 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_252">
+    <!-- 0.78 -->
+    <g style="fill: #ffffff" transform="translate(382.581646 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_253">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_254">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_255">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_256">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_257">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_258">
+    <!-- 0.80 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 125.861828) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-12" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_259">
+    <!-- 0.58 -->
+    <g style="fill: #191919" transform="translate(349.110383 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_260">
+    <!-- 0.66 -->
+    <g style="fill: #ffffff" transform="translate(365.846015 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_261">
+    <!-- 0.73 -->
+    <g style="fill: #ffffff" transform="translate(382.581646 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_262">
+    <!-- 0.77 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_263">
+    <!-- 0.78 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_264">
+    <!-- 0.78 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_265">
+    <!-- 0.77 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_266">
+    <!-- 0.77 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_267">
+    <!-- 0.77 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 145.095185) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_268">
+    <!-- 0.49 -->
+    <g style="fill: #191919" transform="translate(349.110383 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_269">
+    <!-- 0.59 -->
+    <g style="fill: #191919" transform="translate(365.846015 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1b" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_270">
+    <!-- 0.68 -->
+    <g style="fill: #ffffff" transform="translate(382.581646 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1a" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_271">
+    <!-- 0.75 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_272">
+    <!-- 0.76 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_273">
+    <!-- 0.76 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_274">
+    <!-- 0.76 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_275">
+    <!-- 0.75 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_276">
+    <!-- 0.75 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 164.328542) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_277">
+    <!-- 0.45 -->
+    <g style="fill: #191919" transform="translate(349.110383 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_278">
+    <!-- 0.53 -->
+    <g style="fill: #191919" transform="translate(365.846015 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_279">
+    <!-- 0.63 -->
+    <g style="fill: #191919" transform="translate(382.581646 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_280">
+    <!-- 0.71 -->
+    <g style="fill: #ffffff" transform="translate(399.317278 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_281">
+    <!-- 0.74 -->
+    <g style="fill: #ffffff" transform="translate(416.052909 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_282">
+    <!-- 0.75 -->
+    <g style="fill: #ffffff" transform="translate(432.788541 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-17" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_283">
+    <!-- 0.74 -->
+    <g style="fill: #ffffff" transform="translate(449.524172 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_284">
+    <!-- 0.74 -->
+    <g style="fill: #ffffff" transform="translate(466.259804 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_285">
+    <!-- 0.74 -->
+    <g style="fill: #ffffff" transform="translate(482.995435 183.561898) scale(0.06 -0.06)">
+     <use xlink:href="#BIZ-UDGothic-12"/>
+     <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-16" transform="translate(150 0)"/>
+    </g>
+   </g>
+   <g id="text_286">
+    <!-- D13 伝播する障害 -->
+    <g style="fill: #191919" transform="translate(346.742567 11.799068) scale(0.1 -0.1)">
+     <defs>
+      <path id="BIZ-UDGothic-fff" d="M 1569 3938 
+L 1569 -609 
+L 1069 -609 
+L 1069 2959 
+Q 763 2438 384 1959 
+L 134 2438 
+Q 1044 3603 1600 5491 
+L 2100 5356 
+Q 1881 4663 1569 3938 
+z
+M 2500 147 
+Q 2513 172 2525 200 
+Q 2994 1272 3344 2656 
+L 1869 2656 
+L 1869 3109 
+L 6234 3109 
+L 6234 2656 
+L 3884 2656 
+Q 3566 1413 3025 194 
+L 3341 219 
+Q 4256 297 5225 438 
+Q 4922 1009 4538 1581 
+L 4978 1813 
+Q 5675 800 6175 -275 
+L 5709 -556 
+Q 5591 -291 5419 59 
+Q 4019 -222 2113 -397 
+L 1953 109 
+Q 2281 128 2500 147 
+z
+M 2388 5031 
+L 5684 5031 
+L 5684 4584 
+L 2388 4584 
+L 2388 5031 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-10bf" d="M 2431 1878 
+Q 2238 1753 2028 1644 
+L 1753 1994 
+Q 2788 2478 3406 3284 
+L 1991 3284 
+L 1991 3694 
+L 2888 3694 
+Q 2741 4097 2559 4409 
+L 2981 4538 
+Q 3163 4175 3300 3694 
+L 3791 3694 
+L 3791 4744 
+Q 3088 4659 2341 4609 
+L 2150 4981 
+Q 4088 5119 5372 5409 
+L 5684 5044 
+Q 4834 4872 4244 4800 
+L 4244 3694 
+L 4728 3694 
+Q 4994 4241 5163 4756 
+L 5609 4584 
+Q 5419 4144 5147 3694 
+L 6178 3694 
+L 6178 3284 
+L 4653 3284 
+Q 5288 2600 6306 2150 
+L 6025 1766 
+Q 5859 1853 5666 1969 
+L 5666 -609 
+L 5213 -609 
+L 5213 -275 
+L 2884 -275 
+L 2884 -609 
+L 2431 -609 
+L 2431 1878 
+z
+M 2875 2194 
+L 3791 2194 
+L 3791 3209 
+Q 3481 2678 2875 2194 
+z
+M 5213 109 
+L 5213 813 
+L 4238 813 
+L 4238 109 
+L 5213 109 
+z
+M 5213 1197 
+L 5213 1809 
+L 4238 1809 
+L 4238 1197 
+L 5213 1197 
+z
+M 4244 2194 
+L 5309 2194 
+Q 4625 2650 4244 3253 
+L 4244 2194 
+z
+M 2884 1809 
+L 2884 1197 
+L 3797 1197 
+L 3797 1809 
+L 2884 1809 
+z
+M 2884 813 
+L 2884 109 
+L 3797 109 
+L 3797 813 
+L 2884 813 
+z
+M 959 4238 
+L 959 5472 
+L 1434 5472 
+L 1434 4238 
+L 2003 4238 
+L 2003 3784 
+L 1434 3784 
+L 1434 2634 
+Q 1756 2772 2009 2900 
+L 2075 2472 
+Q 1781 2319 1434 2159 
+L 1434 -128 
+Q 1434 -391 1319 -500 
+Q 1206 -603 925 -603 
+Q 609 -603 366 -550 
+L 281 -78 
+Q 613 -128 813 -128 
+Q 925 -128 947 -66 
+Q 959 -34 959 19 
+L 959 1947 
+Q 541 1775 250 1672 
+L 109 2144 
+Q 531 2281 959 2444 
+L 959 3784 
+L 159 3784 
+L 159 4238 
+L 959 4238 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-18e" d="M 3581 5275 
+L 4088 5275 
+L 4088 4372 
+L 5925 4372 
+L 5925 3931 
+L 4088 3931 
+L 4088 2503 
+Q 4178 2219 4178 1897 
+Q 4178 828 3741 319 
+Q 3253 -253 2194 -488 
+L 1931 -91 
+Q 2778 75 3203 441 
+Q 3556 747 3666 1275 
+Q 3328 856 2838 856 
+Q 2328 856 2009 1175 
+Q 1681 1500 1681 2109 
+Q 1681 2491 1884 2828 
+Q 1966 2959 2078 3063 
+Q 2428 3384 2906 3384 
+Q 3281 3384 3581 3169 
+L 3581 3931 
+L 459 3931 
+L 459 4372 
+L 3581 4372 
+L 3581 5275 
+z
+M 3594 2144 
+L 3594 2247 
+Q 3594 2481 3472 2663 
+Q 3269 2963 2913 2963 
+Q 2700 2963 2519 2828 
+Q 2181 2578 2181 2113 
+Q 2181 1759 2341 1541 
+Q 2528 1278 2897 1278 
+Q 3278 1278 3478 1641 
+Q 3594 1856 3594 2144 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDGothic-1c0" d="M 1278 5006 
+L 4606 5006 
+L 4863 4616 
+Q 3213 3516 2125 2734 
+Q 2909 3034 3703 3034 
+Q 4450 3034 4950 2756 
+Q 5669 2353 5669 1478 
+Q 5669 553 4772 84 
+Q 4091 -269 3109 -269 
+Q 2409 -269 2013 -72 
+Q 1509 178 1509 694 
+Q 1509 1031 1784 1281 
+Q 2109 1578 2616 1578 
+Q 3281 1578 3653 1122 
+Q 3909 806 4006 278 
+Q 5138 613 5138 1484 
+Q 5138 2084 4691 2378 
+Q 4309 2631 3647 2631 
+Q 3119 2631 2534 2503 
+Q 2053 2397 1766 2228 
+Q 1416 2025 1031 1678 
+L 691 2075 
+Q 1469 2734 2559 3531 
+Q 3419 4156 4044 4559 
+L 1278 4559 
+L 1278 5006 
+z
+M 3550 181 
+Q 3378 1169 2622 1169 
+Q 2247 1169 2078 913 
+Q 2003 800 2003 672 
+Q 2003 388 2375 256 
+Q 2659 153 3097 153 
+Q 3294 153 3550 181 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDGothic-26"/>
+     <use xlink:href="#BIZ-UDGothic-13" transform="translate(50 0)"/>
+     <use xlink:href="#BIZ-UDGothic-15" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDGothic-2" transform="translate(150 0)"/>
+     <use xlink:href="#BIZ-UDGothic-fff" transform="translate(200 0)"/>
+     <use xlink:href="#BIZ-UDGothic-10bf" transform="translate(300 0)"/>
+     <use xlink:href="#BIZ-UDGothic-18e" transform="translate(400 0)"/>
+     <use xlink:href="#BIZ-UDGothic-1c0" transform="translate(500 0)"/>
+     <use xlink:href="#BIZ-UDGothic-d8f" transform="translate(600 0)"/>
+     <use xlink:href="#BIZ-UDGothic-954" transform="translate(700 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 502.001881 190.89928 
+L 510.656892 190.89928 
+L 510.656892 17.799068 
+L 502.001881 17.799068 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_28">
+     <g id="line2d_55">
+      <defs>
+       <path id="m03da8e9898" d="M 0 0 
+L 3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m03da8e9898" x="510.656892" y="190.89928" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_287">
+      <!-- 0.3 -->
+      <g style="fill: #666666" transform="translate(517.656892 194.858753) scale(0.09 -0.09)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-15" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#m03da8e9898" x="510.656892" y="166.170678" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_288">
+      <!-- 0.4 -->
+      <g style="fill: #666666" transform="translate(517.656892 170.130151) scale(0.09 -0.09)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-16" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_57">
+      <g>
+       <use xlink:href="#m03da8e9898" x="510.656892" y="141.442077" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_289">
+      <!-- 0.5 -->
+      <g style="fill: #666666" transform="translate(517.656892 145.401549) scale(0.09 -0.09)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-17" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#m03da8e9898" x="510.656892" y="116.713475" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_290">
+      <!-- 0.6 -->
+      <g style="fill: #666666" transform="translate(517.656892 120.672948) scale(0.09 -0.09)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-18" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#m03da8e9898" x="510.656892" y="91.984873" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_291">
+      <!-- 0.7 -->
+      <g style="fill: #666666" transform="translate(517.656892 95.944346) scale(0.09 -0.09)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-19" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#m03da8e9898" x="510.656892" y="67.256272" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_292">
+      <!-- 0.8 -->
+      <g style="fill: #666666" transform="translate(517.656892 71.215744) scale(0.09 -0.09)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1a" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_61">
+      <g>
+       <use xlink:href="#m03da8e9898" x="510.656892" y="42.52767" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_293">
+      <!-- 0.9 -->
+      <g style="fill: #666666" transform="translate(517.656892 46.487142) scale(0.09 -0.09)">
+       <use xlink:href="#BIZ-UDGothic-12"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-1b" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_62">
+      <g>
+       <use xlink:href="#m03da8e9898" x="510.656892" y="17.799068" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_294">
+      <!-- 1.0 -->
+      <g style="fill: #666666" transform="translate(517.656892 21.758541) scale(0.09 -0.09)">
+       <use xlink:href="#BIZ-UDGothic-13"/>
+       <use xlink:href="#BIZ-UDGothic-10" transform="translate(50 0)"/>
+       <use xlink:href="#BIZ-UDGothic-12" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_295">
+     <!-- 最悪時 Φ -->
+     <g style="fill: #191919" transform="translate(543.075837 124.599174) rotate(-90) scale(0.09 -0.09)">
+      <defs>
+       <path id="BIZ-UDGothic-bfb" d="M 5453 5300 
+L 5453 3384 
+L 953 3384 
+L 953 5300 
+L 5453 5300 
+z
+M 1466 4934 
+L 1466 4538 
+L 4941 4538 
+L 4941 4934 
+L 1466 4934 
+z
+M 1466 4184 
+L 1466 3731 
+L 4941 3731 
+L 4941 4184 
+L 1466 4184 
+z
+M 3009 2559 
+L 3009 -609 
+L 2528 -609 
+L 2528 153 
+Q 1491 -78 294 -200 
+L 159 250 
+Q 581 278 856 306 
+L 856 2559 
+L 159 2559 
+L 159 2963 
+L 6241 2963 
+L 6241 2559 
+L 3009 2559 
+z
+M 2528 2559 
+L 1331 2559 
+L 1331 2106 
+L 2528 2106 
+L 2528 2559 
+z
+M 2528 1753 
+L 1331 1753 
+L 1331 1294 
+L 2528 1294 
+L 2528 1753 
+z
+M 2528 947 
+L 1331 947 
+L 1331 356 
+Q 1794 413 2050 450 
+L 2528 516 
+L 2528 947 
+z
+M 4997 472 
+Q 5497 94 6253 -169 
+L 5956 -597 
+Q 5134 -259 4656 147 
+Q 4128 -313 3316 -622 
+L 3053 -219 
+Q 3572 -41 3891 156 
+Q 4081 275 4319 469 
+Q 3816 1025 3503 1784 
+L 3200 1784 
+L 3200 2169 
+L 5631 2169 
+L 5888 1925 
+Q 5547 1072 4997 472 
+z
+M 4644 784 
+Q 5013 1184 5272 1784 
+L 3959 1784 
+Q 4200 1247 4644 784 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-835" d="M 2156 4191 
+L 2156 4775 
+L 313 4775 
+L 313 5178 
+L 6088 5178 
+L 6088 4775 
+L 4134 4775 
+L 4134 4191 
+L 5691 4191 
+L 5691 2694 
+L 4134 2694 
+L 4134 2088 
+L 6184 2088 
+L 6184 1666 
+L 225 1666 
+L 225 2088 
+L 2156 2088 
+L 2156 2694 
+L 684 2694 
+L 684 4191 
+L 2156 4191 
+z
+M 2625 4191 
+L 3659 4191 
+L 3659 4775 
+L 2625 4775 
+L 2625 4191 
+z
+M 3659 2694 
+L 2625 2694 
+L 2625 2088 
+L 3659 2088 
+L 3659 2694 
+z
+M 2156 3806 
+L 1166 3806 
+L 1166 3084 
+L 2156 3084 
+L 2156 3806 
+z
+M 2625 3806 
+L 2625 3084 
+L 3659 3084 
+L 3659 3806 
+L 2625 3806 
+z
+M 4134 3806 
+L 4134 3084 
+L 5209 3084 
+L 5209 3806 
+L 4134 3806 
+z
+M 263 -141 
+Q 659 403 853 1228 
+L 1319 1094 
+Q 1134 159 713 -441 
+L 263 -141 
+z
+M 1953 1294 
+L 2453 1294 
+L 2453 225 
+Q 2453 31 2600 -13 
+Q 2741 -53 3241 -53 
+Q 3856 -53 4109 -9 
+Q 4288 22 4331 225 
+Q 4363 363 4378 750 
+L 4878 588 
+Q 4859 147 4819 -13 
+Q 4716 -388 4325 -444 
+Q 4084 -481 3284 -481 
+Q 2497 -481 2319 -447 
+Q 2066 -394 1991 -209 
+Q 1953 -109 1953 50 
+L 1953 1294 
+z
+M 5819 -244 
+Q 5372 628 4934 1159 
+L 5338 1409 
+Q 5913 734 6259 50 
+L 5819 -244 
+z
+M 3534 353 
+Q 3150 953 2809 1319 
+L 3188 1569 
+Q 3597 1159 3944 634 
+L 3534 353 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-c90" d="M 2222 4941 
+L 2222 634 
+L 825 634 
+L 825 128 
+L 366 128 
+L 366 4941 
+L 2222 4941 
+z
+M 825 4500 
+L 825 3066 
+L 1747 3066 
+L 1747 4500 
+L 825 4500 
+z
+M 825 2631 
+L 825 1088 
+L 1747 1088 
+L 1747 2631 
+L 825 2631 
+z
+M 3969 4691 
+L 3969 5472 
+L 4463 5472 
+L 4463 4691 
+L 5881 4691 
+L 5881 4269 
+L 4463 4269 
+L 4463 3397 
+L 6241 3397 
+L 6241 2969 
+L 5300 2969 
+L 5300 2131 
+L 6094 2131 
+L 6094 1703 
+L 5300 1703 
+L 5300 -81 
+Q 5300 -406 5106 -519 
+Q 4969 -600 4659 -600 
+Q 4266 -600 3975 -563 
+L 3878 -94 
+Q 4313 -153 4606 -153 
+Q 4747 -153 4784 -97 
+Q 4813 -53 4813 41 
+L 4813 1703 
+L 2484 1703 
+L 2484 2131 
+L 4813 2131 
+L 4813 2969 
+L 2363 2969 
+L 2363 3397 
+L 3969 3397 
+L 3969 4269 
+L 2644 4269 
+L 2644 4691 
+L 3969 4691 
+z
+M 3609 206 
+Q 3259 834 2888 1281 
+L 3278 1538 
+Q 3622 1147 4025 488 
+L 3609 206 
+z
+" transform="scale(0.015625)"/>
+       <path id="BIZ-UDGothic-236" d="M 2925 5025 
+L 3475 5025 
+L 3475 4288 
+Q 4341 4209 4853 3897 
+Q 5219 3675 5434 3334 
+Q 5691 2931 5691 2434 
+Q 5691 1806 5294 1341 
+Q 4731 678 3475 578 
+L 3475 -159 
+L 2925 -159 
+L 2925 578 
+Q 2059 653 1547 969 
+Q 1178 1194 966 1528 
+Q 709 1934 709 2434 
+Q 709 3059 1103 3522 
+Q 1669 4184 2925 4288 
+L 2925 5025 
+z
+M 2925 3784 
+Q 2294 3728 1913 3506 
+Q 1291 3138 1291 2428 
+Q 1291 1744 1884 1378 
+Q 2269 1141 2925 1081 
+L 2925 3784 
+z
+M 3475 3784 
+L 3475 1081 
+Q 4106 1138 4488 1359 
+Q 5109 1728 5109 2431 
+Q 5109 3122 4516 3488 
+Q 4131 3725 3475 3784 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#BIZ-UDGothic-bfb"/>
+      <use xlink:href="#BIZ-UDGothic-835" transform="translate(100 0)"/>
+      <use xlink:href="#BIZ-UDGothic-c90" transform="translate(200 0)"/>
+      <use xlink:href="#BIZ-UDGothic-2" transform="translate(300 0)"/>
+      <use xlink:href="#BIZ-UDGothic-236" transform="translate(350 0)"/>
+     </g>
+    </g>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAwAAADwCAYAAAA0JYWFAAABK0lEQVR4nO2X0W3EMAxDXw/Zf7Ju0Tmi1xl4gA6Kdfk2IYqiaeXn9++W4LuMjsMVnueNCmaI657YAyGAbpWcp1LNoyTtshpTyr6rKgWw0Hz2V3Cc+eoAlSo2H/N6YOELVAeYz+w8bzRtu6xywOAMATBNVifmkuMo2Q1w4PpjCKgDotKND0q1b/duDAFZSMkDVuk7tjfzJm0KYNxWKfNUMgUwrof7AyoZAlg4aVOViAF0v6J8gJIpJdIKlVYwrEC7rMaUTCsQVrDbGrT/A8EJc6iFspoBXtFpvuk9J71JK1RNu6IccB/4QPIZAlj5xvn0Fe7Fxn2J/s2YdmvItBBw3n1goPk8Ib19/gUi7aHq8T2QD66mUWKlW+1PjWoHuC/52Ni0OaVqpsTzk+8fZby5j1twv5kAAAAASUVORK5CYII=" id="image3cc206c547" transform="scale(1 -1) translate(0 -172.8)" x="501.84" y="-18" width="8.64" height="172.8"/>
+   <g id="LineCollection_1"/>
+   <g id="patch_6">
+    <path d="M 502.001881 190.89928 
+L 506.329387 190.89928 
+L 510.656892 190.89928 
+L 510.656892 17.799068 
+L 506.329387 17.799068 
+L 502.001881 17.799068 
+L 502.001881 190.89928 
+z
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_296">
+   <!-- [モデル計算] EXP-105(S7, N=32, 設備予算1.3, 8乱数, 合成データ+実測係数+仮定) -->
+   <g style="fill: #666666" transform="translate(278.464 226.55894) scale(0.07 -0.07)">
+    <defs>
+     <path id="BIZ-UDGothic-3d" d="M 909 5472 
+L 2753 5472 
+L 2753 4972 
+L 1409 4972 
+L 1409 -109 
+L 2753 -109 
+L 2753 -609 
+L 909 -609 
+L 909 5472 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-20d" d="M 794 4878 
+L 5359 4878 
+L 5359 4425 
+L 2709 4425 
+L 2709 2925 
+L 5866 2925 
+L 5866 2466 
+L 2709 2466 
+L 2709 769 
+Q 2709 578 2775 513 
+Q 2844 444 3084 422 
+Q 3419 394 4003 394 
+Q 4719 394 5409 441 
+L 5409 -72 
+Q 4631 -113 3950 -113 
+Q 3031 -113 2722 -50 
+Q 2369 22 2259 250 
+Q 2191 397 2191 653 
+L 2191 2466 
+L 475 2466 
+L 475 2925 
+L 2191 2925 
+L 2191 4425 
+L 794 4425 
+L 794 4878 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-1f2" d="M 378 3128 
+L 5800 3128 
+L 5800 2669 
+L 3456 2669 
+Q 3403 1359 3034 738 
+Q 2650 91 1684 -319 
+L 1356 91 
+Q 2341 478 2669 1163 
+Q 2903 1647 2938 2669 
+L 378 2669 
+L 378 3128 
+z
+M 1063 4850 
+L 4538 4850 
+L 4538 4397 
+L 1063 4397 
+L 1063 4850 
+z
+M 5191 4141 
+Q 4988 4728 4709 5178 
+L 5094 5294 
+Q 5384 4841 5581 4269 
+L 5191 4141 
+z
+M 5959 4378 
+Q 5781 4931 5478 5416 
+L 5850 5522 
+Q 6169 5050 6344 4513 
+L 5959 4378 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-216" d="M 1669 4897 
+L 2175 4897 
+L 2175 3803 
+Q 2175 2800 2103 2266 
+Q 2009 1591 1791 1150 
+Q 1416 388 650 -103 
+L 306 294 
+Q 1156 878 1431 1672 
+Q 1669 2350 1669 3784 
+L 1669 4897 
+z
+M 3225 5075 
+L 3731 5075 
+L 3731 525 
+Q 4397 838 4888 1397 
+Q 5475 2069 5747 3022 
+L 6138 2625 
+Q 5794 1609 5166 931 
+Q 4556 278 3603 -134 
+L 3225 191 
+L 3225 5075 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-af1" d="M 2794 1491 
+L 2794 -269 
+L 975 -269 
+L 975 -609 
+L 494 -609 
+L 494 1491 
+L 2794 1491 
+z
+M 975 1081 
+L 975 141 
+L 2319 141 
+L 2319 1081 
+L 975 1081 
+z
+M 4384 3341 
+L 4384 5472 
+L 4884 5472 
+L 4884 3341 
+L 6241 3341 
+L 6241 2872 
+L 4884 2872 
+L 4884 -609 
+L 4384 -609 
+L 4384 2872 
+L 3003 2872 
+L 3003 3341 
+L 4384 3341 
+z
+M 622 5209 
+L 2663 5209 
+L 2663 4806 
+L 622 4806 
+L 622 5209 
+z
+M 206 4288 
+L 3088 4288 
+L 3088 3866 
+L 206 3866 
+L 206 4288 
+z
+M 622 3347 
+L 2669 3347 
+L 2669 2944 
+L 622 2944 
+L 622 3347 
+z
+M 622 2431 
+L 2669 2431 
+L 2669 2034 
+L 622 2034 
+L 622 2431 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-3f" d="M 2291 5472 
+L 2291 -609 
+L 447 -609 
+L 447 -109 
+L 1791 -109 
+L 1791 4972 
+L 447 4972 
+L 447 5472 
+L 2291 5472 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-27" d="M 556 5025 
+L 2706 5025 
+L 2706 4538 
+L 1081 4538 
+L 1081 2747 
+L 2516 2747 
+L 2516 2266 
+L 1081 2266 
+L 1081 341 
+L 2772 341 
+L 2772 -159 
+L 556 -159 
+L 556 5025 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-3a" d="M 269 5025 
+L 838 5025 
+L 1600 2950 
+L 2369 5025 
+L 2938 5025 
+L 1925 2516 
+L 3059 -159 
+L 2456 -159 
+L 1600 2100 
+L 750 -159 
+L 147 -159 
+L 1278 2516 
+L 269 5025 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-32" d="M 519 5025 
+L 1472 5025 
+Q 2128 5025 2491 4684 
+Q 2944 4259 2944 3478 
+Q 2944 2556 2503 2178 
+Q 2116 1844 1478 1844 
+L 1050 1844 
+L 1050 -159 
+L 519 -159 
+L 519 5025 
+z
+M 1050 4550 
+L 1050 2313 
+L 1441 2313 
+Q 1953 2313 2191 2625 
+Q 2388 2891 2388 3475 
+Q 2388 4550 1484 4550 
+L 1050 4550 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-f" d="M 256 2638 
+L 2944 2638 
+L 2944 2228 
+L 256 2228 
+L 256 2638 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-a" d="M 2284 -609 
+Q 1713 -94 1347 650 
+Q 897 1566 897 2434 
+Q 897 3419 1463 4438 
+Q 1806 5050 2284 5472 
+L 2753 5472 
+Q 2331 4991 2078 4584 
+Q 1428 3547 1428 2428 
+Q 1428 1372 2009 391 
+Q 2281 -72 2753 -609 
+L 2284 -609 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-35" d="M 575 916 
+Q 959 250 1572 250 
+Q 1916 250 2131 484 
+Q 2306 675 2306 1091 
+Q 2306 1559 2034 1838 
+Q 1913 1963 1578 2203 
+L 1509 2253 
+L 1331 2381 
+Q 881 2703 734 2919 
+Q 416 3381 416 3856 
+Q 416 4384 713 4725 
+Q 1059 5119 1638 5119 
+Q 2263 5119 2753 4609 
+L 2466 4191 
+Q 2119 4638 1663 4638 
+Q 1316 4638 1128 4397 
+Q 966 4194 966 3853 
+Q 966 3428 1281 3094 
+Q 1406 2966 1638 2797 
+L 1894 2613 
+Q 2366 2269 2591 2006 
+Q 2888 1659 2888 1113 
+Q 2888 506 2556 144 
+Q 2191 -256 1581 -256 
+Q 719 -256 256 544 
+L 575 916 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-e" d="M 450 1019 
+L 1344 1019 
+L 1344 519 
+Q 1344 -263 800 -759 
+L 372 -759 
+Q 784 -353 859 134 
+L 450 134 
+L 450 1019 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-30" d="M 313 5025 
+L 953 5025 
+L 1950 2434 
+Q 2150 1913 2419 931 
+L 2450 825 
+L 2475 825 
+Q 2403 2069 2391 3206 
+L 2372 5025 
+L 2891 5025 
+L 2891 -159 
+L 2419 -159 
+L 1278 2797 
+Q 1141 3153 791 4294 
+L 747 4438 
+L 716 4438 
+Q 800 3409 813 2222 
+L 838 -159 
+L 313 -159 
+L 313 5025 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-1f" d="M 256 3322 
+L 2944 3322 
+L 2944 2913 
+L 256 2913 
+L 256 3322 
+z
+M 256 1953 
+L 2944 1953 
+L 2944 1544 
+L 256 1544 
+L 256 1953 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-e47" d="M 2528 1491 
+L 2528 -269 
+L 894 -269 
+L 894 -609 
+L 434 -609 
+L 434 1491 
+L 2528 1491 
+z
+M 894 1081 
+L 894 141 
+L 2059 141 
+L 2059 1081 
+L 894 1081 
+z
+M 3281 5216 
+L 5138 5216 
+L 5138 3609 
+Q 5138 3503 5178 3481 
+Q 5228 3450 5388 3450 
+Q 5584 3450 5628 3488 
+Q 5719 3559 5725 4231 
+L 6163 4056 
+Q 6159 3981 6156 3863 
+Q 6138 3291 5997 3153 
+Q 5853 3009 5322 3009 
+Q 4934 3009 4803 3094 
+Q 4669 3181 4669 3406 
+L 4669 4788 
+L 3734 4788 
+L 3734 4731 
+Q 3734 3944 3578 3522 
+Q 3428 3116 3006 2803 
+L 2672 3150 
+Q 2988 3353 3109 3606 
+Q 3281 3950 3281 4750 
+L 3281 5216 
+z
+M 4756 744 
+Q 5400 219 6253 -122 
+L 5956 -591 
+Q 5006 -138 4406 397 
+Q 3744 -209 2884 -616 
+L 2578 -200 
+Q 3372 103 4081 713 
+Q 3456 1384 3141 2150 
+L 2828 2150 
+L 2828 2566 
+L 5547 2566 
+L 5822 2328 
+Q 5416 1441 4756 744 
+z
+M 4422 1050 
+Q 4984 1700 5175 2150 
+L 3606 2150 
+Q 3931 1544 4422 1050 
+z
+M 550 5209 
+L 2419 5209 
+L 2419 4806 
+L 550 4806 
+L 550 5209 
+z
+M 178 4288 
+L 2744 4288 
+L 2744 3866 
+L 178 3866 
+L 178 4288 
+z
+M 550 3347 
+L 2419 3347 
+L 2419 2944 
+L 550 2944 
+L 550 3347 
+z
+M 550 2431 
+L 2419 2431 
+L 2419 2034 
+L 550 2034 
+L 550 2431 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-114f" d="M 1322 3994 
+L 1322 -609 
+L 853 -609 
+L 853 2922 
+Q 603 2444 309 2022 
+L 97 2516 
+Q 856 3681 1288 5509 
+L 1763 5394 
+Q 1566 4672 1322 3994 
+z
+M 2838 4806 
+L 2838 5472 
+L 3313 5472 
+L 3313 4806 
+L 4550 4806 
+L 4550 5472 
+L 5038 5472 
+L 5038 4806 
+L 6047 4806 
+L 6047 4416 
+L 5038 4416 
+L 5038 3775 
+L 6241 3775 
+L 6241 3378 
+L 2338 3378 
+L 2338 2534 
+Q 2338 1441 2259 859 
+Q 2159 103 1816 -519 
+L 1447 -156 
+Q 1738 381 1813 1122 
+Q 1863 1606 1863 2522 
+L 1863 3775 
+L 2838 3775 
+L 2838 4416 
+L 1875 4416 
+L 1875 4806 
+L 2838 4806 
+z
+M 4550 4416 
+L 3313 4416 
+L 3313 3775 
+L 4550 3775 
+L 4550 4416 
+z
+M 5838 2859 
+L 5838 -153 
+Q 5838 -569 5397 -569 
+Q 5078 -569 4838 -538 
+L 4741 -106 
+Q 5000 -147 5234 -147 
+Q 5341 -147 5366 -91 
+Q 5384 -53 5384 22 
+L 5384 750 
+L 4422 750 
+L 4422 -447 
+L 3981 -447 
+L 3981 750 
+L 3078 750 
+L 3078 -606 
+L 2625 -606 
+L 2625 2859 
+L 5838 2859 
+z
+M 3078 2488 
+L 3078 1997 
+L 3981 1997 
+L 3981 2488 
+L 3078 2488 
+z
+M 3078 1638 
+L 3078 1109 
+L 3981 1109 
+L 3981 1638 
+L 3078 1638 
+z
+M 5384 1109 
+L 5384 1638 
+L 4422 1638 
+L 4422 1109 
+L 5384 1109 
+z
+M 5384 1997 
+L 5384 2488 
+L 4422 2488 
+L 4422 1997 
+L 5384 1997 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-131e" d="M 2188 2088 
+L 3291 2088 
+L 3291 -525 
+L 2813 -525 
+L 2813 -166 
+L 1113 -166 
+L 1113 -606 
+L 622 -606 
+L 622 2088 
+L 1694 2088 
+L 1694 3234 
+L 153 3234 
+L 153 3681 
+L 1694 3681 
+L 1694 4641 
+L 1644 4631 
+Q 1128 4538 544 4469 
+L 344 4884 
+Q 2016 5081 3038 5434 
+L 3322 5050 
+Q 2838 4888 2188 4741 
+L 2188 3681 
+L 3725 3681 
+L 3725 3234 
+L 2188 3234 
+L 2188 2088 
+z
+M 2813 1659 
+L 1113 1659 
+L 1113 269 
+L 2813 269 
+L 2813 1659 
+z
+M 3997 5288 
+L 4497 5288 
+L 4497 288 
+Q 4497 100 4613 59 
+Q 4709 22 5078 22 
+Q 5363 22 5478 63 
+Q 5616 116 5647 316 
+Q 5694 613 5722 1241 
+L 6219 1069 
+Q 6175 275 6116 16 
+Q 6034 -344 5678 -428 
+Q 5459 -478 4956 -478 
+Q 4441 -478 4266 -403 
+Q 3997 -288 3997 109 
+L 3997 5288 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-dfe" d="M 4428 1200 
+Q 3938 2059 3713 2966 
+Q 3525 2588 3334 2291 
+L 3022 2681 
+Q 3675 3688 3988 5438 
+L 4463 5350 
+Q 4341 4766 4213 4319 
+L 6209 4319 
+L 6209 3872 
+L 5688 3872 
+L 5684 3828 
+Q 5534 2322 4975 1191 
+Q 5469 509 6284 -116 
+L 5997 -575 
+Q 5259 -19 4753 703 
+Q 4738 725 4722 747 
+Q 4166 -84 3372 -616 
+L 3053 -238 
+Q 3941 344 4428 1200 
+z
+M 4669 1672 
+Q 5081 2628 5209 3872 
+L 4072 3872 
+Q 4038 3769 3978 3606 
+Q 4172 2591 4669 1672 
+z
+M 2956 1556 
+Q 2763 925 2413 484 
+Q 2772 306 3109 128 
+L 2822 -281 
+Q 2509 -81 2097 144 
+Q 2081 131 2056 106 
+Q 1569 -325 544 -569 
+L 263 -166 
+Q 1150 9 1647 372 
+Q 1059 638 666 778 
+L 581 806 
+L 619 863 
+Q 800 1131 1031 1556 
+L 184 1556 
+L 184 1953 
+L 1222 1953 
+Q 1331 2197 1466 2534 
+L 1606 2513 
+L 1606 3497 
+Q 1134 2850 409 2422 
+L 122 2766 
+Q 822 3138 1391 3803 
+L 172 3803 
+L 172 4206 
+L 1606 4206 
+L 1606 5472 
+L 2066 5472 
+L 2066 4206 
+L 3294 4206 
+L 3294 3803 
+L 2066 3803 
+L 2066 3672 
+Q 2666 3406 3084 3144 
+L 2809 2747 
+Q 2494 3003 2066 3275 
+L 2066 2434 
+L 1903 2434 
+L 1881 2378 
+Q 1816 2203 1713 1953 
+L 3453 1953 
+L 3453 1556 
+L 2956 1556 
+z
+M 2450 1556 
+L 1534 1556 
+Q 1391 1253 1231 988 
+Q 1569 872 1975 691 
+Q 2284 1056 2450 1556 
+z
+M 788 4288 
+Q 616 4772 403 5153 
+L 781 5325 
+Q 1009 4950 1203 4469 
+L 788 4288 
+z
+M 2425 4469 
+Q 2659 4853 2828 5338 
+L 3244 5166 
+Q 3044 4659 2797 4306 
+L 2425 4469 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-bbd" d="M 1756 3463 
+L 4738 3463 
+L 4738 3028 
+L 1747 3028 
+L 1747 3456 
+Q 1191 3025 441 2656 
+L 122 3078 
+Q 1113 3519 1803 4141 
+Q 2419 4691 2869 5472 
+L 3438 5472 
+Q 4147 4516 5031 3906 
+Q 5547 3553 6284 3206 
+L 5984 2753 
+Q 4875 3325 4119 4000 
+Q 3631 4438 3169 5025 
+Q 2644 4156 1756 3463 
+z
+M 5306 2175 
+L 5306 -609 
+L 4788 -609 
+L 4788 -206 
+L 1672 -206 
+L 1672 -609 
+L 1153 -609 
+L 1153 2175 
+L 5306 2175 
+z
+M 1672 1741 
+L 1672 234 
+L 4788 234 
+L 4788 1741 
+L 1672 1741 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-e16" d="M 4369 1628 
+Q 4869 2366 5266 3372 
+L 5706 3144 
+Q 5253 2066 4584 1119 
+Q 4850 594 5206 266 
+Q 5434 56 5516 56 
+Q 5663 56 5797 1113 
+L 6244 819 
+Q 6144 138 6031 -178 
+Q 5894 -553 5619 -553 
+Q 5378 -553 5038 -294 
+Q 4613 31 4244 688 
+Q 3578 -72 2809 -575 
+L 2456 -206 
+Q 2981 128 3263 372 
+Q 3681 738 4013 1150 
+Q 3797 1647 3688 2141 
+Q 3522 2878 3459 3884 
+L 1131 3884 
+L 1131 2925 
+L 3019 2925 
+Q 2984 1241 2822 741 
+Q 2741 494 2547 397 
+Q 2397 325 2134 325 
+Q 1938 325 1556 363 
+L 1478 372 
+L 1388 853 
+Q 1750 794 2056 794 
+Q 2272 794 2331 928 
+Q 2375 1028 2419 1344 
+Q 2494 1888 2513 2484 
+L 1131 2484 
+Q 1128 2425 1128 2328 
+Q 1116 1131 931 388 
+Q 813 -94 569 -531 
+L 166 -178 
+Q 450 366 547 1091 
+Q 625 1694 625 2619 
+L 625 4331 
+L 3434 4331 
+L 3428 4506 
+Q 3406 4959 3397 5469 
+L 3897 5469 
+Q 3903 4841 3934 4331 
+L 6047 4331 
+L 6047 3884 
+L 3963 3884 
+Q 4072 2450 4369 1628 
+z
+M 5172 4372 
+Q 4703 4953 4378 5228 
+L 4769 5466 
+Q 5169 5144 5575 4647 
+L 5172 4372 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-7c" d="M 488 2797 
+L 5881 2797 
+L 5881 2303 
+L 488 2303 
+L 488 2797 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-1ea" d="M 5203 4538 
+L 5550 4238 
+Q 5138 2306 4163 1231 
+Q 3644 659 2831 216 
+Q 2231 -113 1538 -306 
+L 1275 141 
+Q 2922 603 3803 1588 
+Q 2988 2334 2125 2844 
+L 2422 3206 
+Q 3356 2675 4109 1991 
+Q 4778 3003 4975 4084 
+L 2669 4084 
+Q 1956 2950 950 2319 
+L 609 2675 
+Q 1144 2991 1578 3447 
+Q 2363 4263 2684 5253 
+L 3175 5125 
+L 3166 5103 
+Q 3031 4766 2919 4538 
+L 5203 4538 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-d" d="M 1397 4353 
+L 1806 4353 
+L 1806 2638 
+L 2944 2638 
+L 2944 2228 
+L 1806 2228 
+L 1806 513 
+L 1397 513 
+L 1397 2228 
+L 256 2228 
+L 256 2638 
+L 1397 2638 
+L 1397 4353 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-cb2" d="M 3425 4372 
+L 3425 3725 
+L 5216 3725 
+L 5216 3328 
+L 3425 3328 
+L 3425 2741 
+L 5547 2741 
+L 5547 2344 
+L 3425 2344 
+L 3425 1716 
+L 6238 1716 
+L 6238 1300 
+L 3569 1300 
+Q 3919 809 4613 431 
+Q 5253 78 6169 -109 
+L 5888 -563 
+Q 4888 -347 4119 181 
+Q 3534 584 3219 1103 
+Q 2653 -203 550 -594 
+L 288 -166 
+Q 2297 144 2822 1300 
+L 159 1300 
+L 159 1716 
+L 2931 1716 
+L 2931 2344 
+L 856 2344 
+L 856 2741 
+L 2931 2741 
+L 2931 3328 
+L 1178 3328 
+L 1178 3725 
+L 2931 3725 
+L 2931 4372 
+L 947 4372 
+L 947 3553 
+L 447 3553 
+L 447 4775 
+L 2931 4775 
+L 2931 5472 
+L 3425 5472 
+L 3425 4775 
+L 5931 4775 
+L 5931 3553 
+L 5438 3553 
+L 5438 4372 
+L 3425 4372 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-ed0" d="M 3897 5159 
+L 3897 1031 
+L 1953 1031 
+L 1953 5159 
+L 3897 5159 
+z
+M 2388 4744 
+L 2388 3916 
+L 3469 3916 
+L 3469 4744 
+L 2388 4744 
+z
+M 2388 3519 
+L 2388 2700 
+L 3469 2700 
+L 3469 3519 
+L 2388 3519 
+z
+M 2388 2322 
+L 2388 1447 
+L 3469 1447 
+L 3469 2322 
+L 2388 2322 
+z
+M 1184 4103 
+Q 775 4647 309 5056 
+L 653 5375 
+Q 1091 5025 1544 4459 
+L 1184 4103 
+z
+M 1006 2478 
+Q 544 3066 103 3450 
+L 450 3781 
+Q 900 3403 1363 2847 
+L 1006 2478 
+z
+M 206 -213 
+Q 731 603 1178 1953 
+L 1581 1678 
+Q 1188 394 616 -581 
+L 206 -213 
+z
+M 3778 -384 
+Q 3531 166 3156 703 
+L 3509 916 
+Q 3897 425 4181 -116 
+L 3778 -384 
+z
+M 4438 4775 
+L 4897 4775 
+L 4897 916 
+L 4438 916 
+L 4438 4775 
+z
+M 1513 -244 
+Q 1975 191 2278 897 
+L 2675 684 
+Q 2334 -109 1869 -569 
+L 1513 -244 
+z
+M 5541 5325 
+L 6016 5325 
+L 6016 -13 
+Q 6016 -309 5853 -428 
+Q 5722 -525 5394 -525 
+Q 4978 -525 4638 -488 
+L 4556 -19 
+Q 5088 -63 5331 -63 
+Q 5475 -63 5513 6 
+Q 5541 53 5541 153 
+L 5541 5325 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-ad2" d="M 3328 2563 
+L 3288 2606 
+Q 2706 3188 2106 3634 
+L 2431 3969 
+Q 2588 3844 2731 3725 
+Q 3175 4119 3650 4731 
+Q 2641 4609 2150 4575 
+L 1941 4966 
+Q 3894 5113 5391 5459 
+L 5716 5094 
+Q 4775 4891 3769 4747 
+L 4147 4550 
+Q 3556 3909 3031 3459 
+Q 3384 3134 3650 2853 
+Q 4428 3575 4959 4178 
+L 5372 3909 
+Q 4522 3034 3528 2213 
+Q 3566 2216 3600 2216 
+Q 4413 2247 5344 2341 
+Q 5153 2609 4897 2906 
+L 5269 3122 
+Q 5816 2547 6228 1806 
+L 5844 1544 
+Q 5709 1794 5581 1991 
+Q 5125 1925 4541 1875 
+L 4194 1844 
+L 4194 -609 
+L 3706 -609 
+L 3706 1800 
+L 3456 1781 
+Q 2838 1734 1953 1691 
+L 1797 2144 
+Q 2434 2163 2894 2184 
+Q 3044 2309 3328 2563 
+z
+M 1500 3953 
+L 1500 -609 
+L 1013 -609 
+L 1013 2956 
+L 997 2931 
+Q 716 2434 359 1966 
+L 116 2450 
+Q 659 3169 1034 4069 
+Q 1288 4675 1525 5516 
+L 2013 5381 
+Q 1753 4541 1500 3953 
+z
+M 1825 -19 
+Q 2369 575 2675 1434 
+L 3116 1259 
+Q 2738 241 2206 -341 
+L 1825 -19 
+z
+M 5716 -184 
+Q 5253 688 4741 1319 
+L 5131 1556 
+Q 5675 909 6138 103 
+L 5716 -184 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-902" d="M 1525 3956 
+L 1525 -609 
+L 1031 -609 
+L 1031 2953 
+Q 1016 2928 994 2891 
+Q 747 2447 366 1959 
+L 128 2438 
+Q 675 3169 1053 4056 
+Q 1322 4684 1556 5516 
+L 2038 5388 
+Q 1784 4563 1525 3956 
+z
+M 2900 4622 
+L 2900 3419 
+L 5613 3419 
+L 5875 3209 
+Q 5581 2141 5203 1475 
+Q 5006 1131 4791 856 
+Q 5394 275 6278 -125 
+L 5984 -588 
+Q 5084 -128 4478 494 
+Q 3894 -119 2981 -619 
+L 2663 -209 
+Q 3469 153 4019 694 
+Q 4084 756 4172 850 
+Q 3472 1756 3166 2984 
+L 2900 2984 
+Q 2900 1791 2763 1009 
+Q 2609 131 2169 -553 
+L 1791 -197 
+Q 2197 444 2322 1384 
+Q 2413 2044 2413 3028 
+L 2413 5063 
+L 6100 5063 
+L 6100 4622 
+L 2900 4622 
+z
+M 4475 1213 
+Q 5031 1953 5306 2984 
+L 3616 2984 
+Q 3900 1941 4475 1213 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-fca" d="M 3456 119 
+Q 3903 34 4366 34 
+L 6259 34 
+Q 6138 -191 6094 -441 
+L 4294 -441 
+Q 3081 -441 2325 38 
+Q 1806 366 1453 922 
+Q 1128 88 538 -563 
+L 191 -172 
+Q 1066 781 1344 2400 
+L 1834 2291 
+Q 1741 1822 1628 1425 
+Q 2131 559 2950 266 
+L 2950 2997 
+L 1216 2997 
+L 1216 3438 
+L 5172 3438 
+L 5172 2997 
+L 3456 2997 
+L 3456 1913 
+L 5625 1913 
+L 5625 1484 
+L 3456 1484 
+L 3456 119 
+z
+M 3428 4716 
+L 5906 4716 
+L 5906 3366 
+L 5400 3366 
+L 5400 4281 
+L 991 4281 
+L 991 3366 
+L 491 3366 
+L 491 4716 
+L 2922 4716 
+L 2922 5472 
+L 3428 5472 
+L 3428 4716 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDGothic-b" d="M 447 -609 
+Q 866 -128 1122 281 
+Q 1772 1316 1772 2428 
+Q 1772 3491 1191 4472 
+Q 919 4928 447 5472 
+L 916 5472 
+Q 1488 4953 1853 4213 
+Q 2303 3297 2303 2431 
+Q 2303 1447 1734 428 
+Q 1394 -188 916 -609 
+L 447 -609 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#BIZ-UDGothic-3d"/>
+    <use xlink:href="#BIZ-UDGothic-20d" transform="translate(50 0)"/>
+    <use xlink:href="#BIZ-UDGothic-1f2" transform="translate(150 0)"/>
+    <use xlink:href="#BIZ-UDGothic-216" transform="translate(250 0)"/>
+    <use xlink:href="#BIZ-UDGothic-af1" transform="translate(350 0)"/>
+    <use xlink:href="#BIZ-UDGothic-c4d" transform="translate(450 0)"/>
+    <use xlink:href="#BIZ-UDGothic-3f" transform="translate(550 0)"/>
+    <use xlink:href="#BIZ-UDGothic-2" transform="translate(600 0)"/>
+    <use xlink:href="#BIZ-UDGothic-27" transform="translate(650 0)"/>
+    <use xlink:href="#BIZ-UDGothic-3a" transform="translate(700 0)"/>
+    <use xlink:href="#BIZ-UDGothic-32" transform="translate(750 0)"/>
+    <use xlink:href="#BIZ-UDGothic-f" transform="translate(800 0)"/>
+    <use xlink:href="#BIZ-UDGothic-13" transform="translate(850 0)"/>
+    <use xlink:href="#BIZ-UDGothic-12" transform="translate(900 0)"/>
+    <use xlink:href="#BIZ-UDGothic-17" transform="translate(950 0)"/>
+    <use xlink:href="#BIZ-UDGothic-a" transform="translate(1000 0)"/>
+    <use xlink:href="#BIZ-UDGothic-35" transform="translate(1050 0)"/>
+    <use xlink:href="#BIZ-UDGothic-19" transform="translate(1100 0)"/>
+    <use xlink:href="#BIZ-UDGothic-e" transform="translate(1150 0)"/>
+    <use xlink:href="#BIZ-UDGothic-2" transform="translate(1200 0)"/>
+    <use xlink:href="#BIZ-UDGothic-30" transform="translate(1250 0)"/>
+    <use xlink:href="#BIZ-UDGothic-1f" transform="translate(1300 0)"/>
+    <use xlink:href="#BIZ-UDGothic-15" transform="translate(1350 0)"/>
+    <use xlink:href="#BIZ-UDGothic-14" transform="translate(1400 0)"/>
+    <use xlink:href="#BIZ-UDGothic-e" transform="translate(1450 0)"/>
+    <use xlink:href="#BIZ-UDGothic-2" transform="translate(1500 0)"/>
+    <use xlink:href="#BIZ-UDGothic-e47" transform="translate(1550 0)"/>
+    <use xlink:href="#BIZ-UDGothic-114f" transform="translate(1650 0)"/>
+    <use xlink:href="#BIZ-UDGothic-12eb" transform="translate(1750 0)"/>
+    <use xlink:href="#BIZ-UDGothic-c4d" transform="translate(1850 0)"/>
+    <use xlink:href="#BIZ-UDGothic-13" transform="translate(1950 0)"/>
+    <use xlink:href="#BIZ-UDGothic-10" transform="translate(2000 0)"/>
+    <use xlink:href="#BIZ-UDGothic-15" transform="translate(2050 0)"/>
+    <use xlink:href="#BIZ-UDGothic-e" transform="translate(2100 0)"/>
+    <use xlink:href="#BIZ-UDGothic-2" transform="translate(2150 0)"/>
+    <use xlink:href="#BIZ-UDGothic-1a" transform="translate(2200 0)"/>
+    <use xlink:href="#BIZ-UDGothic-131e" transform="translate(2250 0)"/>
+    <use xlink:href="#BIZ-UDGothic-dfe" transform="translate(2350 0)"/>
+    <use xlink:href="#BIZ-UDGothic-e" transform="translate(2450 0)"/>
+    <use xlink:href="#BIZ-UDGothic-2" transform="translate(2500 0)"/>
+    <use xlink:href="#BIZ-UDGothic-bbd" transform="translate(2550 0)"/>
+    <use xlink:href="#BIZ-UDGothic-e16" transform="translate(2650 0)"/>
+    <use xlink:href="#BIZ-UDGothic-1f2" transform="translate(2750 0)"/>
+    <use xlink:href="#BIZ-UDGothic-7c" transform="translate(2850 0)"/>
+    <use xlink:href="#BIZ-UDGothic-1ea" transform="translate(2950 0)"/>
+    <use xlink:href="#BIZ-UDGothic-d" transform="translate(3050 0)"/>
+    <use xlink:href="#BIZ-UDGothic-cb2" transform="translate(3100 0)"/>
+    <use xlink:href="#BIZ-UDGothic-ed0" transform="translate(3200 0)"/>
+    <use xlink:href="#BIZ-UDGothic-ad2" transform="translate(3300 0)"/>
+    <use xlink:href="#BIZ-UDGothic-dfe" transform="translate(3400 0)"/>
+    <use xlink:href="#BIZ-UDGothic-d" transform="translate(3500 0)"/>
+    <use xlink:href="#BIZ-UDGothic-902" transform="translate(3550 0)"/>
+    <use xlink:href="#BIZ-UDGothic-fca" transform="translate(3650 0)"/>
+    <use xlink:href="#BIZ-UDGothic-b" transform="translate(3750 0)"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf69159ed33">
+   <rect x="33.50024" y="17.799068" width="150.620684" height="173.100212"/>
+  </clipPath>
+  <clipPath id="p5fdec08c8f">
+   <rect x="190.121404" y="17.799068" width="150.620684" height="173.100212"/>
+  </clipPath>
+  <clipPath id="pafde1bf487">
+   <rect x="346.742567" y="17.799068" width="150.620684" height="173.100212"/>
+  </clipPath>
+ </defs>
+</svg>

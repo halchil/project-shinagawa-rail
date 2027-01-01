@@ -1,0 +1,27 @@
+{
+  "field_area_m2": 1015.12,
+  "vertical_farm": {
+    "power_kw": 7.33307,
+    "canopy_m2": 21.9553,
+    "land_m2": 2.19553,
+    "capex_k": 32.9329
+  },
+  "rock_t_per_capita_base": 285.714,
+  "rock_limiting": "cu",
+  "crust": {
+    "fe": 0.0392,
+    "al": 0.0815,
+    "cu": 2.8e-05,
+    "p": 0.000655,
+    "ag": 5.3e-08
+  },
+  "per_element_rock_t": {
+    "al": 0.368098,
+    "cu": 285.714,
+    "p": 6.10687,
+    "ag": 94.3396,
+    "fe": 22.1661
+  },
+  "kanto_q_max": 19.074,
+  "kanto_heat_gw": 618.457
+}

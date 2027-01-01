@@ -1,0 +1,55 @@
+{
+  "experiment": "EXP-104",
+  "title": "文明細胞数と機能維持",
+  "data_class": "合成データ(接続・配置)+実測係数+仮定",
+  "settings": {
+    "N": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "excluded": "S0 の N≥512(辺数が13万を超え計算負荷が大きい)"
+  },
+  "run_at": "2026-12-31T05:30:06+00:00",
+  "config_sha256": {
+    "baseline.yaml": "b247c3c0ac95bd48",
+    "hypotheses_001.yaml": "1f3ec1eb209fd76b",
+    "multicell.yaml": "346d2e256987040f",
+    "parameters.yaml": "88f697631fccf78c",
+    "scenarios/scenarios.yaml": "75343d103967dc7f"
+  },
+  "data_sha256": {
+    "D001": "ac0b35c89a09e99e",
+    "D002": "8cf5ed3d1b7d7dda",
+    "D003": "0d5b270867d604f4",
+    "D004": "e6655a8fb8317bb3",
+    "D010": "1c044be3b06a93e0",
+    "D011": "5830bca1ae6df9ec",
+    "D012": "f661173c30eb1316",
+    "D013": "c8e7d4375a85d663",
+    "D014": "b783ff55222b5de2",
+    "D015": "38c550c136ac053f",
+    "D016": "14516a08a2565c0d",
+    "D017": "d61281cefb18c447",
+    "D018": "0a79c1d220ef4d4e",
+    "D019": "90561c87deb7d691",
+    "D020": "3b951db3c22b667f"
+  },
+  "python": "3.13.18",
+  "os": "Windows",
+  "packages": {
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "networkx": "3.7",
+    "shinagawa-rail": "0.1.0"
+  }
+}

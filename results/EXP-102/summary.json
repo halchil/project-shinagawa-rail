@@ -1,0 +1,20 @@
+{
+  "rank_corr_catchment": {
+    "scale_multiplier": 0.756156,
+    "fixed_share": 0.0779167,
+    "knowledge_staff": 0.313564,
+    "energy_intensity": -0.0681935,
+    "electrification": -0.147277,
+    "automation": -0.00613633,
+    "pv_capex": 0.0240894,
+    "density": 0.0810795,
+    "cost": -0.396672
+  },
+  "share_excess16_over5pct": 1.0,
+  "catchment_q05_50_95": [
+    12.3457,
+    50.0,
+    166.667
+  ],
+  "share_integrated_worse5": 0.616667
+}

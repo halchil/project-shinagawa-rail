@@ -1,0 +1,51 @@
+[
+ {
+  "tag": "all, seed 2",
+  "total": 5.74448082534876,
+  "junction_prediction": 5.744480825839558,
+  "abs_integral": 5042.5396584140535,
+  "diff": -4.907976247636725e-10
+ },
+ {
+  "tag": "all, seed 3",
+  "total": -3.0778753647015895,
+  "junction_prediction": -3.0778753633758065,
+  "abs_integral": 5029.504625207159,
+  "diff": -1.3257830389079572e-09
+ },
+ {
+  "tag": "all, seed 4",
+  "total": -5.362200438111767,
+  "junction_prediction": -5.362200437427683,
+  "abs_integral": 6707.291745824253,
+  "diff": -6.840839006372335e-10
+ },
+ {
+  "tag": "all, seed 5",
+  "total": -2.916579873653479,
+  "junction_prediction": -2.916579875136411,
+  "abs_integral": 8469.2324657583,
+  "diff": 1.4829319994191792e-09
+ },
+ {
+  "tag": "all, seed 6",
+  "total": -7.869760823431281,
+  "junction_prediction": -7.869760822940668,
+  "abs_integral": 6849.294383609704,
+  "diff": -4.906128836523749e-10
+ },
+ {
+  "tag": "all, seed 2, L=0.5",
+  "total": 5.7444808257138655,
+  "junction_prediction": 5.744480825839558,
+  "abs_integral": 5037.854298126535,
+  "diff": -1.2569234542070262e-10
+ },
+ {
+  "tag": "all, seed 2, L=0.25",
+  "total": 5.744480825807792,
+  "junction_prediction": 5.744480825839558,
+  "abs_integral": 5036.727471092668,
+  "diff": -3.176570118057498e-11
+ }
+]

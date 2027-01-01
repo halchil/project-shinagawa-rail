@@ -1,0 +1,11 @@
+{
+  "id": "D010",
+  "file": "wb_SP.POP.TOTL.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: SP.POP.TOTL 総人口 [人]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:25+00:00",
+  "bytes": 1337501,
+  "sha256": "1c044be3b06a93e0d54aef96f1e1a2e03e9b59ec3353a214615b2251882c2273"
+}

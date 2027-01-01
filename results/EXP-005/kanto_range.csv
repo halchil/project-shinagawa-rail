@@ -1,0 +1,13 @@
+scenario,q,irrigation_m,status,P_min_m,P_max_m,E_gw_at_max,vf_share_at_max,area_constraint
+S1,0.7,0.9,infeasible,,,,,
+S1,0.7,0.3,optimal,8.64764,14.9405,38.643,0,land
+S1,0.9,0.9,infeasible,,,,,
+S1,0.9,0.3,infeasible,,,,,
+S3,0.9,0.9,infeasible,,,,,
+S3,0.9,0.3,optimal,16.6762,17.4112,52.4063,0,land
+S2,1,0.9,optimal,5.1357,8.55087,43.179,0,water
+S2,1,0.3,optimal,5.1357,13.2724,63.2083,0,land
+S7,1,0.9,optimal,4.53879,31.7347,417.262,1,"heat,land"
+S7,1,0.3,optimal,4.53879,31.7347,417.262,1,"heat,land"
+S8b,1,0.9,optimal,4.64848,30.2901,417.464,1,"heat,land"
+S8b,1,0.3,optimal,4.64848,30.2901,417.464,1,"heat,land"

@@ -1,0 +1,9 @@
+threshold,scenario,q,scale_observed,P_m
+0.5,S1,0.7,True,2.09638
+0.5,S7,1,True,1.16732
+0.6,S1,0.7,True,5.5326
+0.6,S7,1,True,2.92857
+0.7,S1,0.7,True,8.64764
+0.7,S7,1,True,4.53879
+0.8,S1,0.7,False,
+0.8,S7,1,False,

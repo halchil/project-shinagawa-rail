@@ -1,0 +1,11 @@
+{
+  "id": "D001",
+  "file": "wiod2016_niots.zip",
+  "url": "https://dataverse.nl/api/access/datafile/199099",
+  "license": "CC BY 4.0",
+  "title": "WIOD 2016 Release: National Input-Output Tables",
+  "doi": "10.34894/PJ2M1C",
+  "retrieved_at": "2026-12-31T03:15:08+00:00",
+  "bytes": 68437603,
+  "sha256": "ac0b35c89a09e99e67ea67324b0f7c107b0ffb709b27d4088fe548215e64c583"
+}

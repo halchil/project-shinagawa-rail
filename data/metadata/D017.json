@@ -1,0 +1,11 @@
+{
+  "id": "D017",
+  "file": "wb_ER.H2O.FWTL.K3.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWTL.K3?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: ER.H2O.FWTL.K3 年間淡水取水量 [10^9 m3]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:31+00:00",
+  "bytes": 1628382,
+  "sha256": "d61281cefb18c447f849d95960229e6018add17e668044c9359999f945033182"
+}

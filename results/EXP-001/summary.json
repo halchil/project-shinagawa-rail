@@ -1,0 +1,20 @@
+{
+  "rho_A_domestic": 0.471703,
+  "rho_A_total": 0.613717,
+  "rho_A_20": 0.500632,
+  "rho_reproduction_20": 0.591065,
+  "depreciation": 0.0732046,
+  "employment_actual_m": 61.2339,
+  "employment_autarky_dta_m": 62.729,
+  "labour_per_capita_needed": 0.455039,
+  "labour_per_capita_supply": 0.481111,
+  "labour_per_capita_supply_model_sectors": 0.479537,
+  "trade_goods_bn": {
+    "exp": 797.444,
+    "imp": 623.628
+  },
+  "mining_import_share": 0.874067,
+  "elec_total_gw": 106.217,
+  "fuel_total_gw": 350.276,
+  "feedstock_gw": 44.8898
+}

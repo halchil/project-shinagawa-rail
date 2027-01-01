@@ -1,0 +1,40 @@
+{
+ "momenta": {
+  "image:P_N": {
+   "offshell": "4*u*(-2*alpha*u + 2*alpha + r**2)/r",
+   "onshell": "-4*(lambda - 1)*(2*alpha*lambda + r**2)/r",
+   "latex": "- \\frac{4 \\left(\\lambda - 1\\right) \\left(2 \\alpha \\lambda + r^{2}\\right)}{r}"
+  },
+  "image:P_R": {
+   "offshell": "4*u*(-2*alpha*r*u**2*u1 + 2*alpha*r*u1 + 2*alpha*u**3 - 4*alpha*u**2 + 2*alpha*u + r**3*u1 + r**2*u)/r**2",
+   "onshell": "2*(3*alpha*lambda**4 - 4*alpha*lambda**3 + lambda**2*r**2 - 2*lambda*r**2 + 2*r**2)/r**2",
+   "latex": "\\frac{2 \\left(3 \\alpha \\lambda^{4} - 4 \\alpha \\lambda^{3} + \\lambda^{2} r^{2} - 2 \\lambda r^{2} + 2 r^{2}\\right)}{r^{2}}"
+  },
+  "image:P_phi": {
+   "offshell": "-2*u*(-4*alpha*r*u**3*u1 + 4*alpha*r*u*u1 + alpha*u**4 - 2*alpha*u**2 + alpha + 2*r**3*u*u1 + r**2*u**2 - r**2)/(r**2*(u - 1))",
+   "onshell": "0",
+   "latex": "0"
+  },
+  "seed_raw:P_N": {
+   "offshell": "4*alpha*(u - 1)*(-u**2*log(u**2 - 2*u + 1) + u**2*log(2) + u**2 - 2*u + log(u**2 - 2*u + 1) - 1 - log(2))/r",
+   "onshell": "-4*alpha*lambda*(-2*lambda**2*log(lambda) + lambda**2*log(2) + lambda**2 + 4*lambda*log(lambda) - 2*lambda*log(2) - 2)/r",
+   "latex": "- \\frac{4 \\alpha \\lambda \\left(- 2 \\lambda^{2} \\log{\\left(\\lambda \\right)} + \\lambda^{2} \\log{\\left(2 \\right)} + \\lambda^{2} + 4 \\lambda \\log{\\left(\\lambda \\right)} - 2 \\lambda \\log{\\left(2 \\right)} - 2\\right)}{r}"
+  },
+  "seed_raw:P_R": {
+   "offshell": "8*alpha*u*(u - 1)*(-r*u*u1*log(u**2 - 2*u + 1) + r*u*u1*log(2) - 2*r*u1 + u**2 - 1)/r**2",
+   "onshell": "-4*alpha*lambda**2*(lambda - 2)*(-2*alpha*lambda**3*log(lambda) + alpha*lambda**3*log(2) + 4*alpha*lambda**3 + 6*alpha*lambda**2*log(lambda) - 10*alpha*lambda**2 - 3*alpha*lambda**2*log(2) - 4*alpha*lambda*log(lambda) + 2*alpha*lambda*log(2) + 4*alpha*lambda - 2*lambda*r**2*log(lambda) - 2*lambda*r**2 + lambda*r**2*log(2) + 2*r**2*log(lambda) - r**2*log(2) + 4*r**2)/(r**2*(-2*alpha*lambda**2 + 4*alpha*lambda + r**2))",
+   "latex": "- \\frac{4 \\alpha \\lambda^{2} \\left(\\lambda - 2\\right) \\left(- 2 \\alpha \\lambda^{3} \\log{\\left(\\lambda \\right)} + \\alpha \\lambda^{3} \\log{\\left(2 \\right)} + 4 \\alpha \\lambda^{3} + 6 \\alpha \\lambda^{2} \\log{\\left(\\lambda \\right)} - 10 \\alpha \\lambda^{2} - 3 \\alpha \\lambda^{2} \\log{\\left(2 \\right)} - 4 \\alpha \\lambda \\log{\\left(\\lambda \\right)} + 2 \\alpha \\lambda \\log{\\left(2 \\right)} + 4 \\alpha \\lambda - 2 \\lambda r^{2} \\log{\\left(\\lambda \\right)} - 2 \\lambda r^{2} + \\lambda r^{2} \\log{\\left(2 \\right)} + 2 r^{2} \\log{\\left(\\lambda \\right)} - r^{2} \\log{\\left(2 \\right)} + 4 r^{2}\\right)}{r^{2} \\left(- 2 \\alpha \\lambda^{2} + 4 \\alpha \\lambda + r^{2}\\right)}"
+  }
+ },
+ "printed_over_derived": {
+  "G4": "1/(sqrt(-1/(sqrt(2)*b1*y - 1))*sqrt(-sqrt(2)*b1*y + 1))",
+  "G5X": "(-1/(sqrt(2)*b1*y - 1))**(5/2)*sqrt(-sqrt(2)*b1*y + 1)*(2*b1**2*y**2 - 2*sqrt(2)*b1*y + 1)",
+  "F4": "(-1/(sqrt(2)*b1*y - 1))**(5/2)*sqrt(-sqrt(2)*b1*y + 1)*(4*sqrt(2)*b1**3*y**3 - 10*b1**2*y**2 + 4*sqrt(2)*b1*y - 1)/(2*sqrt(2)*b1*y - 1)",
+  "F5": "sqrt(2)*y**2*(-1/(sqrt(2)*b1*y - 1))**(7/2)*(4*b1*y - sqrt(2))*(-sqrt(2)*b1*y + 1)**(7/2)/(2*(2*sqrt(2)*b1*y - 1))",
+  "G2": "1/(sqrt(-1/(sqrt(2)*b1*y - 1))*sqrt(-sqrt(2)*b1*y + 1))",
+  "G3X": "(-1/(sqrt(2)*b1*y - 1))**(5/2)*sqrt(-sqrt(2)*b1*y + 1)*(2*b1**2*y**2 - 2*sqrt(2)*b1*y + 1)",
+  "F5_degeneracy": "y**2",
+  "G3_integral": "1",
+  "G5_integral": "1"
+ }
+}

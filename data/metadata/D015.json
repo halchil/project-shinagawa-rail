@@ -1,0 +1,11 @@
+{
+  "id": "D015",
+  "file": "wb_EG.USE.ELEC.KH.PC.json",
+  "license": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&date=2000:2024&per_page=20000",
+  "title": "World Bank WDI: EG.USE.ELEC.KH.PC 一人当たり電力消費量 [kWh/人]",
+  "doi": "",
+  "retrieved_at": "2026-12-31T03:15:27+00:00",
+  "bytes": 1584554,
+  "sha256": "38c550c136ac053fc3c413fe39e8834d59ee880cc5e80cae99b1b8a796da1724"
+}

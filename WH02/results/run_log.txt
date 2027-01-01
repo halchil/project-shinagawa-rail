@@ -1,0 +1,63 @@
+$ python code/model_a.py  (終了コード 0, 3 秒)
+{'K': '1 - 6*y', 'G': '1 - 2*y', 'space_xx': '1 - 6*y', 'rho': '-y*(3*y - 1)', 't_005': 8.819171036881968, 'amplitude_forward': 'c2*s**2', 'uv_P': 'X**2/lambda + X*v**2', 'uv_cs': 0.8451542547285166, 'Lambda_eV': 164.28855324452687, 'charge_gain': 0.5829073451869096, 'charge_energy': 25.41572542239407, 'charge_mass_msun': 320340104832.77954, 'hubble_yr': np.float64(15.811388300841896)}
+
+$ python code/model_b.py  (終了コード 0, 4 秒)
+{'h': '[[-1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]', 'K_ss': '1/R', 'rho': '2/R', 'ps': '0', 'pz': '-2/R', 'series': 'theta**4/1920 - theta**2/24 + 1', 'R_pi': 3.183098861837907, 't_pi': np.float64(6.366197726457148), 'gain_pi': np.float64(3.6338022733295645), 'ratio_err': np.float64(2.9171176585407466e-10), 't_half': np.float64(9.003163161571521), 'gain_half': np.float64(0.9968368382518236), 'gw_theta': 1.3160273352281224e-07, 'gw_Rmin_ly': 644368516762613.5, 'gw_gain_10ly_s': 3.166825251780435e-21, 'tail_pde_ok': True, 'pre_cone': 0.0, 'tail_t2': 0.0032452048756296263, 'build_best': 0.0}
+
+$ python code/model_c.py  (終了コード 0, 10 秒)
+{'phi': 'sqrt(2)*atan(ell/a)/sqrt(kappa)', 'ricci': '-2*a**2/(a**2 + ell**2)**2', 'kretschmann': '12*a**4/(a**8 + 4*a**6*ell**2 + 6*a**4*ell**4 + 4*a**2*ell**6 + ell**8)', 'rho': '-a**2/(kappa*(a**2 + ell**2)**2)', 'pr': '-a**2/(kappa*(a**2 + ell**2)**2)', 'pt': 'a**2/(kappa*(a**2 + ell**2)**2)', 'anec': '-pi/(a*kappa)', 'total': '-4*pi**2*a/kappa', 'area2': '8*pi', 'rho0': -4.815453886722423e+38, 'nec0': -9.630907773444846e+38, 'anec_si': -1.5128194554227582e+41, 'total_kg': -2.1152200731877265e+29, 'total_msun': -0.10637425121765612, 'kret0': 1.2e-07, 'lam': 1.1819697305187646, 'lam_time': 1.1819744701005535, 'W': '-3/(x**2 + 1)**2', 'n_unstable': 1, 'lam_matrix': 1.1819735560096654, 'T_unstable': 0.8460453547834103, 'tau_100m_us': 0.28221035326492777, 'sigma': '2*(-L**2 + L*sqrt(L**2 + a**2) - a**2)/(kappa*(L**2 + a**2)**(3/2))', 'p_shell': '(L**2 - L*sqrt(L**2 + a**2) + a**2)/(kappa*(L**2 + a**2)**(3/2))', 'Mshell': '8*pi*(-L**2 + L*sqrt(L**2 + a**2) - a**2)/(kappa*sqrt(L**2 + a**2))', 'Mbulk': '-8*pi*a*atan(L/a)/kappa', 'eps_human': 5.198312188383065e-28, 'coll_100m_us': np.float64(17.729596951786554), 'cross_100m_s': np.float64(0.9032015115038214), 'vmax_100m': np.float64(221.43452756960295), 'a_min_human_m': 4356258.171931929, 'mass_min_human_msun': 4633.937011500543, 'v_min_human': np.float64(9641270.072276676), 'delta_L1ly': 8.0}
+
+$ python code/model_c2.py  (終了コード 0, 14 秒)
+s_ratio': np.float64(1.2002852169084282), 'rs_ratio_min': np.float64(1.0990322467309959), 'rs_ratio_max': np.float64(1.2222263020082913), 'pi_N': 7.5376187567777295, 'pi_c': 2.7085344921708505, 'weak': -15.075237515670416, 'sigma_hat': -0.8037816952873641, 'pi_N_GR': 7.349524968659052, 'G4_slope': 0.34316939189508416, 'G4_last': 3.431693918950841e-05, 'nec_throat': np.float64(-0.08655401307957301), 'phi_dep_ok': True, 't_matter': 55.79459090559206, 't_seed': 45.07504607505868, 't_flat': np.float64(33.875395859450784), 'r1': 20.0}
+['seed', 0.7, 0.0, 2.4892061111444567e-59, 0.0, 2.0710972721631612e-60, 0.0002495909260156527]
+['seed', 2.0, 0.0, 1.112363980917679e-59, 6.223015277861142e-61, 1.6140945876952336e-60, 0.0003092420283562641]
+['seed', 5.0, 0.0, 3.111507638930571e-61, 0.0, 7.341213335601816e-61, 6.32014042926439e-05]
+['image', 0.7, 3.733809166716685e-60, 4.1227476215830064e-60, 1.2446030555722283e-60, 2.9621552722619035e-58, 0.0002495909260156527]
+['image', 2.0, 2.9559322569840423e-59, 2.4892061111444567e-59, 6.534166041754199e-60, 2.593254926590295e-56, 0.0003092420283562641]
+['image', 5.0, 3.111507638930571e-61, 3.111507638930571e-61, 9.723461371658034e-62, 2.4892061111444567e-60, 6.32014042926439e-05]
+[0.01, 7.537608182536153, 2.7085092990437003, 0.0034316744327023397, 0.34316744327023396]
+[0.001, 7.537618652084606, 2.70853424273184, 0.0003431693726016115, 0.3431693726016115]
+[0.0001, 7.5376187567777295, 2.7085344921708505, 3.431693918950841e-05, 0.34316939189508416]
+
+$ python code/sim_a.py  (終了コード 0, 9 秒)
+{'front_speed': 1.0, 'front_max_abs_y': 1.5733270242179742e-10, 'collide_y': 0.06710757343421908, 'collide_front': 1.1550000000000002, 'collide_front_exact': 1.155021361696245, 'collide_cs': 1.203895802820812, 'slab_collapse': 0.46000000000000013, 'slab_cs_estimate': 0.44095855184409843, 'slab_y_after': 3.531148344653772e-17, 'pulse_005': 1.1341795297200268, 'pulse_err': 0.0002573962827310261, 'cyl_grad_10': 4.285346644951051, 'cyl_grad_100': 22.371522513329865, 'cyl_grad_300': 54.190576414898715, 'cyl_asym_300': 46.89749867037787}
+
+$ python code/verify_refs.py  (終了コード 0, 26 秒)
+neral relativity
+True gao2017 2017 ['Gao, Ping', 'Jafferis, Daniel Louis', 'Wall, Aron C.'] Traversable wormholes via a double trace deformation
+True maldacena2021 2021 ['Maldacena, Juan', 'Milekhin, Alexey'] Humanly traversable wormholes
+True franciolini2019 2019 ['Franciolini, Gabriele', 'Hui, Lam', 'Penco, Riccardo'] Stable wormholes in scalar-tensor theories
+True olum1998 1998 ['Olum, Ken D.'] Superluminal Travel Requires Negative Energies
+True abbott2017 2017 ['Abbott, B. P.', 'Abbott, R.', 'Abbott, T. D.'] Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 a
+True alcubierre1994 1994 ['Alcubierre, Miguel'] The warp drive: hyper-fast travel within general relativity
+True everett1997 1997 ['Everett, Allen E.', 'Roman, Thomas A.'] Superluminal subway: The Krasnikov tube
+True mironov2019 2019 ['Mironov, Sergey', 'Rubakov, Valery', 'Volkova, Victoria'] More about stable wormholes in beyond Horndeski theory
+True babichev2022 2022 ['Babichev, Eugeny', 'Charmousis, Christos', 'Hassaine, Mokhtar'] Conformally coupled theories and their deformed compact objects: From black hole
+True maldacena2018 2018 ['Juan Maldacena', 'Alexey Milekhin', 'Fedor Popov'] Traversable wormholes in four dimensions
+True ellis1973 1973 ['Ellis, Homer G.'] Ether flow through a drainhole: A particle model in general relativity
+True geroch1967 1967 ['Geroch, Robert P.'] Topology in General Relativity
+True tipler1977 1977 ['Tipler, Frank J.'] Singularities and causality violation
+
+$ python code/compare.py  (終了コード 0, 1 秒)
+{
+ "nA": 1.1338934190276817,
+ "nB": 1.5707963261086297,
+ "max_delta_from_start": -0.12316097125082592,
+ "march_err": 0.0,
+ "f_A_01": 0.08468626966596887,
+ "f_B_01": 0.02751938395990459,
+ "tau_max_A": 1.1808289631180315,
+ "tau_max_B": 3.6338022735428517,
+ "seq_from_send_max": 1.1808289631180315,
+ "counter_phase": 1.1808289631180315
+}
+
+$ python code/figures.py  (終了コード 0, 8 秒)
+
+
+$ python -m pytest -q -n 8 -p no:cacheprovider  (終了コード 0, 26 秒)
+bringing up nodes...
+bringing up nodes...
+
+.............................                                            [100%]
+29 passed in 25.77s

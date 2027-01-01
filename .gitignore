@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# 元データは再取得可能なため追跡しない(取得: scripts/download_data.py)
+data/raw/*
+!data/raw/README.md
+data/interim/*
+!data/interim/README.md
+# LaTeX 中間生成物
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+.env

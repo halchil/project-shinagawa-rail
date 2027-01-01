@@ -1,0 +1,3305 @@
+# 研究管理の正本。ここを編集し scripts/build_management.py を実行すると CSV・Excel・HTML・Markdown が再生成される。
+# progress: null は出力時に成果物から計算しない(進捗率を主張しない)ことを表す。
+meta:
+  project: Project Shinagawa Rail
+  version: '2.0'
+  updated: '2026-12-31'
+  id_policy: 番号は一度割り当てたら再利用しない。002–048は旧番号を維持し、旧001だけを049へ移した。
+  canonical:
+    papers: management/research_registry.yaml
+    parameters: configs/parameters.yaml, configs/multicell.yaml (値・範囲・根拠区分) + research_registry.yaml (名称・検証担当)
+    hypotheses: configs/hypotheses_001.yaml (定義・判定基準) + papers/001_*/results/judgement.json (判定結果)
+    literature: literature/candidates.txt, notes.tsv, fulltext.tsv → catalog.csv
+    datasets: data/data_catalog.csv
+    experiments: results/EXP-xxx/run.json + research_registry.yaml (目的・仮説)
+papers:
+- id: '000'
+  old_id: '000'
+  title_ja: 高度技術文明の自律持続可能性に関する統合的研究 ― エネルギー・物質・情報・人口の制約に基づく最小文明圏の数理モデル ―
+  title_en: An Integrated Study of the Autonomous Sustainability of Advanced Technological Civilizations
+  role: 最終統合論文(v0.1は初期仮説・予備的統合モデルとして凍結)
+  field: 統合研究
+  major: 統合
+  minor: 文明の成立条件
+  objective: 全個別研究の成果を統合し、高度技術文明が成立する条件と限界を示す
+  rq: 現代と同等以上の技術水準を外部依存を極小化して維持する文明に必要な最小の人口・面積・エネルギー・物質・情報処理能力はどれほどか
+  hypothesis: v0.1の数値はすべて予備的。個別研究の結果で置き換える
+  outcome: 検証済みパラメータによる統合モデルと成立可能領域
+  theory: 産業連関, 混合整数線形計画, 物質収支, 人口動態
+  data_needed: 全個別研究の出力
+  algorithms:
+  - AL-01
+  - AL-02
+  - AL-03
+  - AL-04
+  - AL-05
+  - AL-06
+  - AL-07
+  - AL-08
+  inputs:
+  - configs/parameters.yaml の72パラメータ
+  outputs:
+  - 最小人口
+  - 最小面積
+  - 最小電力
+  - 臨界生活水準
+  depends_on: []
+  provides_parameters: []
+  impact_000: 自身
+  priority: 最終
+  difficulty: 極高
+  data_difficulty: 高
+  status: v0.1凍結(個別研究待ち)
+  progress: null
+  review: 自己レビュー第1回のみ(査読なし)
+  version: '0.1'
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: papers/000_minimum_viable_civilization
+  code:
+  - src/shinagawa_rail/optimization/mvc.py
+  data:
+  - D001
+  - D002
+  - D003
+  - D004
+  - D010
+  experiments:
+  - EXP-001
+  - EXP-002
+  - EXP-003
+  - EXP-004
+  - EXP-005
+  - EXP-006
+  - EXP-007
+  - EXP-008
+  - EXP-009
+  - EXP-010
+  open_issues:
+  - IS-001
+  - IS-002
+  - IS-003
+  - IS-004
+  - IS-005
+  - IS-006
+  - IS-007
+  - IS-008
+  - IS-009
+  - IS-010
+  - IS-011
+  - IS-012
+  next: 個別研究の結果が出るまで本文と数値を変更しない。変更候補は management/reports/paper000_change_candidates.md に集める
+- id: '001'
+  old_id: null
+  title_ja: 多細胞型文明における自律性と接続性の統合理論 ― 生物学的組織構造に着想を得た分散型高度技術文明の数理モデルと恒星間拡張可能性 ―
+  title_en: 'An Integrated Theory of Autonomy and Connectivity in Multicellular Civilizations: A Mathematical Model of Distributed Technological Civilizations Inspired by Biological Organization and Its Implications for Interstellar Expansion'
+  role: 中心概念の定式化
+  field: 複雑系科学
+  major: 文明理論
+  minor: 文明の分割・接続
+  objective: 文明の構成単位、独立性、接続性、機能分化、冗長性を数理的に調べ、分散が合理的になる条件を示す
+  rq: 文明を複数の単位に分けることはどの条件で合理的か。何を自給し何を共有すべきか
+  hypothesis: H1–H8(仮説管理表)
+  outcome: 機能別の最適供給圏、構造別の障害応答、設備更新の閾値、三つの最小規模
+  theory: 産業連関, 施設配置, 複雑ネットワーク, 分岐理論, パーコレーション
+  data_needed: 輸送費用関数, 障害頻度と空間相関, 品目別最小効率規模
+  algorithms:
+  - AL-05
+  - AL-09
+  - AL-10
+  - AL-11
+  - AL-12
+  - AL-13
+  - AL-14
+  - AL-15
+  inputs:
+  - configs/multicell.yaml
+  - configs/parameters.yaml
+  outputs:
+  - 機能別最適供給圏
+  - 自律性 A(i,k,T)
+  - 構造別 Φ
+  - 設備更新の閾値 η_c
+  - 供給遅延の損益分岐 L*
+  depends_on: []
+  provides_parameters:
+  - reserve_margin
+  - scale_multiplier
+  impact_000: 単一文明圏の仮定を複数圏へ拡張。変更候補は別紙で管理
+  priority: 最高
+  difficulty: 高
+  data_difficulty: 高
+  status: 作業稿
+  progress: null
+  review: 自己レビューのみ(査読なし)
+  version: '0.1'
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: papers/001_multicellular_civilization
+  code:
+  - src/shinagawa_rail/multicell/
+  - experiments/run_multicell.py
+  data:
+  - D001
+  - D002
+  - D003
+  - D004
+  - D010
+  experiments:
+  - EXP-101
+  - EXP-102
+  - EXP-103
+  - EXP-104
+  - EXP-105
+  - EXP-106
+  - EXP-107
+  - EXP-108
+  - EXP-109
+  - EXP-110
+  - EXP-111
+  - EXP-112
+  - EXP-113
+  open_issues:
+  - IS-013
+  - IS-014
+  - IS-015
+  - IS-016
+  - IS-017
+  - IS-018
+  - IS-019
+  - IS-020
+  - IS-021
+  - IS-022
+  - IS-023
+  - IS-024
+  - IS-025
+  next: 輸送費用と障害頻度の実データ取得(050)。主要文献の全文確認
+- id: '002'
+  old_id: '002'
+  title_ja: 普通岩からの多元素回収の理論最小仕事と実現性
+  title_en: Theoretical Minimum Work and Feasibility of Multi-Element Recovery from Common Rock
+  role: 個別研究
+  field: 基礎物理学
+  major: 自然科学
+  minor: 基礎物理学
+  objective: 混合エントロピーと粉砕の下限評価
+  rq: null
+  hypothesis: 支配項は粉砕と銅
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 分離仕事・プロセス収支
+  data_needed: 地殻組成・鉱石処理実績
+  algorithms: []
+  inputs: []
+  outputs:
+  - rock_energy
+  - rock_recovery
+  depends_on:
+  - 049
+  provides_parameters:
+  - rock_energy
+  - rock_recovery
+  impact_000: rock_energy、rock_recovery
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L081
+  - L021
+  open_issues: []
+  open_note: 銅の低品位回収実証
+  next: 研究計画の具体化
+- id: '003'
+  old_id: '003'
+  title_ja: 定常核融合炉の正味電力と設備利用率
+  title_en: Net Electric Power and Capacity Factor of Steady-State Fusion Reactors
+  role: 個別研究
+  field: 核融合工学
+  major: エネルギー
+  minor: 核融合工学
+  objective: 保守計画から利用率分布を導く
+  rq: null
+  hypothesis: 利用率は遠隔保守時間が律速
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 信頼性・保守モデル
+  data_needed: DEMO概念設計
+  algorithms: []
+  inputs: []
+  outputs:
+  - fusion_cf
+  - fusion_eff_net
+  depends_on: []
+  provides_parameters:
+  - fusion_cf
+  - fusion_eff_net
+  impact_000: fusion_cf、fusion_eff_net
+  priority: 中
+  difficulty: 極高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L059
+  open_issues: []
+  open_note: 実証炉が存在しない
+  next: 研究計画の具体化
+- id: '004'
+  old_id: '004'
+  title_ja: トリチウム自給と初期装荷量
+  title_en: Tritium Self-Sufficiency and Initial Inventory
+  role: 個別研究
+  field: 核融合工学
+  major: エネルギー
+  minor: 核融合工学
+  objective: 自給の成立範囲を同定
+  rq: null
+  hypothesis: TBRの余裕は小さい
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 燃料動態方程式
+  data_needed: 燃料サイクル文献
+  algorithms: []
+  inputs: []
+  outputs:
+  - fusion_cf
+  depends_on:
+  - '003'
+  provides_parameters:
+  - fusion_cf
+  impact_000: fusion_cf
+  priority: 中
+  difficulty: 極高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L060
+  open_issues: []
+  open_note: 自給条件は未達
+  next: 研究計画の具体化
+- id: '005'
+  old_id: '005'
+  title_ja: 核融合炉部材の再生産に必要な産業
+  title_en: Industries Required to Reproduce Fusion Reactor Components
+  role: 個別研究
+  field: 核融合工学
+  major: エネルギー
+  minor: 核融合工学
+  objective: 超伝導材・ブランケットの供給網を同定
+  rq: null
+  hypothesis: 小規模文明では部材供給が律速
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 物理IO
+  data_needed: 部材表
+  algorithms: []
+  inputs: []
+  outputs:
+  - fusion_capex
+  - fusion_life
+  depends_on:
+  - '003'
+  - '020'
+  provides_parameters:
+  - fusion_capex
+  - fusion_life
+  impact_000: fusion_capex、fusion_life
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L059
+  open_issues: []
+  open_note: 部材別の最小産業規模
+  next: 研究計画の具体化
+- id: '006'
+  old_id: '006'
+  title_ja: 外部燃料ゼロ系の電源構成と季節変動
+  title_en: Generation Mix and Seasonal Variation in a System without External Fuel
+  role: 個別研究
+  field: エネルギー工学
+  major: エネルギー
+  minor: エネルギー工学
+  objective: 時間解像度つき電源計画
+  rq: null
+  hypothesis: 季節間貯蔵が太陽光単独案を支配
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 容量拡張計画
+  data_needed: 気象・需要時系列
+  algorithms: []
+  inputs: []
+  outputs:
+  - storage_hours
+  - pv_cf
+  depends_on: []
+  provides_parameters:
+  - storage_hours
+  - pv_cf
+  impact_000: storage_hours、pv_cf
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L066
+  - L067
+  open_issues: []
+  open_note: 関東の時系列データ
+  next: 研究計画の具体化
+- id: '007'
+  old_id: '007'
+  title_ja: 産業熱と原料の全電化
+  title_en: Full Electrification of Industrial Heat and Feedstock
+  role: 個別研究
+  field: エネルギー工学
+  major: エネルギー
+  minor: エネルギー工学
+  objective: 燃料→電力の代替係数を部門別に決定
+  rq: null
+  hypothesis: 0.4-1.5に分布
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: プロセス積み上げ
+  data_needed: 部門別エネルギーバランス
+  algorithms: []
+  inputs: []
+  outputs:
+  - electrification
+  - feedstock_elec
+  depends_on:
+  - '006'
+  provides_parameters:
+  - electrification
+  - feedstock_elec
+  impact_000: electrification、feedstock_elec
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L050
+  open_issues: []
+  open_note: 高温熱の実績
+  next: 研究計画の具体化
+- id: 008
+  old_id: 008
+  title_ja: 分散・集中混在電力網の最小慣性と冗長性
+  title_en: Minimum Inertia and Redundancy of Hybrid Distributed-Centralized Power Grids
+  role: 個別研究
+  field: エネルギー工学
+  major: エネルギー
+  minor: エネルギー工学
+  objective: N-1を満たす最小系統
+  rq: null
+  hypothesis: 小規模系で予備率が急増
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 信頼度計算
+  data_needed: 系統事故統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - peak_factor
+  - reserve_margin
+  depends_on:
+  - '006'
+  provides_parameters:
+  - peak_factor
+  - reserve_margin
+  impact_000: peak_factor、reserve_margin
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L035
+  open_issues: []
+  open_note: 小規模孤立系の実績
+  next: 研究計画の具体化
+- id: 009
+  old_id: 009
+  title_ja: 超伝導送電と大電力輸送
+  title_en: Superconducting Transmission and Bulk Power Transport
+  role: 個別研究
+  field: 電磁気学
+  major: 自然科学
+  minor: 電磁気学
+  objective: 高密度都市の送電損失と冷却
+  rq: null
+  hypothesis: 高密度域のみ有利
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 電磁・熱連成
+  data_needed: ケーブル性能
+  algorithms: []
+  inputs: []
+  outputs:
+  - grid_loss
+  depends_on:
+  - 008
+  provides_parameters:
+  - grid_loss
+  impact_000: grid_loss
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L050
+  open_issues: []
+  open_note: 冷却系の信頼性
+  next: 研究計画の具体化
+- id: '010'
+  old_id: '010'
+  title_ja: 電磁力支持構造のエネルギー収支と安全性
+  title_en: Energy Balance and Safety of Electromagnetically Supported Structures
+  role: 個別研究
+  field: 電磁気学
+  major: 自然科学
+  minor: 電磁気学
+  objective: 能動支持の必要電力と停電時挙動
+  rq: null
+  hypothesis: 常時支持は受動構造に劣る
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: Maxwell応力・安定性
+  data_needed: 磁石・超伝導特性
+  algorithms: []
+  inputs: []
+  outputs:
+  - stacking_capex
+  depends_on:
+  - 009
+  provides_parameters:
+  - stacking_capex
+  impact_000: stacking_capex
+  priority: 中
+  difficulty: 極高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work: []
+  open_issues: []
+  open_note: Earnshawの定理の下での受動安全
+  next: 研究計画の具体化
+- id: '011'
+  old_id: '011'
+  title_ja: 高強度材料の量産と再生産性
+  title_en: Mass Production and Reproducibility of High-Strength Materials
+  role: 個別研究
+  field: 材料工学
+  major: 物質・資源
+  minor: 材料工学
+  objective: 超高層用材料の供給網
+  rq: null
+  hypothesis: 炭素系材料は量産が律速
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: MFA+強度モデル
+  data_needed: 材料試験・生産統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - stacking_capex
+  depends_on:
+  - '020'
+  provides_parameters:
+  - stacking_capex
+  impact_000: stacking_capex
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L069
+  open_issues: []
+  open_note: 大規模実績
+  next: 研究計画の具体化
+- id: '012'
+  old_id: '012'
+  title_ja: 金属の多回循環における品位劣化
+  title_en: Quality Degradation of Metals under Repeated Recycling
+  role: 個別研究
+  field: 材料工学
+  major: 物質・資源
+  minor: 材料工学
+  objective: 循環率の上限を同定
+  rq: null
+  hypothesis: 不純物蓄積が上限を決める
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 多元素MFA
+  data_needed: スクラップ組成
+  algorithms: []
+  inputs: []
+  outputs:
+  - recycle_fe
+  - recycle_cu
+  - recycle_al
+  depends_on: []
+  provides_parameters:
+  - recycle_fe
+  - recycle_cu
+  - recycle_al
+  impact_000: recycle_fe、recycle_cu、recycle_al
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L020
+  - L021
+  open_issues: []
+  open_note: 元素間の相互汚染
+  next: 研究計画の具体化
+- id: '013'
+  old_id: '013'
+  title_ja: 希少元素の代替可能性
+  title_en: Substitutability of Scarce Elements
+  role: 個別研究
+  field: 材料工学
+  major: 物質・資源
+  minor: 材料工学
+  objective: 不可欠元素の集合を最小化
+  rq: null
+  hypothesis: 完全代替不能な元素が残る
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 代替グラフ
+  data_needed: 部材別元素表
+  algorithms: []
+  inputs: []
+  outputs:
+  - use_ag
+  - recycle_ag
+  depends_on:
+  - '012'
+  provides_parameters:
+  - use_ag
+  - recycle_ag
+  impact_000: use_ag、recycle_ag
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L021
+  open_issues: []
+  open_note: 半導体・触媒の代替性能
+  next: 研究計画の具体化
+- id: '014'
+  old_id: '014'
+  title_ja: 超巨大建築の構造限界
+  title_en: Structural Limits of Megastructures
+  role: 個別研究
+  field: 建築構造工学
+  major: 都市・建築
+  minor: 建築構造工学
+  objective: 高さ・容積に対する構造材量
+  rq: null
+  hypothesis: 構造材は高さに超線形
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: スケーリング則
+  data_needed: 構造設計事例
+  algorithms: []
+  inputs: []
+  outputs:
+  - stacking
+  - stacking_capex
+  depends_on:
+  - '011'
+  provides_parameters:
+  - stacking
+  - stacking_capex
+  impact_000: stacking、stacking_capex
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L069
+  open_issues: []
+  open_note: 風・地震応答
+  next: 研究計画の具体化
+- id: '015'
+  old_id: '015'
+  title_ja: 巨大建築の換気・避難・垂直輸送
+  title_en: Ventilation, Evacuation and Vertical Transport in Megastructures
+  role: 個別研究
+  field: 建築構造工学
+  major: 都市・建築
+  minor: 建築構造工学
+  objective: 床面積効率の低下を定量化
+  rq: null
+  hypothesis: 輸送コアが高さを制限
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 待ち行列・流体
+  data_needed: 昇降機・避難基準
+  algorithms: []
+  inputs: []
+  outputs:
+  - stacking
+  depends_on:
+  - '014'
+  provides_parameters:
+  - stacking
+  impact_000: stacking
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work: []
+  open_issues: []
+  open_note: 避難時間基準の外挿
+  next: 研究計画の具体化
+- id: '016'
+  old_id: '016'
+  title_ja: 建築ストックの長期更新
+  title_en: Long-Term Renewal of the Building Stock
+  role: 個別研究
+  field: 建築構造工学
+  major: 都市・建築
+  minor: 建築構造工学
+  objective: 寿命分布と更新需要
+  rq: null
+  hypothesis: 更新が建設労働を支配
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: コーホート・ストック動態
+  data_needed: 建物滅失統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - land_home
+  depends_on:
+  - '014'
+  provides_parameters:
+  - land_home
+  impact_000: land_home
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L068
+  open_issues: []
+  open_note: 超長寿命材の実績
+  next: 研究計画の具体化
+- id: '017'
+  old_id: '017'
+  title_ja: 自律都市圏の空間配置
+  title_en: Spatial Layout of an Autonomous Urban Region
+  role: 個別研究
+  field: 都市工学
+  major: 都市・建築
+  minor: 都市工学
+  objective: 用途配置と輸送の同時最適化
+  rq: null
+  hypothesis: 集約は輸送を減らし排熱密度を上げる
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 多目的土地利用最適化
+  data_needed: 土地利用GIS
+  algorithms: []
+  inputs: []
+  outputs:
+  - land_road
+  - land_public
+  depends_on:
+  - '014'
+  - '031'
+  provides_parameters:
+  - land_road
+  - land_public
+  impact_000: land_road、land_public
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L073
+  - L061
+  open_issues: []
+  open_note: 関東の地形制約
+  next: 研究計画の具体化
+- id: 018
+  old_id: 018
+  title_ja: 都市インフラの規模則と閉鎖系への適用
+  title_en: Scaling Laws of Urban Infrastructure and Their Application to Closed Systems
+  role: 個別研究
+  field: 都市工学
+  major: 都市・建築
+  minor: 都市工学
+  objective: 劣線形則の外挿可能性
+  rq: null
+  hypothesis: 閉鎖系では指数が変わる
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: べき乗則回帰
+  data_needed: 国際都市統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - land_road
+  depends_on: []
+  provides_parameters:
+  - land_road
+  impact_000: land_road
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L061
+  - L004
+  open_issues: []
+  open_note: 閉鎖系の観測例がない
+  next: 研究計画の具体化
+- id: 019
+  old_id: 019
+  title_ja: 製造業の最小成立規模
+  title_en: Minimum Viable Scale of Manufacturing
+  role: 個別研究
+  field: 産業工学
+  major: 産業・経済
+  minor: 産業工学
+  objective: 部門・品目別の最小規模κMの同定
+  rq: null
+  hypothesis: 規模は品目多様性で決まる
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 費用関数・生存分析
+  data_needed: 事業所統計・貿易品目
+  algorithms: []
+  inputs: []
+  outputs:
+  - scale_multiplier
+  - fixed_share
+  depends_on: []
+  provides_parameters:
+  - scale_multiplier
+  - fixed_share
+  impact_000: scale_multiplier、fixed_share
+  priority: 最高
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L080
+  - L032
+  open_issues: []
+  open_note: 支配的不確実性。最優先
+  next: 研究計画の具体化
+- id: '020'
+  old_id: '020'
+  title_ja: 工作機械・製造装置の再帰的再生産
+  title_en: Recursive Reproduction of Machine Tools and Manufacturing Equipment
+  role: 個別研究
+  field: 産業工学
+  major: 産業・経済
+  minor: 産業工学
+  objective: 自己再生産に閉じた設備集合の導出
+  rq: null
+  hypothesis: 閉包は少数の母機に集約
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 有向グラフ閉包・動的IO
+  data_needed: 設備部材表
+  algorithms: []
+  inputs: []
+  outputs:
+  - scale_multiplier
+  depends_on:
+  - 019
+  provides_parameters:
+  - scale_multiplier
+  impact_000: scale_multiplier
+  priority: 中
+  difficulty: 極高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L079
+  - L051
+  open_issues: []
+  open_note: 装置部材表の入手
+  next: 研究計画の具体化
+- id: '021'
+  old_id: '021'
+  title_ja: 半導体の小規模製造
+  title_en: Small-Scale Semiconductor Manufacturing
+  role: 個別研究
+  field: 産業工学
+  major: 産業・経済
+  minor: 産業工学
+  objective: 小規模製造の性能・歩留まり・要員
+  rq: null
+  hypothesis: 性能水準を下げれば規模は大幅に縮む
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 工程シミュレーション
+  data_needed: 製造装置・工程データ
+  algorithms: []
+  inputs: []
+  outputs:
+  - scale_multiplier
+  depends_on:
+  - 019
+  - '020'
+  provides_parameters:
+  - scale_multiplier
+  impact_000: scale_multiplier
+  priority: 中
+  difficulty: 極高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L080
+  open_issues: []
+  open_note: 露光装置の内製
+  next: 研究計画の具体化
+- id: '022'
+  old_id: '022'
+  title_ja: 閉鎖経済の産業連関と価格形成
+  title_en: Input-Output Structure and Price Formation in a Closed Economy
+  role: 個別研究
+  field: 経済学
+  major: 産業・経済
+  minor: 経済学
+  objective: 数量解を支える価格体系の導出
+  rq: null
+  hypothesis: 自給財の相対価格は大きく変わる
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 双対価格・CGE
+  data_needed: 産業連関表
+  algorithms: []
+  inputs: []
+  outputs:
+  - living_standard
+  depends_on: []
+  provides_parameters:
+  - living_standard
+  impact_000: living_standard
+  priority: 高
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L007
+  - L009
+  open_issues: []
+  open_note: 代替弾力性
+  next: 研究計画の具体化
+- id: '023'
+  old_id: '023'
+  title_ja: 自給度と厚生のトレードオフ
+  title_en: Trade-off between Self-Sufficiency and Welfare
+  role: 個別研究
+  field: 経済学
+  major: 産業・経済
+  minor: 経済学
+  objective: 外部依存の限界便益を評価
+  rq: null
+  hypothesis: 完全自給への最後の数%が最も高価
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 一般均衡
+  data_needed: 貿易・消費統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - living_standard
+  depends_on:
+  - 019
+  - '022'
+  provides_parameters:
+  - living_standard
+  impact_000: living_standard
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L078
+  open_issues: []
+  open_note: 品目多様性の厚生価値
+  next: 研究計画の具体化
+- id: '024'
+  old_id: '024'
+  title_ja: 自律文明の制度と資源配分
+  title_en: Institutions and Resource Allocation in an Autonomous Civilization
+  role: 個別研究
+  field: 経済学
+  major: 産業・経済
+  minor: 経済学
+  objective: AI配分と市場の比較
+  rq: null
+  hypothesis: 情報の分散が中央配分を制約
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 機構設計
+  data_needed: 制度比較データ
+  algorithms: []
+  inputs: []
+  outputs:
+  - automation
+  depends_on:
+  - '022'
+  - '036'
+  provides_parameters:
+  - automation
+  impact_000: automation
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L078
+  open_issues: []
+  open_note: 規範的判断を含む
+  next: 研究計画の具体化
+- id: '025'
+  old_id: '025'
+  title_ja: 域内鉱物資源と都市鉱山の賦存量
+  title_en: Regional Mineral Resources and Urban Mine Endowment
+  role: 個別研究
+  field: 資源工学
+  major: 物質・資源
+  minor: 資源工学
+  objective: 備蓄と二次資源の年数を評価
+  rq: null
+  hypothesis: 都市鉱山が初期数十年を支える
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 動的MFA
+  data_needed: 鉱床・ストック統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - use_cu
+  - use_al
+  depends_on:
+  - '012'
+  provides_parameters:
+  - use_cu
+  - use_al
+  impact_000: use_cu、use_al
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L069
+  - L068
+  open_issues: []
+  open_note: 関東の賦存量
+  next: 研究計画の具体化
+- id: '026'
+  old_id: '026'
+  title_ja: リン・窒素循環の閉鎖
+  title_en: Closing the Phosphorus and Nitrogen Cycles
+  role: 個別研究
+  field: 資源工学
+  major: 物質・資源
+  minor: 資源工学
+  objective: 栄養塩の回収率上限
+  rq: null
+  hypothesis: リンは回収で9割近くまで到達可能
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 栄養塩MFA
+  data_needed: 下水・農地収支
+  algorithms: []
+  inputs: []
+  outputs:
+  - recycle_p
+  - use_p
+  depends_on:
+  - 029
+  provides_parameters:
+  - recycle_p
+  - use_p
+  impact_000: recycle_p、use_p
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L065
+  open_issues: []
+  open_note: 面源流出の回収
+  next: 研究計画の具体化
+- id: '027'
+  old_id: '027'
+  title_ja: 自然環境留保面積の生態学的根拠
+  title_en: Ecological Basis for Reserved Natural Area
+  role: 個別研究
+  field: 環境工学
+  major: 環境・食料
+  minor: 環境工学
+  objective: 生態系機能を保つ面積を導出
+  rq: null
+  hypothesis: 必要割合は地域の機能目標に依存
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 種数面積関係
+  data_needed: 生物多様性・土地被覆
+  algorithms: []
+  inputs: []
+  outputs:
+  - nature_share
+  depends_on: []
+  provides_parameters:
+  - nature_share
+  impact_000: nature_share
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L028
+  open_issues: []
+  open_note: 目標設定の規範性
+  next: 研究計画の具体化
+- id: 028
+  old_id: 028
+  title_ja: 閉鎖都市圏の有害物質蓄積
+  title_en: Accumulation of Hazardous Substances in a Closed Urban Region
+  role: 個別研究
+  field: 環境工学
+  major: 環境・食料
+  minor: 環境工学
+  objective: 循環に伴う汚染物質の蓄積評価
+  rq: null
+  hypothesis: 高循環率ほど排出口が必要
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 多媒体動態
+  data_needed: 排出・環境濃度
+  algorithms: []
+  inputs: []
+  outputs:
+  - water_reuse
+  depends_on:
+  - '012'
+  provides_parameters:
+  - water_reuse
+  impact_000: water_reuse
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L023
+  - L017
+  open_issues: []
+  open_note: 長期毒性
+  next: 研究計画の具体化
+- id: 029
+  old_id: 029
+  title_ja: 高生産露地農業と食事構成
+  title_en: High-Yield Open-Field Agriculture and Diet Composition
+  role: 個別研究
+  field: 農業工学
+  major: 環境・食料
+  minor: 農業工学
+  objective: 食事別の必要面積
+  rq: null
+  hypothesis: 畜産比率が面積を支配
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 線形計画
+  data_needed: 食料需給表・収量
+  algorithms: []
+  inputs: []
+  outputs:
+  - crop_yield
+  - livestock_factor
+  depends_on: []
+  provides_parameters:
+  - crop_yield
+  - livestock_factor
+  impact_000: crop_yield、livestock_factor
+  priority: 中
+  difficulty: 低
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L055
+  - L065
+  open_issues: []
+  open_note: 原統計の取得
+  next: 研究計画の具体化
+- id: '030'
+  old_id: '030'
+  title_ja: 人工環境農業の主食生産
+  title_en: Staple Crop Production in Controlled Environments
+  role: 個別研究
+  field: 農業工学
+  major: 環境・食料
+  minor: 農業工学
+  objective: 主食の電力原単位を実証値から同定
+  rq: null
+  hypothesis: 電力は露地代替の律速
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 光合成・熱収支
+  data_needed: 栽培試験
+  algorithms: []
+  inputs: []
+  outputs:
+  - vf_photosynthesis
+  - vf_hvac
+  - vf_capex
+  depends_on:
+  - '007'
+  provides_parameters:
+  - vf_photosynthesis
+  - vf_hvac
+  - vf_capex
+  impact_000: vf_photosynthesis、vf_hvac、vf_capex
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L056
+  - L027
+  open_issues: []
+  open_note: 主食作物の実測が乏しい
+  next: 研究計画の具体化
+- id: '031'
+  old_id: '031'
+  title_ja: 都市排熱の広域気象への影響
+  title_en: Effects of Urban Waste Heat on Regional Climate
+  role: 個別研究
+  field: 環境工学
+  major: 環境・食料
+  minor: 環境工学
+  objective: 許容排熱を気象モデルで決定
+  rq: null
+  hypothesis: 箱モデルは±2倍以内
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 領域気象モデル
+  data_needed: 気象再解析・排熱目録
+  algorithms: []
+  inputs: []
+  outputs:
+  - heat_dT
+  - heat_rad
+  - mix_height
+  depends_on: []
+  provides_parameters:
+  - heat_dT
+  - heat_rad
+  - mix_height
+  impact_000: heat_dT、heat_rad、mix_height
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L053
+  - L054
+  - L075
+  open_issues: []
+  open_note: 海風循環の効果
+  next: 研究計画の具体化
+- id: '032'
+  old_id: '032'
+  title_ja: 流域水収支と灌漑需要
+  title_en: Watershed Water Balance and Irrigation Demand
+  role: 個別研究
+  field: 水資源工学
+  major: 物質・資源
+  minor: 水資源工学
+  objective: 面積を支配する水制約の精緻化
+  rq: null
+  hypothesis: 天水畑の比率で支配制約が入れ替わる
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 分布型水収支
+  data_needed: 流域・灌漑統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - irrigation
+  - runoff
+  - runoff_use
+  depends_on:
+  - 029
+  provides_parameters:
+  - irrigation
+  - runoff
+  - runoff_use
+  impact_000: irrigation、runoff、runoff_use
+  priority: 高
+  difficulty: 低
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work: []
+  open_issues: []
+  open_note: 面積結論の最重要入力
+  next: 研究計画の具体化
+- id: '033'
+  old_id: '033'
+  title_ja: 都市用水の高度再利用と淡水化
+  title_en: Advanced Reuse and Desalination of Urban Water
+  role: 個別研究
+  field: 水資源工学
+  major: 物質・資源
+  minor: 水資源工学
+  objective: 再利用率と電力の関係
+  rq: null
+  hypothesis: 9割再利用の電力は小さい
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: プロセス収支
+  data_needed: 処理場実績
+  algorithms: []
+  inputs: []
+  outputs:
+  - water_reuse
+  - urban_water
+  depends_on:
+  - '032'
+  provides_parameters:
+  - water_reuse
+  - urban_water
+  impact_000: water_reuse、urban_water
+  priority: 中
+  difficulty: 低
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L074
+  open_issues: []
+  open_note: 濃縮塩の処分
+  next: 研究計画の具体化
+- id: '034'
+  old_id: '034'
+  title_ja: 文明維持に必要な計算資源
+  title_en: Computing Resources Required to Sustain Civilization
+  role: 個別研究
+  field: 情報科学
+  major: 情報・自動化
+  minor: 情報科学
+  objective: 必要計算量と電力・半導体更新量
+  rq: null
+  hypothesis: 更新負荷が電力より厳しい
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 需要積み上げ
+  data_needed: データセンター統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - robot_power
+  depends_on:
+  - '021'
+  provides_parameters:
+  - robot_power
+  impact_000: robot_power
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L052
+  open_issues: []
+  open_note: 必要水準の定義
+  next: 研究計画の具体化
+- id: '035'
+  old_id: '035'
+  title_ja: 知識の保存と再生産
+  title_en: Preservation and Reproduction of Knowledge
+  role: 個別研究
+  field: 情報科学
+  major: 情報・自動化
+  minor: 情報科学
+  objective: 失われない知識量と継承人員
+  rq: null
+  hypothesis: 暗黙知が律速
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 知識継承モデル
+  data_needed: 職業・教育統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - knowledge_staff
+  depends_on: []
+  provides_parameters:
+  - knowledge_staff
+  impact_000: knowledge_staff
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L062
+  - L063
+  - L077
+  open_issues: []
+  open_note: 専門分野数の較正
+  next: 研究計画の具体化
+- id: '036'
+  old_id: '036'
+  title_ja: AIによる専門労働の代替限界
+  title_en: Limits of AI Substitution for Professional Labour
+  role: 個別研究
+  field: 人工知能
+  major: 情報・自動化
+  minor: 人工知能
+  objective: 職種別の代替率上限
+  rq: null
+  hypothesis: 対人・例外処理が残る
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: タスクモデル
+  data_needed: 職務データ
+  algorithms: []
+  inputs: []
+  outputs:
+  - automation
+  depends_on:
+  - '034'
+  provides_parameters:
+  - automation
+  impact_000: automation
+  priority: 高
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L078
+  open_issues: []
+  open_note: 評価指標の妥当性
+  next: 研究計画の具体化
+- id: '037'
+  old_id: '037'
+  title_ja: AI依存文明の安全性と検証可能性
+  title_en: Safety and Verifiability of an AI-Dependent Civilization
+  role: 個別研究
+  field: 人工知能
+  major: 情報・自動化
+  minor: 人工知能
+  objective: AI停止時の機能維持条件
+  rq: null
+  hypothesis: 手動代替要員が下限を与える
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 信頼性モデル
+  data_needed: 障害事例
+  algorithms: []
+  inputs: []
+  outputs:
+  - automation
+  - reserve_margin
+  depends_on:
+  - '036'
+  provides_parameters:
+  - automation
+  - reserve_margin
+  impact_000: automation、reserve_margin
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L042
+  open_issues: []
+  open_note: 稀事象の評価
+  next: 研究計画の具体化
+- id: 038
+  old_id: 038
+  title_ja: 自動保守ロボットの自己保守性
+  title_en: Self-Maintainability of Autonomous Maintenance Robots
+  role: 個別研究
+  field: ロボティクス
+  major: 情報・自動化
+  minor: ロボティクス
+  objective: 保守の再帰率を評価
+  rq: null
+  hypothesis: 再帰率1未満が必要条件
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 分岐過程
+  data_needed: 故障・保守記録
+  algorithms: []
+  inputs: []
+  outputs:
+  - robot_life
+  - robot_capex
+  depends_on:
+  - '036'
+  provides_parameters:
+  - robot_life
+  - robot_capex
+  impact_000: robot_life、robot_capex
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L079
+  - L051
+  open_issues: []
+  open_note: 汎用保守の実績
+  next: 研究計画の具体化
+- id: 039
+  old_id: 039
+  title_ja: 自動化工場の要員下限
+  title_en: Lower Bound of Staffing in Automated Factories
+  role: 個別研究
+  field: ロボティクス
+  major: 情報・自動化
+  minor: ロボティクス
+  objective: 固定要員比率σの同定
+  rq: null
+  hypothesis: 固定要員は規模に弱く依存
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: パネル回帰
+  data_needed: 工場事例
+  algorithms: []
+  inputs: []
+  outputs:
+  - fixed_share
+  - automation
+  depends_on:
+  - '036'
+  provides_parameters:
+  - fixed_share
+  - automation
+  impact_000: fixed_share、automation
+  priority: 高
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L080
+  open_issues: []
+  open_note: 企業データの入手
+  next: 研究計画の具体化
+- id: '040'
+  old_id: '040'
+  title_ja: 相互依存産業網の連鎖停止
+  title_en: Cascading Shutdown in Interdependent Industrial Networks
+  role: 個別研究
+  field: 複雑系科学
+  major: 自然科学
+  minor: 複雑系科学
+  objective: 在庫と代替を含む時間発展
+  rq: null
+  hypothesis: 在庫が初期遅延のみを与える
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 動的IO・パーコレーション
+  data_needed: 企業間取引・在庫
+  algorithms: []
+  inputs: []
+  outputs:
+  - reserve_margin
+  depends_on: []
+  provides_parameters:
+  - reserve_margin
+  impact_000: reserve_margin
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L035
+  - L038
+  - L039
+  - L040
+  open_issues: []
+  open_note: 企業レベルデータ
+  next: 研究計画の具体化
+- id: '041'
+  old_id: '041'
+  title_ja: 縮小する産業系の臨界現象
+  title_en: Critical Phenomena in Shrinking Industrial Systems
+  role: 個別研究
+  field: 複雑系科学
+  major: 自然科学
+  minor: 複雑系科学
+  objective: 臨界指数と有限規模効果
+  rq: null
+  hypothesis: 労働余剰ゼロで有限値から不連続に実行不可能化
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 解析+有限規模解析
+  data_needed: 数値実験
+  algorithms: []
+  inputs: []
+  outputs:
+  - scale_multiplier
+  depends_on:
+  - 019
+  - '040'
+  provides_parameters:
+  - scale_multiplier
+  impact_000: scale_multiplier
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L034
+  - L036
+  open_issues: []
+  open_note: 実データでの検証
+  next: 研究計画の具体化
+- id: '042'
+  old_id: '042'
+  title_ja: 文明維持の確率過程
+  title_en: Stochastic Processes of Civilization Persistence
+  role: 個別研究
+  field: 統計力学
+  major: 自然科学
+  minor: 統計力学
+  objective: 稀な災害を含む存続時間分布
+  rq: null
+  hypothesis: 存続時間は冗長性に指数的
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 初通過時間
+  data_needed: 災害統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - reserve_margin
+  depends_on:
+  - '040'
+  provides_parameters:
+  - reserve_margin
+  impact_000: reserve_margin
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L041
+  open_issues: []
+  open_note: 裾の推定
+  next: 研究計画の具体化
+- id: '043'
+  old_id: '043'
+  title_ja: 最大エントロピー法による産業構造推定
+  title_en: Maximum-Entropy Estimation of Industrial Structure
+  role: 個別研究
+  field: 統計力学
+  major: 自然科学
+  minor: 統計力学
+  objective: 欠損IOの偏りの少ない推定
+  rq: null
+  hypothesis: 集約誤差は部門数で系統的に変わる
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: MaxEnt推定
+  data_needed: 複数集約水準のIO
+  algorithms: []
+  inputs: []
+  outputs:
+  - scale_multiplier
+  depends_on:
+  - '022'
+  provides_parameters:
+  - scale_multiplier
+  impact_000: scale_multiplier
+  priority: 中
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L012
+  open_issues: []
+  open_note: 検証用真値
+  next: 研究計画の具体化
+- id: '044'
+  old_id: '044'
+  title_ja: 小規模人口の長期存続と世代交代
+  title_en: Long-Term Persistence and Generational Turnover of Small Populations
+  role: 個別研究
+  field: 都市工学
+  major: 都市・建築
+  minor: 都市工学
+  objective: 人口・教育・労働の結合
+  rq: null
+  hypothesis: 出生率が物質循環より先に律速となりうる
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: コーホート+教育
+  data_needed: 人口動態統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - employment_ratio
+  depends_on: []
+  provides_parameters:
+  - employment_ratio
+  impact_000: employment_ratio
+  priority: 高
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L029
+  - L030
+  open_issues: []
+  open_note: 出生率の内生化
+  next: 研究計画の具体化
+- id: '045'
+  old_id: '045'
+  title_ja: 医療の自律性と最小医療圏
+  title_en: Medical Autonomy and the Minimum Medical Catchment
+  role: 個別研究
+  field: 産業工学
+  major: 産業・経済
+  minor: 産業工学
+  objective: 医薬・機器を含む最小規模
+  rq: null
+  hypothesis: 稀少疾患対応が規模を押し上げる
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: 需要・規模モデル
+  data_needed: 医療統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - scale_multiplier
+  depends_on:
+  - 019
+  provides_parameters:
+  - scale_multiplier
+  impact_000: scale_multiplier
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L028
+  open_issues: []
+  open_note: 医薬品目の必須集合
+  next: 研究計画の具体化
+- id: '046'
+  old_id: '046'
+  title_ja: 地球外居住における最小文明規模
+  title_en: Minimum Civilization Scale for Extraterrestrial Settlement
+  role: 個別研究
+  field: 宇宙工学
+  major: 宇宙
+  minor: 宇宙工学
+  objective: 大気・水を閉じた場合の追加要件
+  rq: null
+  hypothesis: 必要規模は地上より大きい
+  outcome: 適用範囲の拡張
+  theory: MVC拡張
+  data_needed: 生命維持データ
+  algorithms: []
+  inputs: []
+  outputs: []
+  depends_on:
+  - '020'
+  - '033'
+  provides_parameters: []
+  impact_000: 直接の提供なし
+  priority: 中
+  difficulty: 極高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L031
+  - L026
+  - L027
+  open_issues: []
+  open_note: 重力・放射線の影響
+  next: 研究計画の具体化
+- id: '047'
+  old_id: '047'
+  title_ja: 恒星間移動体の質量・エネルギー収支
+  title_en: Mass and Energy Balance of an Interstellar Vehicle
+  role: 個別研究
+  field: 宇宙工学
+  major: 宇宙
+  minor: 宇宙工学
+  objective: 亜光速航行での文明移送条件
+  rq: null
+  hypothesis: 必要質量は最小文明規模に比例
+  outcome: 適用範囲の拡張
+  theory: 相対論的ロケット方程式
+  data_needed: 推進理論
+  algorithms: []
+  inputs: []
+  outputs: []
+  depends_on:
+  - '046'
+  provides_parameters: []
+  impact_000: 直接の提供なし
+  priority: 中
+  difficulty: 極高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L030
+  open_issues: []
+  open_note: 実証技術がない
+  next: 研究計画の具体化
+- id: 048
+  old_id: 048
+  title_ja: 時空の物理学と文明の空間的拡張限界
+  title_en: Spacetime Physics and the Limits of Spatial Expansion of Civilization
+  role: 個別研究
+  field: 相対論・理論物理学
+  major: 自然科学
+  minor: 相対論・理論物理学
+  objective: 因果律の下での文明統合範囲
+  rq: null
+  hypothesis: 光速が統合範囲を制限
+  outcome: 適用範囲の拡張
+  theory: 因果構造・通信遅延
+  data_needed: 物理定数
+  algorithms: []
+  inputs: []
+  outputs: []
+  depends_on:
+  - '047'
+  provides_parameters: []
+  impact_000: 直接の提供なし
+  priority: 中
+  difficulty: 極高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work: []
+  open_issues: []
+  open_note: 超光速はLevel 6として扱う
+  next: 研究計画の具体化
+- id: 049
+  old_id: '001'
+  title_ja: 文明活動の熱力学的下限
+  title_en: Thermodynamic Lower Bounds of Civilizational Activity
+  role: 個別研究
+  field: 基礎物理学
+  major: 自然科学
+  minor: 基礎物理学
+  objective: 産業変換の最小仕事と実績の差を定量化
+  rq: null
+  hypothesis: 実績は下限の数倍以上
+  outcome: 第000論文へ渡すパラメータの根拠
+  theory: エクセルギー解析
+  data_needed: プロセス別エネルギー原単位
+  algorithms: []
+  inputs: []
+  outputs:
+  - energy_intensity
+  depends_on: []
+  provides_parameters:
+  - energy_intensity
+  impact_000: energy_intensity
+  priority: 低
+  difficulty: 中
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work:
+  - L050
+  - L052
+  open_issues: []
+  open_note: 部門別エクセルギー効率の実測
+  next: 研究計画の具体化
+- id: '050'
+  old_id: null
+  title_ja: 機能別供給圏の実証推定 ― 輸送費用と規模の経済
+  title_en: 'Empirical Estimation of Function-Specific Catchment Areas: Transport Costs and Economies of Scale'
+  role: 個別研究
+  field: 経済学
+  major: 産業・経済
+  minor: 経済学
+  objective: 第001論文の供給圏を決める輸送費用・規模指数・最小規模を実データから推定
+  rq: null
+  hypothesis: 供給圏は機能により2桁異なる
+  outcome: 第001論文の仮定の検証
+  theory: 重力モデル, 費用関数推定
+  data_needed: 物流センサス, 事業所統計, 貿易統計
+  algorithms: []
+  inputs: []
+  outputs:
+  - haul_ref
+  - scale_exponent
+  depends_on:
+  - 019
+  provides_parameters: []
+  impact_000: 001を通じた間接的影響
+  priority: 最高
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work: []
+  open_issues: []
+  open_note: 輸送費用は距離に線形でない
+  next: 研究計画の具体化
+- id: '051'
+  old_id: null
+  title_ja: 文明規模の障害の頻度・空間相関・伝播の実証
+  title_en: Empirical Frequency, Spatial Correlation and Propagation of Civilization-Scale Disruptions
+  role: 個別研究
+  field: 統計力学
+  major: 自然科学
+  minor: 統計力学
+  objective: 障害の頻度・相関・伝播率を実記録から推定し、分散の利得を評価
+  rq: null
+  hypothesis: 相関が強いほど分散の利得は小さい
+  outcome: 第001論文の仮定の検証
+  theory: 極値統計, 空間点過程
+  data_needed: 災害・停電・物流障害の記録
+  algorithms: []
+  inputs: []
+  outputs:
+  - hazard_share
+  depends_on:
+  - '040'
+  provides_parameters: []
+  impact_000: 001を通じた間接的影響
+  priority: 高
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work: []
+  open_issues: []
+  open_note: 稀事象の裾の推定
+  next: 研究計画の具体化
+- id: '052'
+  old_id: null
+  title_ja: 文明種子の物質閉包と質量
+  title_en: Material Closure and Mass of a Civilization Seed
+  role: 個別研究
+  field: 宇宙工学
+  major: 宇宙
+  minor: 宇宙工学
+  objective: 現地製造比率ψを部品表から推定し、文明種子の質量を物理量で求める
+  rq: null
+  hypothesis: 質量の下限は(1−ψ)に比例する
+  outcome: 第001論文の仮定の検証
+  theory: 有向グラフ閉包, 動的計画
+  data_needed: 装置部材表, ISRU実証値
+  algorithms: []
+  inputs: []
+  outputs:
+  - psi
+  depends_on:
+  - '020'
+  - '046'
+  provides_parameters: []
+  impact_000: 001を通じた間接的影響
+  priority: 中
+  difficulty: 高
+  data_difficulty: null
+  status: 未着手(暫定案)
+  progress: 0
+  review: 対象外
+  version: null
+  created: '2026-12-31'
+  updated: '2026-12-31'
+  dir: null
+  code: []
+  data: []
+  experiments: []
+  prior_work: []
+  open_issues: []
+  open_note: 質量と金額の換算
+  next: 研究計画の具体化
+parameter_links:
+  living_standard:
+    name_ja: 生活水準倍率
+    name_en: living standard multiplier
+    verify_by: '022'
+  employment_ratio:
+    name_ja: 就業率 λ
+    name_en: employment ratio
+    verify_by: '044'
+  scale_multiplier:
+    name_ja: 最小規模倍率 κ
+    name_en: minimum scale multiplier
+    verify_by: 019
+  fixed_share:
+    name_ja: 固定労働比率 σ
+    name_en: fixed labour share
+    verify_by: 039
+  knowledge_staff:
+    name_ja: 研究の最小要員 N_K
+    name_en: minimum research staff
+    verify_by: '035'
+  reserve_margin:
+    name_ja: 設備余裕率 r
+    name_en: capacity reserve margin
+    verify_by: 008
+  energy_intensity:
+    name_ja: エネルギー原単位倍率
+    name_en: energy intensity multiplier
+    verify_by: 049
+  electrification:
+    name_ja: 電化係数
+    name_en: electrification coefficient
+    verify_by: '007'
+  feedstock_elec:
+    name_ja: 合成原料の電力
+    name_en: electricity for synthetic feedstock
+    verify_by: '007'
+  grid_loss:
+    name_ja: 送配電損失率
+    name_en: grid loss
+    verify_by: 009
+  peak_factor:
+    name_ja: 最大需要比
+    name_en: peak factor
+    verify_by: 008
+  pv_cf:
+    name_ja: 太陽光の設備利用率
+    name_en: PV capacity factor
+    verify_by: '006'
+  pv_land:
+    name_ja: 太陽光の敷地面積
+    name_en: PV land use
+    verify_by: '006'
+  pv_capex:
+    name_ja: 太陽光の設備費
+    name_en: PV capital cost
+    verify_by: '006'
+  pv_life:
+    name_ja: 太陽光の寿命
+    name_en: PV lifetime
+    verify_by: '006'
+  storage_hours:
+    name_ja: 蓄電時間
+    name_en: storage hours
+    verify_by: '006'
+  storage_capex:
+    name_ja: 蓄電の設備費
+    name_en: storage capital cost
+    verify_by: '006'
+  storage_life:
+    name_ja: 蓄電の寿命
+    name_en: storage lifetime
+    verify_by: '006'
+  storage_loss:
+    name_ja: 蓄電損失率
+    name_en: storage loss
+    verify_by: '006'
+  fusion_unit:
+    name_ja: 核融合炉の単機出力
+    name_en: fusion unit size
+    verify_by: '003'
+  fusion_cf:
+    name_ja: 核融合の設備利用率
+    name_en: fusion capacity factor
+    verify_by: '003'
+  fusion_capex:
+    name_ja: 核融合の設備費
+    name_en: fusion capital cost
+    verify_by: '005'
+  fusion_life:
+    name_ja: 核融合炉の寿命
+    name_en: fusion lifetime
+    verify_by: '005'
+  fusion_eff_net:
+    name_ja: 核融合の正味効率
+    name_en: fusion net efficiency
+    verify_by: '003'
+  fusion_staff:
+    name_ja: 核融合の運転要員
+    name_en: fusion staffing
+    verify_by: '005'
+  fusion_land:
+    name_ja: 核融合の敷地
+    name_en: fusion land use
+    verify_by: '003'
+  fuel_eff:
+    name_ja: 火力の熱効率
+    name_en: thermal plant efficiency
+    verify_by: '006'
+  fuel_price:
+    name_ja: 輸入燃料価格
+    name_en: imported fuel price
+    verify_by: '022'
+  fuel_capex:
+    name_ja: 火力の設備費
+    name_en: thermal plant capital cost
+    verify_by: '006'
+  food_supply:
+    name_ja: 供給熱量
+    name_en: food supply
+    verify_by: 029
+  crop_yield:
+    name_ja: 農地の熱量収量
+    name_en: crop calorie yield
+    verify_by: 029
+  livestock_factor:
+    name_ja: 畜産等の農地倍率
+    name_en: livestock land factor
+    verify_by: 029
+  vf_photosynthesis:
+    name_ja: 植物工場の光合成効率
+    name_en: vertical farm photosynthetic efficiency
+    verify_by: '030'
+  vf_led:
+    name_ja: LED効率
+    name_en: LED efficacy
+    verify_by: '030'
+  vf_hvac:
+    name_ja: 植物工場の空調倍率
+    name_en: vertical farm HVAC factor
+    verify_by: '030'
+  vf_par:
+    name_ja: 栽培面の光強度
+    name_en: canopy PAR
+    verify_by: '030'
+  vf_layers:
+    name_ja: 栽培段数
+    name_en: cultivation layers
+    verify_by: '030'
+  vf_capex:
+    name_ja: 植物工場の設備費
+    name_en: vertical farm capital cost
+    verify_by: '030'
+  irrigation:
+    name_ja: 灌漑強度
+    name_en: irrigation depth
+    verify_by: '032'
+  urban_water:
+    name_ja: 都市用水
+    name_en: urban water use
+    verify_by: '033'
+  water_reuse:
+    name_ja: 都市用水の再利用率
+    name_en: water reuse rate
+    verify_by: '033'
+  runoff:
+    name_ja: 流出高
+    name_en: runoff depth
+    verify_by: '032'
+  runoff_use:
+    name_ja: 取水可能割合
+    name_en: usable runoff share
+    verify_by: '032'
+  land_home:
+    name_ja: 住宅地面積
+    name_en: residential land
+    verify_by: '016'
+  land_public:
+    name_ja: 公共・業務用地面積
+    name_en: public and commercial land
+    verify_by: '017'
+  land_road:
+    name_ja: 道路面積
+    name_en: road land
+    verify_by: 018
+  land_industry:
+    name_ja: 工業用地原単位
+    name_en: industrial land intensity
+    verify_by: '017'
+  nature_share:
+    name_ja: 自然環境の留保割合
+    name_en: reserved natural area share
+    verify_by: '027'
+  stacking:
+    name_ja: 立体化倍率
+    name_en: stacking ratio
+    verify_by: '014'
+  stacking_capex:
+    name_ja: 立体化の資本増加率
+    name_en: stacking capital increment
+    verify_by: '014'
+  automation:
+    name_ja: 自動化率 α
+    name_en: automation rate
+    verify_by: '036'
+  robot_power:
+    name_ja: ロボット・AIの電力
+    name_en: robot and AI power
+    verify_by: '034'
+  robot_capex:
+    name_ja: ロボットの設備費
+    name_en: robot capital cost
+    verify_by: 038
+  robot_life:
+    name_ja: ロボットの寿命
+    name_en: robot lifetime
+    verify_by: 038
+  recycle_fe:
+    name_ja: 鉄の循環率
+    name_en: iron recycling rate
+    verify_by: '012'
+  recycle_cu:
+    name_ja: 銅の循環率
+    name_en: copper recycling rate
+    verify_by: '012'
+  recycle_al:
+    name_ja: アルミの循環率
+    name_en: aluminium recycling rate
+    verify_by: '012'
+  recycle_p:
+    name_ja: リンの循環率
+    name_en: phosphorus recycling rate
+    verify_by: '026'
+  recycle_ag:
+    name_ja: 銀の循環率
+    name_en: silver recycling rate
+    verify_by: '013'
+  use_fe:
+    name_ja: 鉄の使用原単位
+    name_en: iron use intensity
+    verify_by: '025'
+  use_cu:
+    name_ja: 銅の使用量
+    name_en: copper use
+    verify_by: '025'
+  use_al:
+    name_ja: アルミの使用量
+    name_en: aluminium use
+    verify_by: '025'
+  use_p:
+    name_ja: リンの使用量
+    name_en: phosphorus use
+    verify_by: '026'
+  use_ag:
+    name_ja: 銀の使用量
+    name_en: silver use
+    verify_by: '013'
+  rock_recovery:
+    name_ja: 普通岩の回収率
+    name_en: recovery from common rock
+    verify_by: '002'
+  rock_energy:
+    name_ja: 普通岩処理の電力
+    name_en: rock processing electricity
+    verify_by: '002'
+  rock_staff:
+    name_ja: 普通岩処理の要員
+    name_en: rock processing staff
+    verify_by: '002'
+  rock_capex:
+    name_ja: 普通岩処理の設備費
+    name_en: rock processing capital cost
+    verify_by: '002'
+  heat_dT:
+    name_ja: 許容気温上昇
+    name_en: allowed warming
+    verify_by: '031'
+  heat_rad:
+    name_ja: 放射復元係数
+    name_en: radiative restoring coefficient
+    verify_by: '031'
+  mix_height:
+    name_ja: 混合層高さ
+    name_en: mixing height
+    verify_by: '031'
+  wind_speed:
+    name_ja: 混合層の平均風速
+    name_en: mixed-layer wind speed
+    verify_by: '031'
+  mcc.total_population:
+    verify_by: '022'
+  mcc.density:
+    verify_by: '017'
+  mcc.haul_ref:
+    verify_by: '050'
+  mcc.haul_geometry:
+    verify_by: '050'
+  mcc.scale_exponent:
+    verify_by: '050'
+  mcc.capital_budget:
+    verify_by: 008
+  mcc.transport_budget:
+    verify_by: '050'
+  mcc.self_share:
+    verify_by: '023'
+  mcc.reserve_scale:
+    verify_by: '040'
+  mcc.critical_tau:
+    verify_by: '040'
+  mcc.transport_loss:
+    verify_by: '050'
+  mcc.resource_penalty:
+    verify_by: '025'
+  mcc.hazard_share:
+    verify_by: '051'
+algorithms:
+- id: AL-01
+  name: 産業連関分析
+  math: レオンチェフ逆行列, スペクトル半径
+  inputs: 投入係数A, 最終需要
+  outputs: 総産出, 再生産条件
+  complexity: O(n^3)
+  code: src/shinagawa_rail/models/input_output.py
+  test: tests/test_models.py
+  papers:
+  - '000'
+  - '001'
+  version: '1.0'
+- id: AL-02
+  name: 物質循環・散逸モデル
+  math: 質量保存
+  inputs: 循環率, 使用量
+  outputs: 補填量, 枯渇年
+  complexity: O(1)
+  code: src/shinagawa_rail/models/materials.py
+  test: tests/test_models.py
+  papers:
+  - '000'
+  version: '1.0'
+- id: AL-03
+  name: 排熱の箱モデル
+  math: エネルギー収支
+  inputs: ΔT, 風速, 混合層
+  outputs: 許容排熱
+  complexity: O(1)
+  code: src/shinagawa_rail/models/heat.py
+  test: tests/test_models.py
+  papers:
+  - '000'
+  version: '1.0'
+- id: AL-04
+  name: コーホート要因法
+  math: レスリー行列
+  inputs: 出生率, 死亡率
+  outputs: 年齢構成
+  complexity: O(T·a)
+  code: src/shinagawa_rail/models/population.py
+  test: tests/test_models.py
+  papers:
+  - '000'
+  version: '1.0'
+- id: AL-05
+  name: MVC-R1 最小文明圏モデル
+  math: 混合整数線形計画
+  inputs: 72パラメータ, WIOD係数
+  outputs: P, A, G, 部門配置
+  complexity: NP困難(整数変数約10で実用上即時)
+  code: src/shinagawa_rail/optimization/mvc.py
+  test: tests/test_mvc.py
+  papers:
+  - '000'
+  - '001'
+  version: '1.0'
+- id: AL-06
+  name: 連鎖停止の最大不動点
+  math: 単調写像
+  inputs: A, τ
+  outputs: 操業率
+  complexity: O(n^3)
+  code: src/shinagawa_rail/analysis/network.py
+  test: tests/test_models.py
+  papers:
+  - '000'
+  version: '1.0'
+- id: AL-07
+  name: Sobol'・LHS感度分析
+  math: 分散分解
+  inputs: 範囲
+  outputs: S1, ST
+  complexity: O(2^m(d+2))回の求解
+  code: src/shinagawa_rail/analysis/uncertainty.py
+  test: tests/test_mvc.py
+  papers:
+  - '000'
+  version: '1.0'
+- id: AL-08
+  name: 長期動態
+  math: 年次差分方程式
+  inputs: 備蓄, 出生率
+  outputs: サービス水準
+  complexity: O(T)
+  code: src/shinagawa_rail/simulation/longrun.py
+  test: tests/test_mvc.py
+  papers:
+  - '000'
+  version: '1.0'
+- id: AL-09
+  name: MCC-R1 静的分割
+  math: MILP+施設配置(商圏)
+  inputs: 分割数, 輸送距離
+  outputs: 必要労働, 最適供給圏
+  complexity: LP1回×探索点数
+  code: src/shinagawa_rail/multicell/partition.py
+  test: tests/test_multicell.py
+  papers:
+  - '001'
+  version: '0.1'
+- id: AL-10
+  name: 文明細胞ネットワークの生成と指標
+  math: ランダムグラフ, ラプラシアン固有値
+  inputs: N, 構造種別, 乱数
+  outputs: 接続, λ2, モジュール性
+  complexity: O(N^3)
+  code: src/shinagawa_rail/multicell/network.py
+  test: tests/test_multicell.py
+  papers:
+  - '001'
+  version: '0.1'
+- id: AL-11
+  name: MCC-R1 代謝動態
+  math: 保存則, 最小二乗流, レオンチェフ型不足
+  inputs: 設計, 擾乱
+  outputs: Φ(t), 備蓄, 設備
+  complexity: O(T(N^2 K+E K))
+  code: src/shinagawa_rail/multicell/dynamics.py
+  test: tests/test_multicell.py
+  papers:
+  - '001'
+  version: '0.1'
+- id: AL-12
+  name: 自律性・接続性指標
+  math: 最小値汎関数
+  inputs: 供給, 需要, 期間
+  outputs: A(i,k,T), 接続性8指標
+  complexity: O(T)
+  code: src/shinagawa_rail/multicell/autonomy.py
+  test: tests/test_multicell.py
+  papers:
+  - '001'
+  version: '0.1'
+- id: AL-13
+  name: 設備更新の分岐モデル
+  math: 常微分方程式, 分岐理論
+  inputs: η, m, δ, ρ
+  outputs: 平衡点, 固有値, η_c
+  complexity: O(1)
+  code: src/shinagawa_rail/multicell/theory.py
+  test: tests/test_multicell.py
+  papers:
+  - '001'
+  version: '0.1'
+- id: AL-14
+  name: 文明種子の縮約モデル
+  math: 指数成長, 均斉成長
+  inputs: g, δ, ψ, T
+  outputs: 初期質量, 初期人口
+  complexity: O(1)
+  code: src/shinagawa_rail/multicell/theory.py
+  test: tests/test_multicell.py
+  papers:
+  - '001'
+  version: '0.1'
+- id: AL-15
+  name: 接続構造の山登り最適化
+  math: 局所探索
+  inputs: 訓練用擾乱
+  outputs: S9の接続
+  complexity: O(反復×シミュレーション)
+  code: src/shinagawa_rail/multicell/scenarios.py
+  test: tests/test_multicell.py
+  papers:
+  - '001'
+  version: '0.1'
+experiments:
+  EXP-001:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ01,RQ10
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-002:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ02
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-003:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ02–04
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-004:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ01
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-005:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ03,06–08,11,12
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-006:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ02
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-007:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ05,RQ10
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-008:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ09
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-009:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - 検証
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-010:
+    paper: '000'
+    model: MVC-R1
+    purpose: null
+    hypotheses:
+    - RQ08
+    script: experiments/run.py
+    params: configs/parameters.yaml
+    reproducibility: 固定シード。第001論文の作業時に結果の一致を確認(management/reports/regression_000.md)
+  EXP-101:
+    paper: '001'
+    model: MCC-R1
+    purpose: 分割数と維持コスト
+    hypotheses:
+    - H2
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-102:
+    paper: '001'
+    model: MCC-R1
+    purpose: 最適分割規模の条件依存
+    hypotheses:
+    - H2
+    - H4
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-103:
+    paper: '001'
+    model: MCC-R1
+    purpose: 接続構造の比較
+    hypotheses:
+    - H5
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-104:
+    paper: '001'
+    model: MCC-R1
+    purpose: 細胞数と機能維持・喪失リスク
+    hypotheses:
+    - H1
+    - H4
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-105:
+    paper: '001'
+    model: MCC-R1
+    purpose: 自律性と接続性の相図
+    hypotheses:
+    - H3
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-106:
+    paper: '001'
+    model: MCC-R1
+    purpose: 自律性の時間依存
+    hypotheses:
+    - H6
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-107:
+    paper: '001'
+    model: MCC-R1
+    purpose: 設備更新の分岐と復旧
+    hypotheses:
+    - H6
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-108:
+    paper: '001'
+    model: MCC-R1
+    purpose: 臨界現象と有限サイズ効果
+    hypotheses:
+    - H1
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-109:
+    paper: '001'
+    model: MCC-R1
+    purpose: 大域感度と順位の頑健性
+    hypotheses:
+    - H5
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-110:
+    paper: '001'
+    model: MCC-R1
+    purpose: 供給遅延・三つの最小規模・文明種子
+    hypotheses:
+    - H7
+    - H8
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-111:
+    paper: '001'
+    model: MCC-R1
+    purpose: 多目的設計の非劣解
+    hypotheses:
+    - H2
+    - H3
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-112:
+    paper: '001'
+    model: MCC-R1
+    purpose: 検証
+    hypotheses: []
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+  EXP-113:
+    paper: '001'
+    model: MCC-R1
+    purpose: 最適な細胞数の条件依存(障害率・資源偏在・総人口)
+    hypotheses:
+    - H4
+    script: experiments/run_multicell.py
+    params: configs/multicell.yaml, configs/parameters.yaml
+    reproducibility: 固定シード
+issues:
+- id: IS-001
+  content: 72パラメータ中59個が研究上の仮定
+  found_in: '000'
+  importance: 高
+  scope: 全結果
+  resolve_by:
+  - 019
+  - '044'
+  - '036'
+  - '032'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-002
+  content: 最小産業規模の経験的指標の妥当性
+  found_in: '000'
+  importance: 高
+  scope: 最小人口
+  resolve_by:
+  - 019
+  - '050'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-003
+  content: 国内供給率70%という閾値への依存
+  found_in: '000'
+  importance: 高
+  scope: 最小人口
+  resolve_by:
+  - 019
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-004
+  content: 整数条件の緩和による産業不可分性への影響
+  found_in: '000'
+  importance: 中
+  scope: モンテカルロ・Sobol'の結果
+  resolve_by:
+  - '041'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-005
+  content: 研究開発設備能力と実際の研究者数の差
+  found_in: '000'
+  importance: 中
+  scope: 知識要員 N_K の解釈
+  resolve_by:
+  - '035'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-006
+  content: エネルギーデータ(2009年)と産出額(2014年)の参照年の不一致
+  found_in: '000'
+  importance: 中
+  scope: 電力需要
+  resolve_by:
+  - 049
+  - '007'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-007
+  content: 設備を製造する設備の再生産可能性
+  found_in: '000'
+  importance: 高
+  scope: 長期存続
+  resolve_by:
+  - '020'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-008
+  content: 産業部門の集約による重要品目の欠落
+  found_in: '000'
+  importance: 高
+  scope: 最小人口・連鎖停止
+  resolve_by:
+  - 019
+  - '021'
+  - '043'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-009
+  content: 技術の世代間継承
+  found_in: '000'
+  importance: 中
+  scope: 長期存続
+  resolve_by:
+  - '035'
+  - '044'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-010
+  content: 排熱モデルの実証的妥当性
+  found_in: '000'
+  importance: 中
+  scope: 面積の下限
+  resolve_by:
+  - '031'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-011
+  content: モンテカルロ標本における実行可能率の解釈(確率ではない)
+  found_in: '000'
+  importance: 中
+  scope: 表9.2の読み方
+  resolve_by:
+  - '022'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-012
+  content: 参考文献の原文確認不足
+  found_in: '000'
+  importance: 高
+  scope: 新規性・根拠区分
+  resolve_by:
+  - '000'
+  status: 未解決
+  resolution: null
+  note: 検証候補。実装上の誤りとは断定していない
+- id: IS-013
+  content: 輸送費用が距離に比例するという仮定(長距離海運は割安)
+  found_in: '001'
+  importance: 高
+  scope: 最適分割規模
+  resolve_by:
+  - '050'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-014
+  content: 規模の経済が最小規模で尽きるか、際限なく続くか
+  found_in: '001'
+  importance: 高
+  scope: 分割が無償になるかどうか
+  resolve_by:
+  - 019
+  - '050'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-015
+  content: 障害の頻度・空間相関・伝播率がすべて仮定
+  found_in: '001'
+  importance: 高
+  scope: H1, H5
+  resolve_by:
+  - '051'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-016
+  content: 知識生産の収穫逓増(人口規模とともに増える技術進歩)を未考慮
+  found_in: '001'
+  importance: 高
+  scope: 全球統合の利益を過小評価
+  resolve_by:
+  - '035'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-017
+  content: 政治・制度・紛争と文明境界の不一致を未考慮
+  found_in: '001'
+  importance: 中
+  scope: 文明細胞の定義
+  resolve_by:
+  - '024'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-018
+  content: サービス層が細胞内だけで供給される仮定
+  found_in: '001'
+  importance: 中
+  scope: 障害時Φ
+  resolve_by:
+  - '045'
+  - '040'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-019
+  content: 配分規則(均等削減・最小二乗流)が結果に与える影響
+  found_in: '001'
+  importance: 中
+  scope: S0–S9の比較
+  resolve_by:
+  - '040'
+  - '024'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-020
+  content: 現地製造比率ψと設備の質量換算の根拠がない
+  found_in: '001'
+  importance: 高
+  scope: 文明種子
+  resolve_by:
+  - '052'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-021
+  content: 生物学的類推の検証可能な予測への変換
+  found_in: '001'
+  importance: 低
+  scope: 概念の有用性
+  resolve_by:
+  - '001'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-022
+  content: 主要文献の全文確認が一部にとどまる
+  found_in: '001'
+  importance: 高
+  scope: 新規性の評価
+  resolve_by:
+  - '001'
+  status: 未解決
+  resolution: null
+  note: null
+- id: IS-023
+  content: 等加重Φは文明が崩壊しても約1/8残る(使われず在庫に残った鉱物を充足と数えるため)
+  found_in: '001'
+  importance: 中
+  scope: H1の判定、低いΦの解釈
+  resolve_by:
+  - '001'
+  status: 未解決
+  resolution: null
+  note: 自動試験(能力0)で発見。支出加重・必需加重を併記。次版で「利用できた量」に基づく指標へ変える
+- id: IS-024
+  content: 計画した10網のうち人間・医療・情報・知識の流れを網として計算していない
+  found_in: '001'
+  importance: 高
+  scope: 自律性と接続性の結論の範囲
+  resolve_by:
+  - '035'
+  - '044'
+  status: 未解決
+  resolution: null
+  note: 流れの実測値がない。長期の自律性だけに解析式で加えた
+- id: IS-025
+  content: S0とS7は域内生産比率も異なり、接続の形だけの効果を分離できていない
+  found_in: '001'
+  importance: 中
+  scope: H5
+  resolve_by:
+  - '001'
+  status: 未解決
+  resolution: null
+  note: 同じ s で構造だけを変えた比較(S1–S7間)では、伝播する障害を除き差は小さい
+versions:
+- date: '2026-12-31'
+  target: '000'
+  version: '0.1'
+  change: 作業稿の初版
+  reason: 第1回作業
+- date: '2026-12-31'
+  target: 体系
+  version: '2.0'
+  change: 第000論文を最終統合論文と位置づけ、旧001を049へ移動。新001を追加
+  reason: 研究体系の再編
+- date: '2026-12-31'
+  target: '001'
+  version: '0.1'
+  change: 作業稿の初版(MCC-R1, EXP-101〜113)
+  reason: 第2回作業
+- date: '2026-12-31'
+  target: 体系
+  version: '2.0'
+  change: 050–052を追加(001の仮定を検証するため)
+  reason: 第001論文の感度分析
+- date: '2026-12-31'
+  target: 管理基盤
+  version: '1.0'
+  change: management/ を新設
+  reason: 一元管理

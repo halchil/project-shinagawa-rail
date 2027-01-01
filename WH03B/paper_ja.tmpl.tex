@@ -1,0 +1,297 @@
+\documentclass[a4paper,10pt]{ltjsarticle}
+\usepackage[haranoaji]{luatexja-preset}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,array,tabularx,geometry,caption,float}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\geometry{margin=23mm}
+\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small}
+\newtheorem{thm}{定理}
+\newtheorem{lem}{補題}
+\newtheorem{prop}{命題}
+\newtheorem{cor}{系}
+\renewcommand{\proofname}{証明}
+\newcommand{\pd}{\partial}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\title{ワームホールの喉で作用は微分できるか\\{\large beyond Horndeski 解の一次変分、許容される変分、局在源の一意性}}
+\author{プロジェクト・シナガワレイル　WH-03B\thanks{作業稿。査読を受けていない。導出・計算・執筆は AI(Claude)が行い、人による検証は済んでいない。}}
+\date{2027年1月1日}
+\begin{document}
+\maketitle
+\begin{abstract}
+物質なしの解かどうかは、作用の一次変分が零になるかで判定する。ところが、Bakopoulos、Charmousis、Kanti のワームホールでは理論関数が喉で特異になり、形式的に計算した一次変分が、有限の作用差の極限と一致する保証がない。前稿 WH-03 はこの区別をしていなかった。本稿は、スカラー場を偶関数に延ばした配位(E1)について、両者が一致する範囲を調べた。
+時間方向の計量だけを変えると、作用差は振幅の大きさによらず厳密に $-2sP_N\eta(0)$ となる。これは有限で零でないので、E1 は真空の停留点ではない。一方、喉で球の半径の傾きを変える変分では、どんなに小さい有限振幅でも作用が $+\infty$ になり、方向微分は存在しない。静的球対称の変分では、作用が有限にとどまる接方向は余次元1の線形空間をなす。その上で方向微分は存在し、線形で、形式的な変分と一致する。この空間は喉での値を制限しないので、負の面密度と正の接線圧力は個別に定まる。$\delta'$ 型の源は一方向が定まらない。
+4次元のコンパクト台の変分では、作用が実数であるという条件だけから、喉でのスカラー場の変分が恒等的に零になる。したがって、スカラー源の有無はこの枠組みでは判定できない。WH-03 の「スカラー源は不要」は、静的な変分に限った主張に改める必要がある。
+\end{abstract}
+\renewcommand{\abstractname}{Abstract}
+\begin{abstract}
+Whether a configuration is a vacuum solution is decided by the first variation of the action. For the wormhole of Bakopoulos, Charmousis and Kanti the theory functions are singular at the throat, so the formally computed variation need not equal the limit of finite action differences. For the even continuation (E1) we find: (i) for lapse variations the finite difference is exactly $-2sP_N\eta(0)\neq0$, hence E1 is not stationary; (ii) if the slope of the areal radius is varied at the throat, the action is $+\infty$ at every nonzero amplitude, and no directional derivative exists; (iii) among static spherical variations the finite-action tangent directions form a linear space of codimension one, on which the derivative exists, is linear and agrees with the formal one. Throat values are unrestricted there, so the negative surface density and positive tangential pressure are individually determined, while one combination of $\delta'$ sources is not; (iv) for compactly supported four-dimensional variations, reality of the action alone forces the scalar variation to vanish on the throat, so a scalar source cannot be tested. This is an unreviewed working paper produced by an AI system.
+\end{abstract}
+
+\section*{判定表}
+\begin{table}[H]\centering\small
+\caption{変分の方向ごとの判定。背景は E1、$\alpha>0$。$D$ は有限作用差の極限、$I$ は形式的な一次変分。}\label{t:judge}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{33mm}lllLL}\toprule
+変分の方向 & 有限作用 & 両側の $D$ & $D=I$ & 検出できる源 & 根拠\\\midrule
+$N$(値・傾きとも任意。4次元でも可) & 有限 & 存在 & 一致 & 面密度 $\sigma$ & 証明(定理\ref{t:lapse})\\
+$R$(喉で傾き0) & 有限 & 存在 & 一致 & 接線圧力 $p$ & 証明(定理\ref{t:T})\\
+$R$(喉で傾き非零) & $+\infty$ & なし & --- & なし & 証明(定理\ref{t:div})\\
+$A$(任意) & 有限 & 存在 & 一致 & 動径圧力(値は0) & 証明(定理\ref{t:T})\\
+$\phi$ 静的球対称、喉で傾き0 & 有限 & 存在 & 一致 & スカラー源(値は0) & 証明(定理\ref{t:T})\\
+$\phi$ だけ、喉で傾き非零 & 定義できない & なし & --- & なし & 証明(定理\ref{t:div})\\
+$\phi$ 静的、喉で角度に依存 & $+\infty$ か定義できない & なし & --- & なし & 主要項の解析と数値(\ref{s:asph}節)\\
+$\phi$ 4次元コンパクト台、喉で値が非零 & 実数でない & なし & --- & なし & 証明(定理\ref{t:time})\\
+$\delta g_{\mu\nu}$ 4次元(喉の外的曲率を変えない) & 有限 & 存在 & 一致 & 面応力の6成分 & 証明(定理\ref{t:4d})\\\bottomrule
+\end{tabularx}\end{table}
+
+\section{何を微分しているのか}
+関数 $f(x)$ の停留点は $f'(x)=0$ で決まる。ただし $f$ が微分できない点では、式の上で微分記号を動かして得た数に意味があるとは限らない。作用 $S[u]$ でも事情は同じである。次の三つを区別する。
+\begin{align}
+D(v)&=\lim_{s\to0}\frac{S[u+sv]-S[u]}{s},\label{e:D}\\
+I(v)&=\int\frac{\pd}{\pd s}\mathcal L[u+sv]\Big|_{s=0},\label{e:I}\\
+D_\varepsilon(v)&=\text{正則化した作用 }S_\varepsilon\text{ の方向微分}.\label{e:De}
+\end{align}
+停留性の定義は $D$ である。$I$ が $D$ に等しいには、極限と積分を交換できなければならない。例えば $\int_0^1(s^3/x^2)e^{-s^2/x}dx=se^{-s^2}$ では、被積分関数の $s$ 微分は $s=0$ で各点で零なので $I=0$ だが、$D=1$ である。$D_\varepsilon\to I$ を示しても、$\varepsilon$ を先に零にした元の作用の微分可能性は分からない。
+
+前稿 WH-03 は、二つの方法で $I(v)$ を計算し、$I$ が有限で零でないことから「真空弱解でない」と結論した。同時に、半径の傾きを変えると二次の項が対数発散することも記していた。この発散があるのに、$I$ から源の全成分を決めてよいのか。本稿は次の二つを分けて答える。
+\begin{description}\setlength{\itemsep}{0pt}
+\item[問1] 許容される変分を一つ選んで、真空の停留性を否定できるか。
+\item[問2] 全ての許容変分に対して、どの局在源が必要十分か。成分ごとに評価できるか。
+\end{description}
+
+\section{設定}
+\subsection{作用と背景}
+符号は $(-,+,+,+)$、$X=-\frac12(\pd\phi)^2$、$S=\frac1{2\kappa}\int\sqrt{-g}\,\mathcal L\,d^4x$ とする。静的球対称では
+\begin{equation}
+ds^2=-N^2dt^2+A^2d\ell^2+R^2d\Omega^2,\qquad S=\frac{4\pi}{2\kappa}\int dt\,d\ell\,L ,
+\end{equation}
+とし、縮約した式の値には $4\pi/2\kappa$ を含めず、単位時間当たりで表す。作用差は、喉の近くにコンパクトな台をもつ変形について $\int(\mathcal L[u_s]-\mathcal L[u])$ で定義する。
+
+理論は原論文\cite{bakopoulos2022}の付録Aの関数で、$F_5$ の分母を $y^5$ から $y^3$ に直したものとする。印刷式では喉の外で既に方程式が成り立たない(WH-03、WH-03A)。$-X=y^2w^2$、$w^2=1-\sqrt2b_1y$、$b_1=r_0/\lambda$ で、喉側の枝では $X\to0$ のとき $y\to1/\sqrt2b_1$、
+\begin{equation}
+w\simeq b_1\sqrt{-2X}\label{e:w}
+\end{equation}
+となる。$G_2,\dots,G_5$ は $w$ に比例して零になり、$G_{4X},G_{5X}\sim w^{-1}$、$F_4\sim w^{-5}$、$F_5\sim w^{-7}$ である。\textbf{この関数は $X>0$ と $X<-2/27b_1^2$ で実数にならない。}変分の台は、非可逆点 $r_*$ の内側($|\ell|<{{lstar}}M$)に置く。$X$ が下限に近づかないので、小さい $s$ では枝は変わらない。
+
+背景 E1 は $r^2=r_0^2+\ell^2$、$N=u\equiv\sqrt h$、$R=r$、$A=\ell/ruw$、$\phi$ は偶である。喉では
+\begin{equation}
+N'(0)=R'(0)=\phi'(0)=0,\quad R''(0)=\frac1{r_0},\quad \phi''(0)=-\frac{\lambda}{r_0^2(1-\lambda)}\ne0,\quad u_0=1-\lambda\label{e:bg}
+\end{equation}
+となる。$R'$ と $\phi'$ が\textbf{同じ点で零になる}ことが、以下で要点になる。基準値は $M=1$、$\alpha=0.3M^2$、$\lambda=0.4$ である。
+
+\subsection{一階形}
+$\phi=\phi(\ell)$ のとき、$s=\sigma\sqrt2y$($\sigma=\sgn\phi'$)、$s_0=\sigma/b_1$、$d=R'/Aw$ と置くと、部分積分で
+\begin{align}
+L={}&N'\Bigl[4(1+2\alpha s^2)Rd-8\alpha s\,d^2-\tfrac83\alpha(s^3-s_0^3)R^2+8\alpha(s-s_0)\Bigr]\notag\\
+&+NAw\bigl[2(1-2\alpha s^2)+2\alpha s^4R^2+2(1+2\alpha s^2)d^2\bigr]-\tfrac{16}3\alpha(s^3-s_0^3)NRR'+\frac{dB}{d\ell}\label{e:L1}
+\end{align}
+となる。$B$ は $O(w)$ の係数をもち、$\phi'$ の零点を通して連続なので、コンパクト台の変分に寄与しない。二階微分を含む元の $L$ と式(\ref{e:L1})の積分は、喉を含む有限振幅の変形($s=\pm0.004$、4組のパラメータ)で {{l1l2}} 以内で一致した。振幅が大きく $\phi'$ に新しい零点ができる場合は、定理\ref{t:div}の理由で作用が発散するので、比較から除いた。この形は、$\phi$ 一定面による分解\cite{gleyzes2015}で、外的曲率の2次と3次の項がそれぞれ $w^{-1}$、$w^{-2}$ で増幅されることを表す。
+
+\section{問1:時間成分だけの変分}\label{s:lapse}
+\begin{thm}\label{t:lapse}
+$A,R,\phi$ を固定し、$N\to N+s\,\zeta(t,\ell,\Omega)$ とする。$\zeta$ は滑らかでコンパクトな台をもち、$|s|\max|\zeta|<\min N$ とする。このとき、$s$ が有限でも
+\begin{equation}
+S[N+s\zeta]-S[N]=-\frac{2P_N}{2\kappa}\,s\int dt\,d\Omega\;\zeta(t,0,\Omega),\qquad
+P_N=4r_0(1-\lambda)\Bigl(1+\frac{2\alpha\lambda}{r_0^2}\Bigr)>0\label{e:exact}
+\end{equation}
+が厳密に成り立つ。したがって E1 は真空の停留点ではない。
+\end{thm}
+\begin{proof}
+空間計量と $\phi$ が時間によらないので、時刻一定面の外的曲率は零で、$R^{(4)}=R^{(3)}-2N^{-1}\Delta N$、$\nabla_t\nabla^t\phi=N^{-1}\pd^iN\pd_i\phi$、$\nabla_t\nabla_i\phi=0$ となる。$\mathcal L$ の各項は $\nabla\nabla\phi$ と曲率について反対称化されているので、時間成分を高々一度しか含まない。よって $\sqrt{-g}\mathcal L$ は $N$ とその空間微分について一次で、$N$ の時間微分を含まない。作用差は $s$ に厳密に比例し、時間窓の端からの寄与もない。
+
+被積分関数は有界なので、喉を $\pm\epsilon$ で切った極限として積分できる。喉の外では $E_N=0$ なので、残るのは境界項 $-[P_N]\zeta(t,0,\Omega)$ だけである(背景が球対称なので角度微分の項は積分で消える)。式(\ref{e:L1})から $P_N=4(1+2\alpha s^2)Rd-8\alpha s\,d^2+O(w)$。右側の喉では $d\to u_0$、$s\to s_0=-\lambda/r_0$ なので
+\begin{equation}
+P_N(0^+)=4r_0(1-\lambda)\Bigl[1+\frac{2\alpha\lambda^2}{r_0^2}+\frac{2\alpha\lambda(1-\lambda)}{r_0^2}\Bigr],
+\end{equation}
+これは(\ref{e:exact})に等しい。左側では $d$ と $s$ の符号が反転し $P_N(0^-)=-P_N(0^+)$、$[P_N]=2P_N$ となる。
+\end{proof}
+この証明は、正則化も、極限と積分の交換も使わない。二階微分を残した元の作用で計算した作用差は、{{lapseN}}通りのパラメータ・台・振幅($s=\pm10^{-1},\pm10^{-3}$)で、式(\ref{e:exact})と {{lapsemax}} 以内で一致した。35桁、96点の積分では差が {{lapsemp}} になる。基準値の商は ${{lapseval}}M$ である(図\ref{f:dif}(a))。
+
+\begin{figure}[htb]\centering\includegraphics[width=.97\linewidth]{figures/fig1_difference.pdf}
+\caption{(a) $N$ を変えたときの有限の作用差。(b) $R$ の傾きを変えたとき、$|\ell|<\rho$ を除いた作用差。二つの符号の点は重なる。計算値。}\label{f:dif}\end{figure}
+
+\section{問2:一般の静的球対称変分}
+変分を $v=(\eta,a,\varrho,\psi)$($N,A,R,\phi$ の順)とする。
+
+\subsection{作用が有限でなくなる方向}
+\begin{thm}\label{t:div}
+$\alpha>0$ とし、$u_s$ を背景 E1 を通る滑らかな曲線($u_0=\mathrm{E1}$、差はコンパクト台)とする。十分小さい $s\ne0$ について、$\phi_s'$ の零点を $\ell_c(s)$ とする。作用密度が喉の近くで Lebesgue 可積分であるための必要十分条件は
+\begin{equation}
+R_s'(\ell_c(s))=0\label{e:cond}
+\end{equation}
+である。特に $\varrho'(0)\ne0$ で他を固定した変分では、$s$ の両符号で $S=+\infty$ となり、
+\begin{equation}
+\int_{|\ell|>\rho}\!\!\Delta L\,d\ell=2C\,\varrho'(0)^2s^2\ln\frac1\rho+O(1),\quad
+C=2r_0(1-\lambda)^2\Bigl(1+\frac{2\alpha\lambda^2}{r_0^2}\Bigr)+8\alpha\lambda(1-\lambda)^2u_r(r_0)>0 .\label{e:log}
+\end{equation}
+\end{thm}
+\begin{proof}
+$\phi''(0)\ne0$ なので、小さい $s$ で零点 $\ell_c$ は一つで、$x=\ell-\ell_c$ とすると $w=\kappa|x|(1+O(x))$、$\kappa>0$ である。式(\ref{e:L1})で $w^{-1}$ 以上に特異なのは
+\begin{equation}
+-\frac{8\alpha s N'R'^2}{A^2w^2}+\frac{(1+2\alpha s^2)(4N'RR'+2NR'^2)}{Aw}\label{e:sing}
+\end{equation}
+だけである。$R_s'(\ell_c)=0$ なら $R'=O(x)$ で、全体が有界になる。$R_s'(\ell_c)\ne0$ とする。$N_s'(\ell_c)\ne0$ なら第1項が $\sgn(x)/x^2$ で発散し、可積分でない($s$ の符号が $x=0$ で反転するので、絶対可積分でなく、値は切り取り方による)。$N_s'(\ell_c)=0$ なら $1/|x|$ の項が残り、係数は $R_s'(\ell_c)^2$ と、背景で $C>0$ になる連続関数との積なので、小さい $s$ で正である。よって積分は $+\infty$ になる。$\varrho$ だけの変分では $\ell_c=0$、$N'(0)=0$ なので後者にあたる。背景の値 $Aw=|\ell|/r_0u_0$、$N'\simeq u_r\ell/r_0$ を入れて(\ref{e:log})を得る。$L$ は $R$ について厳密に2次なので、$s^2$ より高い次数の項はない。
+\end{proof}
+基準値では $2C={{twoC}}$ で、WH-03 の $\pd^2L/\pd R'^2\simeq4.57/|\ell|$ と一致する。$\rho$ を1桁ずつ小さくして求めた対数の係数は、4組のパラメータと両符号で、式(\ref{e:log})と相対 {{logmax}} 以内で一致した(図\ref{f:dif}(b))。\textbf{$\varrho(0)$ が何であっても、発散は $\varrho'(0)$ だけで決まる。}
+
+$\phi$ だけを $\psi'(0)\ne0$ で変えると、零点は $\ell_c\simeq-s\psi'(0)/\phi''(0)$ へ動くが、$R'$ の零点は $\ell=0$ に残る。条件(\ref{e:cond})が破れ、$\ell_c$ で $\sgn(x)/x^2$ 型の発散が起きる。係数の予想 ${{mvpred}}$($s=0.002$)に対し、計算値は左右の平均で ${{mvnum}}$ だった。\textbf{切り取りを元の喉 $\ell=0$ に固定し、$\rho>|\ell_c|$ で止めると、商は有限の値({{naive}})を示し、発散を見落とす。}
+
+$\alpha=0$ では(\ref{e:sing})の第1項がなく、$R_s'(\ell_c)\ne0$ でも $N_sR_s'+2N_s'R_s=0$ なら打ち消し合って有限になる。このため許容集合は二つの枝をもつ。以下は $\alpha>0$ とする。
+
+\subsection{許容される方向と、方向微分}
+\begin{thm}\label{t:T}
+$\alpha>0$ とする。作用が有限な滑らかな曲線の、E1 での接ベクトルの全体は、余次元1の線形空間
+\begin{equation}
+\mathcal T=\Bigl\{(\eta,a,\varrho,\psi)\ \Big|\ \frac{\varrho'(0)}{R''(0)}=\frac{\psi'(0)}{\phi''(0)}\Bigr\}\label{e:T}
+\end{equation}
+である。$v\in\mathcal T$ なら、$v$ に接する有限作用の曲線 $u_s$ があり、どの曲線でも
+\begin{equation}
+\frac{d}{ds}S[u_s]\Big|_{s=0}=I(v)=-2\bigl[P_N\,\eta(0)+P_R\,\varrho(0)\bigr]\label{e:DT}
+\end{equation}
+となる。$P_R=4u_0^2(1+2q)+4r_0u_0u_r(1+2q)+16\alpha\lambda u_0^2u_r/r_0$、$q=\alpha\lambda^2/r_0^2$、$u_r=u_r(r_0)$ である。
+\end{thm}
+\begin{proof}
+\textit{必要性。}(\ref{e:cond})と $\phi_s'(\ell_c)=0$ を $s=0$ で微分すると、$\varrho'(0)+R''(0)\dot\ell_c=0$、$\psi'(0)+\phi''(0)\dot\ell_c=0$ となる。$\dot\ell_c$ を消すと(\ref{e:T})を得る。
+
+\textit{標準形。}曲線 $u_s$ を、コンパクト台の座標変換で $\ell_c(s)$ を $\ell=0$ へ移す。作用は変わらない。移した後は $\phi_s'(0)=R_s'(0)=0$ なので、滑らかな $p,q$ を用いて $\phi_s'=\ell p(\ell,s)$、$R_s'=\ell q(\ell,s)$、$p(0,0)\ne0$ と書ける。このとき $w=|\ell|$ と正の滑らかな関数の積になる。作用密度の各項は、$\nabla^i\nabla_j\phi=O(\ell^2)$($i,j$ は喉に沿う方向)と $\pd\phi=O(\ell)$ から
+\begin{equation}
+G_{4X}e_2=O(\ell),\quad G_{5X}e_3=O(\ell^3),\quad F_4(\pd\phi)^2\hat e_2\sim\ell^{-5}\ell^2\ell^4,\quad F_5(\pd\phi)^2\hat e_3\sim\ell^{-7}\ell^2\ell^6\label{e:count}
+\end{equation}
+となり、有界である。$\ell>0$ と $\ell<0$ のそれぞれで、端 $\ell=0$ まで含めて $(\ell,s)$ の滑らかな関数になる。
+
+\textit{微分。}密度の $s$ 微分が一様に有界なので、優収束定理から極限と積分を交換でき、$D=I$ となる。喉の外の方程式と(\ref{e:L1})から境界項だけが残る。喉で $\pd L/\pd N''$ などは零になり、$P_A=P_\phi=0$ である。標準形へ移す座標変換は喉で $N'\xi=R'\xi=0$ なので、$\eta(0)$ と $\varrho(0)$ を変えない。よって(\ref{e:DT})は曲線の選び方によらない。
+
+\textit{存在。}$\xi(0)=\psi'(0)/\phi''(0)$ となる $\xi$ をとる。$v-\mathcal L_\xi u$ は $\varrho'(0)=\psi'(0)=0$ を満たすので、この方向へ直線的に進み、$s\xi$ の座標変換を合成すればよい。
+\end{proof}
+条件(\ref{e:T})は座標のとり方によらない。$\mathcal L_\xi u$ は常に $\mathcal T$ に入り、(\ref{e:cond})は「$\phi$ の臨界面で球の半径が停留する」という幾何学的な条件である。境界値 $\eta(0),a(0),\varrho(0),\psi(0)$ には制限がつかない。
+
+\textbf{直線の経路と曲線は区別しなければならない。}$\psi'(0)\ne0$ の $v\in\mathcal T$ に沿って直線 $u+sv$ をとると、$R_s'(\ell_c)={{curvec}}\,s^2/M^2$ が残り(計算例)、有限の $s$ では作用が定義できない。同じ接ベクトルをもつ曲線では有限で、商は ${{curvep}}$、${{curvem}}$($s=\pm0.002$)、予測は ${{curvepred}}$ である。
+
+\begin{table}[htb]\centering\small
+\caption{許容方向の差分商(基準値)。元の二階の作用から計算。傾き・曲率の行は喉での値が零。}\label{t:dir}
+\begin{tabular}{lrrrr}\toprule 方向 & $s=+10^{-3}$ & $s=-10^{-3}$ & 形式的変分 $I$ & 予測(\ref{e:DT})\\\midrule
+{{tabledir}}
+\bottomrule\end{tabular}\end{table}
+
+$\mathcal T$ の標準形($\varrho'(0)=\psi'(0)=0$)の上では、$S$ は $s$ について何回でも微分できる。それ以外の方向では一階の方向微分もない。線形摂動論や二次作用を使う議論は、この制限の下で組み立てる必要がある。安定性は本稿では調べていない。
+
+\subsection{源の一意性}
+喉に台をもつ源を、変分に対する線形汎関数
+\begin{equation}
+\mathcal J(v)=\sum_{q}\bigl(j_q\,\delta q(0)+m_q\,\delta q'(0)\bigr)
+\end{equation}
+とする。$j_q$ が $\delta$ 型、$m_q$ が $\delta'$ 型の源である。
+\begin{cor}\label{c:src}
+静的球対称の許容変分の全てで $D(v)+\mathcal J(v)=0$ となるための必要十分条件は、
+\begin{equation}
+j_N=2P_N,\quad j_R=2P_R,\quad j_A=j_\phi=0,\quad m_N=m_A=0,\quad m_RR''(0)+m_\phi\phi''(0)=0
+\end{equation}
+である。
+\end{cor}
+\noindent $\delta$ 型の4成分は個別に決まる。最小結合の薄殻で表すと
+\begin{equation}
+\kappa\sigma=-\frac{P_N}{r_0^2}<0,\qquad\kappa p=\frac{P_R}{2(1-\lambda)r_0}>0\label{e:sp}
+\end{equation}
+で、WH-03 の値(基準値で $\kappa\sigma={{sig}}/M$、$\kappa p={{p}}/M$)は維持される。$\delta'$ 型では $(m_R,m_\phi)\propto(\phi''(0),-R''(0))$ の一方向が、どの許容変分でも検出できない。「$\delta'$ 型の源は要らない」は正しいが、「$\delta'$ 型の源は零に決まる」とは言えない。
+
+$I(v)$ は全ての滑らかな $v$ で有限で、$D$ の $C^0$ 位相での唯一の連続な拡張になっている。しかし、拡張された方向で $S$ が微分できるわけではない。
+
+\section{4次元の変分}
+\subsection{スカラー場の時間変化は喉で許されない}
+\begin{thm}\label{t:time}
+$u_s$($0\le s<s_1$)を E1 から出る滑らかな曲線とし、差は $t$ についても $\ell$ についてもコンパクトな台をもつとする。喉の近くで常に $X\le0$(作用密度が実数であるための条件)なら、$\phi$ の接ベクトル $\psi$ は喉で恒等的に零である:$\psi(t,0,\Omega)\equiv0$。
+\end{thm}
+\begin{proof}
+$\phi_0''(0)\ne0$ なので、小さい $s$ では各 $(t,\Omega)$ に $\pd_\ell\phi_s=0$ となる $\ell_c(t,\Omega;s)=O(s)$ がある。そこでは喉に沿う微分だけが残り、$\pd_a\phi_s=s\,\pd_a\psi(t,0,\Omega)+O(s^2)$ である。$X\le0$ を $s^2$ で割って $s\to0$ とすると、$f(t,\Omega)=\psi(t,0,\Omega)$ について
+\begin{equation}
+\frac{(\pd_tf)^2}{N_0^2}\le\frac{|\nabla_\Omega f|^2}{r_0^2}\label{e:cone}
+\end{equation}
+を得る。$M(t)=\max_\Omega f$ は Lipschitz 連続で、微分できる点では、最大を与える点での $\pd_tf$ に等しい。最大点では $\nabla_\Omega f=0$ なので、(\ref{e:cone})から $M'(t)=0$。$M$ は台の外で零なので $M\equiv0$。最小値についても同じで、$f\equiv0$ となる。
+\end{proof}
+この証明は $s>0$ だけで成り立つので、片側の変分を許しても状況は変わらない。例えば、喉で値をもつ球対称の $\psi=\chi(t)\psi(\ell)$ では、$\dot\chi\ne0$ の時刻に喉で $X=s^2\dot\chi^2/2N_0^2>0$ となり、$w$ が虚数になる。
+
+したがって、\textbf{静的(単位時間当たり)の変分では $j_\phi=0$ と決まるが、4次元のコンパクト台の変分では $j_\phi$ を検出できない。}喉に任意のスカラー源を加えても、許容される変分は何も感じない。WH-03 の経路 A で $\delta\phi$ の変分が零になったのは $I(v)$ の計算である。その変分は喉で時間変化しており、有限の $s$ では作用が実数でない。
+
+\subsection{計量の変分}
+\begin{thm}\label{t:4d}
+$\delta g_{\mu\nu}(t,\ell,\Omega)$ を滑らかでコンパクトな台をもつ任意の対称テンソルとし、喉($\ell=0$ の面)の外的曲率を一次で変えず、$\psi=O(\ell^2)$ とする。このとき有限作用の曲線がとれ、両側の方向微分が存在して
+\begin{equation}
+D(v)=-\frac1{2\kappa}\int dt\,d\Omega\Bigl[2P_N\,\delta N+2P_R\,\delta R\Bigr]_{\ell=0},\quad
+\delta N=-\frac{\delta g_{tt}}{2u_0},\ \ \delta R=\frac1{4r_0}\Bigl(\delta g_{\theta\theta}+\frac{\delta g_{\varphi\varphi}}{\sin^2\theta}\Bigr).\label{e:4d}
+\end{equation}
+\end{thm}
+\begin{proof}
+$\psi=O(\ell^2)$ なら $\phi_s=\phi_0(\tilde\ell)$ となる滑らかな座標 $\tilde\ell$ がとれ、$\phi$ を固定した場合に帰着する。二次以上の補正を加えて、喉の外的曲率 $K_{ij}$ を有限の $s$ でも零に保つ(喉に沿う計量を決めた後、$\pd_\ell g_{ij}$ を選べばよい)。このとき $K_{ij}=O(\ell)$、$\nabla_i\nabla_j\phi=O(\ell^2)$、$\nabla_\ell\nabla_i\phi=O(\ell)$、$\nabla_\ell\nabla_\ell\phi=O(1)$ なので、次数の数え方(\ref{e:count})がそのまま成り立ち、密度は $s$ について一様に滑らかである。よって $D=I$。$I$ は $v$ の線形汎関数で、許容空間は時間並進、回転、時間反転、空間反転で不変である。背景も同じ対称性をもつので、$I$ は平均した変分だけに依存し、縮約作用の結果に帰着する。
+\end{proof}
+喉での6成分 $\delta g_{ij}(t,0,\Omega)$ は自由に選べるので、面応力テンソル $S^{ij}$ の全成分が一意に決まり、(\ref{e:sp})の $\sigma$、$p$ と、零の非対角成分になる。
+
+10成分の $\delta g_{\mu\nu}$ と $\delta\phi=O(\ell^2)$ を乱数で選び、時間と角度に依存する有限振幅の変形について、4次元の共変な作用を直接積分した(表\ref{t:4dn})。
+\begin{table}[htb]\centering\small
+\caption{非対称な有限振幅変分の差分商($s=\pm10^{-3}$)。縮約作用も部分積分も使わない。}\label{t:4dn}
+\begin{tabular}{lrrrrr}\toprule $(\alpha/M^2,\lambda)$、乱数 & $+s$ & $-s$ & 平均 & 予測(\ref{e:4d}) & 差\\\midrule
+{{table4}}
+\bottomrule\end{tabular}\end{table}
+\noindent 平均と予測の差は、$s$ を 1/10 にすると約 1/100 になる。滑らかな2回以上の微分可能性と合う。
+
+喉の外的曲率を変える一般の変分では、$R$ の傾きと同じ発散が起こる。どの $\delta K_{ij}$ で有限になるかは、4次元の一般の場合には分類していない。
+
+\subsection{角度に依存する静的なスカラー変分}\label{s:asph}
+$\psi(0,\Omega)$ が定数でないと、$\phi_s$ の極大は面から孤立点に変わる。そのまわりの距離を $\varrho$ とすると、$\phi$ 一定面は小さい閉曲面で、外的曲率は $1/\varrho$、$w\sim\varrho$ となる。主要項は
+\begin{equation}
+\sqrt{-g}\mathcal L\simeq u_0\Bigl[\frac{2(1+2q)k_1k_2}{w}+\frac{8\alpha}{b_1}\frac{k_tk_1k_2}{w^2}\Bigr]=O(\varrho^{-3})\label{e:asph}
+\end{equation}
+で($k_1,k_2$ は主曲率、$k_t\ge0$ は時間方向の曲率)、どちらの項も正なので、3次元の積分は対数発散する。$\phi=\phi_0+s\sin\theta\cos\varphi$ の球面平均を4次元の密度から求めると、$\varrho^3\langle\sqrt{-g}\mathcal L\rangle={{asn}}$ となり、(\ref{e:asph})の値 ${{asp}}$ と一致した。(\ref{e:asph})は非退化な極大点についての主要項の解析で、全ての $\psi$ を尽くす証明ではない。
+
+\section{極限の順序}
+\begin{figure}[htb]\centering\includegraphics[width=.97\linewidth]{figures/fig2_limits.pdf}
+\caption{$\varrho(0)=1$、$\varrho'(0)={{slope}}/M$ の変分で、振幅 $s$ と正則化幅 $\varepsilon$ を独立に変えた商。点線は $I(v)$。計算値。}\label{f:lim}\end{figure}
+WH-03 の正則化 I($w\to\sqrt{w^2+\varepsilon^2}$)と II($w\to(w^4+\varepsilon^4)^{1/4}$)を、許容されない方向 $\varrho'(0)\ne0$ に使うと(図\ref{f:lim})、
+\begin{equation}
+\lim_{\varepsilon\to0}\lim_{s\to0}\frac{\Delta S_\varepsilon}{s}=I(v)={{Iform}},\qquad
+\lim_{\varepsilon\to0}\frac{\Delta S_\varepsilon}{s}=\sgn(s)\,\infty\quad(s\ne0\text{ を固定})
+\end{equation}
+となる。$\varepsilon$ を1桁下げるごとの商の増加は、$s=0.1$ で {{perdec}}、式(\ref{e:log})からの予想は {{perdecp}} である。$s\ln(1/\varepsilon)$ を一定に保てば、極限は任意の値にできる。\textbf{I と II が同じ値に収束したことは、元の作用が微分できることの証拠にならない。}WH-03 の試験関数は「値1、微分0」と「値0、微分1」で、$R$ の後者の結果(零)は $D$ の値ではない。
+
+許容される方向では、I と II の $D_\varepsilon$ は $D$ に収束する。III(種の作用への代入)は $\varepsilon\to0$ で ${{III}}M$ に近づき、$D=-2P_N={{m2PN}}M$ と異なる。III は元の作用の正則化ではなく、別の作用の微分である。
+
+\section{全微分か、表面作用か}
+WH-03 の式(10)は、変換後の作用と種の作用の差を $\frac d{d\ell}[\sgn(\ell)f]$、$f=c_0NR^2+2c_1N$ と書いた。式(11)はその共変形 $\nabla_\mu[n^\mu(c_0+c_1{}^{(3)}\!R)]$ である。$n^\mu=-\pd^\mu\phi/\sqrt{-2X}$ は $\pd\phi=0$ の喉で定義されず、左右で向きが逆になる。分布としての微分は
+\begin{equation}
+\frac{d}{d\ell}\bigl[\sgn(\ell)f\bigr]=\underbrace{\sgn(\ell)f'}_{\text{喉を除いた古典微分}}+2f(0)\,\delta(\ell)\label{e:dist}
+\end{equation}
+である。左辺はコンパクト台の変分に全く寄与しない。寄与するのは右辺の第1項だけを作用に入れたときで、その値は $-2\delta f(0)$ になる(検算 ${{flux}}$、予想 ${{fluxp}}$)。\textbf{したがって、WH-03 が「全微分を加えた」と書いた操作は、分布の意味の全微分から喉の表面作用 $2f(0)\delta(\ell)$ を差し引いた、局所可積分な項を加えたことになる。}本当の全微分だけを加えても、許容変分での $D$ は変わらない。
+
+WH-03 §7.2 の反例は、この言い換えの下で成立する。加えた項は $K_{ij}$ の一次だけを含むので、式(\ref{e:cond})の条件を変えず、$P_N$、$P_R$ を同時に打ち消す。ただし、これは「全微分の自由度」ではなく「$\pd\phi=0$ の面に置いた張力を作用に含めるかどうかの違い」である。
+
+\section{WH-03 命題3の書き直し}
+前稿の命題3は、(i) 喉の外の方程式、(ii) $\pd L/\pd q$、$\pd L/\pd q'$、$\pd L/\pd q''$ の背景での有界性、(iii) 鏡映対称性から、「弱解の必要十分条件は $q=N,A,R,\phi$ の全てで $P_q(0^+)=0$」と結論した。(ii) から従うのは $I(v)$ の表式だけである。次のように改める。
+\begin{thm}[命題3の書き直し]\label{t:new}
+作用を、喉で可積分な密度として(表面作用の有無も含めて)指定する。静的球対称で鏡映対称な配位が、(i) $0<|\ell|<\ell_1$ で場の方程式を満たし、(iii) $\phi$ と $R$ が喉で非退化な臨界点をもつとする。
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(a)] $L$ が $N$ について一次で、$\pd L/\pd N$、$\pd L/\pd N'$、$\pd L/\pd N''$ が背景で有界なら、$P_N(0^+)\ne0$ は停留性を否定する十分条件である。
+\item[(b)] (ii$'$) 許容曲線の標準形に沿って、作用密度の $s$ 微分が $s$ について一様に可積分関数で抑えられるなら、静的球対称の許容変分に対する停留性は、$P_N=P_A=P_R=P_\phi=0$ と同値である。
+\item[(c)] 4次元のコンパクト台の変分に対しては、$P_\phi=0$ は必要条件として現れない。
+\end{itemize}
+\end{thm}
+\noindent (i) は境界項だけを残すため、(iii) は跳びを片側値の2倍にし、許容空間 $\mathcal T$ を決めるため、(ii$'$) は $D=I$ のために使う。(a) では (ii$'$) が要らない。付録Aの理論の E1 は全ての仮定を満たす。(a) は定理\ref{t:lapse}、(b) は定理\ref{t:T}、(c) は定理\ref{t:time}から従う。
+
+\section{判定}
+\textbf{問1}　できる。$N$ だけの変分で、有限振幅の作用差が厳密に $-2sP_N\eta(0)\ne0$ になる。結論は E1 と、$F_5$ を修正した付録Aの作用に限る。\\
+\textbf{問2}　静的球対称の許容変分では、負の面密度、正の接線圧力、零の動径圧力、零のスカラー源が必要十分で、個別に決まる。$\delta'$ 型は一方向が不定である。4次元のコンパクト台の変分では、面応力テンソルは一意に決まるが、スカラー源は決まらない。
+
+\section{限界}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item 許容集合を完全に求めたのは静的球対称の場合だけである。4次元では、外的曲率を保つ変分(十分条件)と、$\phi$ の喉での値の必要条件を示した。
+\item 「作用が有限」「作用が実数」を許容の条件とした。$X>0$ への別の延長(例えば $|X|$ を使う)を認めれば別の理論になり、結論も変わり得る。
+\item 台は $r_*$ の内側に限る。$r_*$ をまたぐ変分は扱っていない。Pradhan らのプレプリント\cite{pradhan2026}は、要旨によると、$r_*$ での境界運動量の発散と、喉でのスカラーの完備化への障害を報告している。本文は確認できておらず、本稿との重なりは判断できない。新規性は主張しない。
+\item 出版版の原論文の PDF は確認していない。
+\item $\sigma$、$p$ の読み方は、物質が $g_{\mu\nu}$ に最小結合することを仮定する。
+\end{itemize}
+
+\section{再現方法}
+\texttt{WH03B/} で \texttt{uv sync} の後、\texttt{uv run python -X utf8 code/build\_paper.py --all} を実行する。WH-03 と WH-03A のコードは使っていない。\texttt{WH03A/handoff\_B.md} との照合は、導出と計算の後に行った。
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

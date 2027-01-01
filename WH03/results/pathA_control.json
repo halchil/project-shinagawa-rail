@@ -1,0 +1,23 @@
+[
+ {
+  "tag": "off-throat l0=1.0 (derived F5)",
+  "total": -1.7313872766587003e-09,
+  "junction_prediction": -0.0,
+  "abs_integral": 277.75147017889725,
+  "diff": -1.7313872766587003e-09
+ },
+ {
+  "tag": "off-throat l0=1.0 (printed F5)",
+  "total": -1.9687619767622253,
+  "junction_prediction": -0.0,
+  "abs_integral": 1410.756032963375,
+  "diff": -1.9687619767622253
+ },
+ {
+  "tag": "throat (printed F5)",
+  "total": -31.07254153569845,
+  "junction_prediction": -5.362200437427683,
+  "abs_integral": 32399.340404464656,
+  "diff": -25.710341098270767
+ }
+]

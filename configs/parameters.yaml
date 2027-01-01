@@ -1,0 +1,84 @@
+# 縮約統合モデル (MVC-R1) のパラメータ
+# ev (根拠区分): A=本リポジトリの処理済み実データから算出 / B=文献・公的資料の値(原文確認状況は note) /
+#               C=本研究の仮定(文献による裏付け未了) / D=他パラメータと物理関係から導出
+# level: 主張水準 Level 0-6 (docs/technology_readiness.md)。 dist: uniform | loguniform
+# low/high は「信頼区間」ではなく探索範囲である。
+living_standard:   {value: 1.0,  low: 0.5,  high: 1.2,  dist: uniform,    unit: "-", ev: C, level: 1, note: "日本2014年の一人当たり最終消費を1とする倍率"}
+employment_ratio:  {value: 0.481, low: 0.42, high: 0.52, dist: uniform,   unit: "FTE/人", ev: A, level: 1, note: "WIOD就業者6123万人/WDI人口1.273億人(2014)。労働時間差は未補正"}
+scale_multiplier:  {value: 1.0,  low: 0.1,  high: 3.0,  dist: loguniform, unit: "-", ev: C, level: 5, note: "最小産業複合体規模 M_s の倍率 κ。M_s の基準は EXP-002 の観測値。真値は未同定"}
+fixed_share:       {value: 0.3,  low: 0.1,  high: 0.6,  dist: uniform,    unit: "-", ev: C, level: 5, note: "稼働率に依存しない労働の割合 σ"}
+knowledge_staff:   {value: 0.15, low: 0.03, high: 0.6,  dist: loguniform, unit: "百万FTE", ev: C, level: 5, note: "研究開発の最小要員 N_K = 専門分野数5000 × 30人 の仮定。日本のM72就業者は29.1万人(A)"}
+reserve_margin:    {value: 0.1,  low: 0.0,  high: 0.3,  dist: uniform,    unit: "-", ev: C, level: 5, note: "災害・保守のための設備余裕率"}
+energy_intensity:  {value: 1.0,  low: 0.7,  high: 1.3,  dist: uniform,    unit: "-", ev: C, level: 1, note: "産業別エネルギー原単位(2009年使用量/2014年産出額)への倍率。年次不整合の誤差を含む"}
+electrification:   {value: 0.6,  low: 0.4,  high: 1.5,  dist: uniform,    unit: "GJe/GJfuel", ev: C, level: 3, note: "燃料1GJを代替する電力。ヒートポンプ・EVで<1、合成燃料で>1"}
+feedstock_elec:    {value: 2.0,  low: 1.5,  high: 3.0,  dist: uniform,    unit: "GJe/GJ", ev: C, level: 3, note: "ナフサ代替の合成炭化水素に要する電力"}
+grid_loss:         {value: 0.05, low: 0.03, high: 0.08, dist: uniform,    unit: "-", ev: C, level: 2, note: "送配電損失"}
+peak_factor:       {value: 1.4,  low: 1.2,  high: 1.7,  dist: uniform,    unit: "-", ev: C, level: 1, note: "最大需要/平均需要"}
+# --- 太陽光+蓄電 ---
+pv_cf:             {value: 0.13, low: 0.11, high: 0.16, dist: uniform,    unit: "-", ev: C, level: 2, note: "設備利用率(日本の気候を想定)"}
+pv_land:           {value: 10.0, low: 6.0,  high: 15.0, dist: uniform,    unit: "m2/kWp", ev: C, level: 2, note: "地上設置の敷地面積"}
+pv_capex:          {value: 1.8,  low: 0.8,  high: 2.5,  dist: uniform,    unit: "k$/kWp", ev: C, level: 2, note: "2014年USD"}
+pv_life:           {value: 25,   low: 20,   high: 35,   dist: uniform,    unit: "年", ev: C, level: 2, note: ""}
+storage_hours:     {value: 18,   low: 10,   high: 72,   dist: uniform,    unit: "h", ev: C, level: 3, note: "平均需要に対する蓄電量。季節間蓄電は未考慮(下限側の見積り)"}
+storage_capex:     {value: 0.25, low: 0.1,  high: 0.4,  dist: uniform,    unit: "k$/kWh", ev: C, level: 2, note: ""}
+storage_life:      {value: 15,   low: 10,   high: 20,   dist: uniform,    unit: "年", ev: C, level: 2, note: ""}
+storage_loss:      {value: 0.10, low: 0.05, high: 0.2,  dist: uniform,    unit: "-", ev: C, level: 2, note: "蓄電経由分を含む平均損失"}
+# --- 核融合 ---
+fusion_unit:       {value: 0.5,  low: 0.3,  high: 1.0,  dist: uniform,    unit: "GWe(net)/基", ev: B, level: 4, note: "EUROfusion DEMO目標300-500MW(検索抜粋で確認, 原文未確認)"}
+fusion_cf:         {value: 0.7,  low: 0.4,  high: 0.85, dist: uniform,    unit: "-", ev: C, level: 5, note: "実証例なし"}
+fusion_capex:      {value: 8.0,  low: 4.0,  high: 15.0, dist: uniform,    unit: "k$/kWe", ev: B, level: 5, note: "文献推計約7.4k$/kW, 目標上限10 G€/GW(検索抜粋で確認, 原文未確認)"}
+fusion_life:       {value: 40,   low: 25,   high: 60,   dist: uniform,    unit: "年", ev: C, level: 5, note: "ブランケット・ダイバータの周期交換は運転要員・設備費に未分離"}
+fusion_eff_net:    {value: 0.30, low: 0.2,  high: 0.4,  dist: uniform,    unit: "-", ev: C, level: 4, note: "正味電力/核融合+補機の総発熱。所内循環電力を控除後"}
+fusion_staff:      {value: 0.001, low: 0.0005, high: 0.002, dist: uniform, unit: "百万FTE/GWe", ev: C, level: 5, note: "1000人/GWe"}
+fusion_land:       {value: 0.002, low: 0.001, high: 0.004, dist: uniform, unit: "千km2/GWe", ev: C, level: 5, note: "2 km2/GWe"}
+# --- 輸入燃料火力 (S0のみ) ---
+fuel_eff:          {value: 0.45, low: 0.4,  high: 0.55, dist: uniform,    unit: "-", ev: C, level: 2, note: "火力の熱効率"}
+fuel_price:        {value: 11.0, low: 6.0,  high: 16.0, dist: uniform,    unit: "$/GJ", ev: D, level: 1, note: "WIOD鉱業輸入額/一次エネルギー量の概算"}
+fuel_capex:        {value: 1.0,  low: 0.7,  high: 1.5,  dist: uniform,    unit: "k$/kWe", ev: C, level: 2, note: ""}
+# --- 食料・水・土地 ---
+food_supply:       {value: 2650, low: 2200, high: 2900, dist: uniform,    unit: "kcal/人/日", ev: C, level: 1, note: "損耗込みの供給熱量"}
+crop_yield:        {value: 4.96, low: 4.0,  high: 7.0,  dist: uniform,    unit: "kcal/m2/日", ev: B, level: 1, note: "農水省 食料自給力指標: 農地438.7万haで1752 kcal/人/日(米・小麦中心と推定)。検索抜粋で確認, 原文未確認"}
+livestock_factor:  {value: 1.9,  low: 1.0,  high: 2.8,  dist: uniform,    unit: "-", ev: C, level: 1, note: "畜産飼料・野菜等による農地増倍率"}
+vf_photosynthesis: {value: 0.035, low: 0.02, high: 0.06, dist: uniform,   unit: "-", ev: C, level: 3, note: "光合成有効放射→可食部化学エネルギー"}
+vf_led:            {value: 0.65, low: 0.5,  high: 0.8,  dist: uniform,    unit: "-", ev: C, level: 2, note: "LED電力→PAR"}
+vf_hvac:           {value: 1.3,  low: 1.15, high: 1.6,  dist: uniform,    unit: "-", ev: B, level: 2, note: "照明が約72%との報告(検索抜粋)と概ね整合"}
+vf_par:            {value: 167,  low: 100,  high: 300,  dist: uniform,    unit: "W/m2(日平均)", ev: C, level: 3, note: "栽培面PAR"}
+vf_layers:         {value: 10,   low: 5,    high: 30,   dist: uniform,    unit: "段", ev: B, level: 3, note: "Asseng et al. 2020 は10段を検討(抄録確認)"}
+vf_capex:          {value: 1.5,  low: 0.7,  high: 3.0,  dist: uniform,    unit: "k$/m2栽培面", ev: C, level: 5, note: ""}
+irrigation:        {value: 0.9,  low: 0.5,  high: 1.3,  dist: uniform,    unit: "m/年", ev: C, level: 1, note: "農地面積当たり取水"}
+urban_water:       {value: 205,  low: 120,  high: 260,  dist: uniform,    unit: "m3/人/年", ev: C, level: 1, note: "生活+工業。WDI総取水量から農業分を仮定控除"}
+water_reuse:       {value: 0.0,  low: 0.0,  high: 0.9,  dist: uniform,    unit: "-", ev: C, level: 2, note: "都市用水の再利用率"}
+runoff:            {value: 1.18, low: 0.6,  high: 1.5,  dist: uniform,    unit: "m/年", ev: A, level: 1, note: "WDI 430 km3/年 ÷ 364500 km2。関東の値ではない"}
+runoff_use:        {value: 0.25, low: 0.15, high: 0.4,  dist: uniform,    unit: "-", ev: C, level: 1, note: "取水可能割合(日本実績 80/430=0.19)"}
+land_home:         {value: 95,   low: 60,   high: 130,  dist: uniform,    unit: "m2/人", ev: B, level: 1, note: "国交省 住宅地120万ha(2020)÷人口。検索抜粋で確認"}
+land_public:       {value: 48,   low: 30,   high: 70,   dist: uniform,    unit: "m2/人", ev: B, level: 1, note: "その他宅地61万ha"}
+land_road:         {value: 113,  low: 50,   high: 130,  dist: uniform,    unit: "m2/人", ev: B, level: 1, note: "道路142万ha(農道・林道を含む)"}
+land_industry:     {value: 0.63, low: 0.4,  high: 1.2,  dist: uniform,    unit: "km2/十億$", ev: D, level: 1, note: "工業用地16万ha ÷ 製造業産出2551十億$(WIOD2014, 石油精製を除く)"}
+nature_share:      {value: 0.30, low: 0.1,  high: 0.67, dist: uniform,    unit: "-", ev: C, level: 1, note: "自然環境に留保する面積割合(政策的仮定)。日本の森林率は68%(A)"}
+stacking:          {value: 1.0,  low: 1.0,  high: 10.0, dist: uniform,    unit: "-", ev: C, level: 5, note: "都市用地の立体化倍率"}
+stacking_capex:    {value: 0.15, low: 0.05, high: 0.4,  dist: uniform,    unit: "-", ev: C, level: 5, note: "立体化倍率が2倍になるごとの不動産資本係数の増加率"}
+# --- 自動化 ---
+automation:        {value: 0.0,  low: 0.0,  high: 0.9,  dist: uniform,    unit: "-", ev: C, level: 5, note: "自動化可能労働のうち代替された割合 α"}
+robot_power:       {value: 3.0,  low: 1.0,  high: 10.0, dist: uniform,    unit: "kW/代替FTE", ev: C, level: 5, note: "計算機を含む平均電力"}
+robot_capex:       {value: 100,  low: 30,   high: 300,  dist: loguniform, unit: "k$/代替FTE", ev: C, level: 5, note: ""}
+robot_life:        {value: 8,    low: 5,    high: 12,   dist: uniform,    unit: "年", ev: C, level: 5, note: ""}
+# --- 物質 ---
+recycle_fe:        {value: 0.50, low: 0.3,  high: 0.95, dist: uniform,    unit: "-", ev: C, level: 2, note: "需要に占める二次原料の割合(定常)。>0.5の金属は18種のみ(Graedel 2011, 検索抜粋)"}
+recycle_cu:        {value: 0.50, low: 0.3,  high: 0.95, dist: uniform,    unit: "-", ev: C, level: 2, note: ""}
+recycle_al:        {value: 0.50, low: 0.3,  high: 0.95, dist: uniform,    unit: "-", ev: C, level: 2, note: ""}
+recycle_p:         {value: 0.20, low: 0.1,  high: 0.9,  dist: uniform,    unit: "-", ev: C, level: 3, note: ""}
+recycle_ag:        {value: 0.50, low: 0.2,  high: 0.95, dist: uniform,    unit: "-", ev: C, level: 2, note: "銀を希少金属の代表元素として扱う"}
+use_fe:            {value: 211,  low: 150,  high: 250,  dist: uniform,    unit: "t/百万$(金属部門)", ev: D, level: 1, note: "粗鋼1.107億t(2014, 検索抜粋)÷金属・金属製品産出524十億$"}
+use_cu:            {value: 8.0,  low: 4,    high: 12,   dist: uniform,    unit: "kg/人/年", ev: C, level: 1, note: "日本の値の出典未取得"}
+use_al:            {value: 30,   low: 15,   high: 40,   dist: uniform,    unit: "kg/人/年", ev: C, level: 1, note: "日本の値の出典未取得"}
+use_p:             {value: 2.5,  low: 1.5,  high: 4.0,  dist: uniform,    unit: "kg/人/年", ev: C, level: 1, note: ""}
+use_ag:            {value: 0.005, low: 0.002, high: 0.02, dist: loguniform, unit: "kg/人/年", ev: C, level: 1, note: ""}
+rock_recovery:     {value: 0.5,  low: 0.2,  high: 0.8,  dist: uniform,    unit: "-", ev: C, level: 4, note: "普通岩からの回収率"}
+rock_energy:       {value: 0.3,  low: 0.1,  high: 1.0,  dist: loguniform, unit: "GJe/t岩石", ev: C, level: 4, note: "粉砕(20-50 kWh/t)+浸出。元素別精錬は別途"}
+rock_staff:        {value: 20,   low: 10,   high: 50,   dist: uniform,    unit: "FTE/Mt", ev: C, level: 4, note: "5万t/人年"}
+rock_capex:        {value: 20,   low: 10,   high: 50,   dist: uniform,    unit: "$/(t/年)", ev: C, level: 4, note: "寿命25年"}
+# --- 熱 ---
+heat_dT:           {value: 1.0,  low: 0.5,  high: 3.0,  dist: uniform,    unit: "K", ev: C, level: 1, note: "許容する広域平均気温上昇(政策的仮定)"}
+heat_rad:          {value: 3.0,  low: 1.5,  high: 5.0,  dist: uniform,    unit: "W/m2/K", ev: C, level: 1, note: "放射復元係数。黒体(288K)の4σT^3=5.4を上限の目安とする"}
+mix_height:        {value: 800,  low: 300,  high: 1500, dist: uniform,    unit: "m", ev: C, level: 1, note: "混合層高さ(昼夜平均)"}
+wind_speed:        {value: 3.0,  low: 1.5,  high: 5.0,  dist: uniform,    unit: "m/s", ev: C, level: 1, note: "混合層平均風速"}

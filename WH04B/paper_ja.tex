@@ -1,0 +1,343 @@
+% 生成物。編集は paper_ja.tmpl.tex
+\documentclass[a4paper,10pt]{ltjsarticle}
+\usepackage[haranoaji]{luatexja-preset}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,array,tabularx,geometry,caption,float}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\geometry{margin=23mm}
+\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small}
+\newtheorem{thm}{定理}
+\newtheorem{prop}{命題}
+\newtheorem{cor}{系}
+\renewcommand{\proofname}{証明}
+\newcommand{\pd}{\partial}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\RR}{{}^{(3)}\!R}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\title{薄殻を置かずにワームホールの喉を支える重力理論の逆構成\\{\large 喉の動径方程式の不足、正則な理論での不成立、スカラー場を単調にした二つの候補}}
+\author{プロジェクト・シナガワレイル　WH-04B\thanks{作業稿。査読を受けていない。導出・計算・執筆は AI(Claude)が行い、人による検証は済んでいない。}}
+\date{2027年1月1日}
+\begin{document}
+\maketitle
+\section*{この論文の答え}
+\textbf{問い。}WH-03B は、Bakopoulos らのワームホール\cite{bakopoulos2022}の偶関数解 E1 が、喉に薄殻(負の面密度と正の接線圧力)を必要とすることを示した。計量を変えずに重力理論のほうを選び直せば、薄殻なしで両側と喉を真空の停留解にできるか。
+
+\begin{description}\setlength{\itemsep}{1pt}
+\item[何を変えたか] まず計量とスカラー場(喉で $\phi'=0$)を両方固定し、理論だけを変えた。これは、$X=0$ で正則な beyond Horndeski 理論の全体で不成立だった。次に計量を固定したまま、スカラー場だけを喉で単調な場($\phi'\ne0$)に替えた。すると解ができた。
+\item[動径方程式の不足分をどの項が支えたか] 喉では $2G_4/r_0^2$ が余る。$\phi'=0$ のままでは、これを打ち消せる正則な項はポテンシャル $V(\phi)$ だけで、それを入れても角度方向の方程式が破れる。$\phi'\ne0$ なら、$G_2(X)$ が喉で零でない値をとって支える。角度方向との差は、$F_4$ が作る $a_4\ne b_4$(外的曲率の項と内的曲率の項の係数の差)が埋める。
+\item[薄殻は消えたか] 候補C、Dでは消えた。理論関数と場は喉で滑らかで、喉をまたぐ有限の変形でも作用の一次変化は零である。
+\item[代わりに何が問題になったか] 候補C(シフト対称)では、ゴーストが無限遠まで残る。候補D(シフト対称でない)では、調べた高周波の不安定性をすべて除けたが、球対称のゆっくりした不安定モードが残り、成長時間は 約$3.3M$ である。どちらも、喉での重力波の動径方向の速さが、計量の光速の 3.9 倍になる。
+\end{description}
+
+候補ごとの判定は表\ref{t:judge}にまとめた。
+
+
+\section{設定}\label{s:set}
+符号は $(-,+,+,+)$、$X=-\frac12(\pd\phi)^2$ とする。「真空」は重力部門のスカラー場だけを許し、独立の物質場も、喉に局在する作用も、左右で異なる結合定数も置かないという意味で使う。計量は
+\begin{equation}
+ds^2=-N^2dt^2+dx^2+R^2d\Omega^2,\qquad N=u,\quad R'^2=u^2w^2,\quad R^2=r_0^2+\ell^2 \label{e:bg}
+\end{equation}
+で、$x$ は固有距離、プライムは $d/dx$ である。$u^2=1+r^2(1-S)/2\alpha$、$S=\sqrt{1+8\alpha M/r^3}$、$w^2=1-r_0(1-u)/\lambda r$、$r_0=(M+\sqrt{M^2-\alpha k^3})/k$、$k=\lambda(2-\lambda)$ とする。パラメータは $M>0$、$0<\lambda<1$、$0<\alpha\le M^2/k^3$。方程式は $A$ を残して変分し、その後で $A=1$ とした。基準値 $M=1$、$\alpha=0.3M^2$、$\lambda=0.4$ で $r_0=3.0623M$ である。E1 は $d\phi/dr=(u-1)/ru$ を両側に使う偶関数で、喉で $\phi'=0$ となる。
+
+曲率の記号は $k=R'/R$、$k_t=N'/N$ とする(以後、$k$ はこの意味)。$\phi=\phi(x)$ で $X<0$ のとき、2次の beyond Horndeski 理論は $\phi$ 一定面の外的曲率 $K_{ij}$ と内的曲率 $\RR$ で
+\begin{equation}
+S=\int\!\sqrt{-g}\,\bigl[a_2+a_3K+a_4(K^2-K_{ij}K^{ij})+b_4\RR\bigr],\qquad b_4=G_4,\quad a_4=G_4-2XG_{4X}+4X^2F_4\label{e:adm}
+\end{equation}
+と書ける。係数は $(\phi,X)$ の関数で、$F_4$ の符号は文献\cite{mironov2022}に合わせた。$n_\mu=\pd_\mu\phi/\sqrt{-2X}$ により全体が共変で、$\RR=\mathcal R-2R_{\mu\nu}n^\mu n^\nu+K^2-K_{ij}K^{ij}$ である。静的球対称では
+\begin{equation}
+L=ANR^2\bigl[a_2+a_3(k_t+2k)+2a_4(2k_tk+k^2)+2b_4/R^2\bigr]\label{e:L}
+\end{equation}
+となる。\textbf{二階微分を含まない}ことが、以下の議論を簡単にしている。本文の式の基礎になる縮約(曲率、$\nabla\nabla\phi$、$\varepsilon$ 縮約、$\RR$)は、明示した2組の計量で4次元の成分計算と有理数で比べ、差は零だった。
+
+\subsection{先行研究との関係}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item 対象の計量と、もとの理論は Bakopoulos ら\cite{bakopoulos2022}による。シフト対称で $\phi\to-\phi$ 対称な理論の方程式が直接積分できることは、同じ著者らの後続論文\cite{bakopoulos2022b}にある。式(\ref{e:a4})はその流れに属する。
+\item 計量を先に決めて理論を逆構成する方法と、高周波の安定条件は、Mironov ら\cite{mironov2019,mironov2022}と Franciolini ら\cite{franciolini2019}による。Horndeski 理論には安定なワームホールがない\cite{evseev2017}。文献\cite{mironov2022}は、低周波の安定性を未検証とし、角度方向に光速を超えることも記している。
+\item 条件(\ref{e:shape})は、文献\cite{franciolini2019}の式(9)を喉で評価したものと一致する。恒等式(\ref{e:aniso})は、Peng ら\cite{peng2026}が正則ブラックホールについて2026年11月に示した恒等式と、実質的に同じである。同論文は、ワームホールには同じ障害が一般には生じないと述べる。本稿は、この特定の計量では別の形で制限になることを示す。
+\item Pradhan ら\cite{pradhan2026}の要旨は、「実数・零流束・Taylor 展開の範囲で、源のないスカラー完備化への障害」を報告する。定理\ref{t:H}、\ref{t:fold}と重なる可能性がある。読めたのは要旨だけなので、\textbf{本稿は新規性を主張しない。}
+\end{itemize}
+
+\section{喉の動径方程式:仮説 H の判定}
+喉では $R=r_0+\frac12R_2x^2+\cdots$、$N=N_0+\frac12N_2x^2+\cdots$、$\phi=\phi_0+\frac12\phi_2x^2+\cdots$、$R_2>0$ とする。一般相対論の $G^x{}_x=k^2+2kk_t-1/R^2$ は、喉で $-1/r_0^2$ になる(4次元の成分計算とも一致)。これを支える負の動径圧力が要る。
+
+\begin{thm}[動径方向の不足]\label{t:H}
+$G_2,\dots,G_5,F_4,F_5$ が $X=0$ の近くで十分滑らかな $(\phi,X)$ の関数で、喉で $\phi'=0$ とする。$A$ の方程式は喉で
+\begin{equation}
+E_A\big|_{x=0}=N_0\bigl[r_0^2G_2(\phi_0,0)+2G_4(\phi_0,0)\bigr]\label{e:EA}
+\end{equation}
+となる。シフト対称で $G_2(0)=0$、$G_4(0)>0$ なら $E_A=2N_0G_4(0)>0$ で、解はない。
+\end{thm}
+\begin{proof}
+式(\ref{e:L})では、$n$ 次の外的曲率の項は $A\,f(X)\,\kappa^n$ の形をもつ($\kappa$ は $k_t,k$ の積を代表)。$\kappa\propto1/A$、$X\propto1/A^2$ なので
+\begin{equation}
+\pd_A(Af\kappa^n)=\bigl[(1-n)f-2Xf_X\bigr]\kappa^n .\label{e:count}
+\end{equation}
+喉では $k=k_t=O(x)$、$\sqrt{-X}=O(x)$ である。滑らかな理論では $n\ge1$ の項の係数が有界なので、寄与は零になる。残るのは $n=0$ の $a_2+2b_4/R^2$ で、$X=0$ での値が(\ref{e:EA})を与える。3次の項も同じ形をもつ。二階微分を残した元の作用から、$G_2,\dots,F_5$ の各項を別々に変分しても同じ結果を得た(表\ref{t:terms})。
+\end{proof}
+\noindent $G_2(0)=0$ は追加の仮定ではない。遠方で $X\to0$、$R\to\infty$ となるので、$E_A/NR^2\to G_2(0)$ である。漸近平坦な解なら零でなければならない。
+
+\begin{table}[htb]\centering\small
+\caption{喉での各項の寄与($\phi'=0$)。$E_\phi$ は $\phi$ の方程式。$G_{4\phi}$ などは $(\phi_0,0)$ での値。}\label{t:terms}
+\begin{tabular}{lcccc}\toprule
+項 & $E_N$ & $E_A$ & $E_R$ & 勾配が消えても残るもの\\\midrule
+$G_2$ & $r_0^2G_2$ & $N_0r_0^2G_2$ & $2N_0r_0G_2$ & ---\\
+$G_3$ & 0 & 0 & 0 & $E_\phi$ に $\phi_2G_{3\phi}$\\
+$G_4$ & $2G_4-4r_0R_2G_4-2r_0^2\phi_2G_{4\phi}$ & $2N_0G_4$ & $-4[(N_0R_2+N_2r_0)G_4+N_0r_0\phi_2G_{4\phi}]$ & $\phi_2G_{4\phi}$、$E_\phi$ に $\phi_2G_{4X}$\\
+$G_5$ & 0 & 0 & 0 & $E_\phi$ に $\phi_2G_{5\phi}$\\
+$F_4,F_5$ & 0 & 0 & 0 & なし\\\bottomrule
+\end{tabular}\end{table}
+\noindent \textbf{$\phi''$ は動径方程式には現れない。}仮説 H は正しい。$\Box\phi$ の二階微分は、動径方程式に寄与しない。
+
+\textbf{正則性の仮定をどこまで弱められるか。}式(\ref{e:count})から、$F_4=o(|X|^{-3})$(微分も同じ次数で振る舞う)なら結論は変わらない。境界の $F_4\sim X^{-3}$ では $a_4\simeq c/(-X)$ が $c\,k(2k_t+k)/(-X)\ne0$ を残し、不足を埋められる。ただし
+\begin{equation}
+\frac{2G_4(0)}{r_0^2}+2c\lim_{x\to0}\frac{2k_tk+k^2}{-X}=0
+\end{equation}
+から $c<0$ となり、喉の近くで $a_4\to-\infty$ になる。これは奇パリティの摂動をゴーストにする。もとの理論の E1 が喉の外で方程式を満たしていたのは、$G_4\propto\sqrt{-X}$ が喉で零になり、式(\ref{e:EA})の不足そのものが消えていたためである。そこでは $a_4R'$ が喉で有限の値に残り、これが薄殻を必要とした境界運動量になる。
+
+\section{角度方向の方程式:シフト対称性を破っても残る障害}
+$V(\phi_0)=2G_4/r_0^2$ とすれば動径方向は満たせる。しかし方程式はほかに二つある。
+
+\begin{thm}[喉の形の条件]\label{t:shape}
+(i) 定理\ref{t:H}と同じ正則な理論($\phi$ に依存してよい)で、喉で $\phi'=0$、$G_4(\phi_0,0)\ne0$ とする。喉で方程式が成り立つには
+\begin{equation}
+D\equiv r_0^2\Bigl(\frac{R_2}{r_0}-\frac{N_2}{N_0}\Bigr)=1\label{e:shape}
+\end{equation}
+が必要である。(ii) $F(\phi)\mathcal R+K(\phi)X-V(\phi)$ では、$\phi$ のプロファイルが何であっても、$F$ が喉で滑らかで零でないなら(\ref{e:shape})が必要である。(iii) 計量(\ref{e:bg})では、許容されるすべての $(\alpha,\lambda)$ で $D<1$ である。
+\end{thm}
+\begin{proof}
+(i) 表\ref{t:terms}の $E_A=0$ から $G_2=-2G_4/r_0^2$、$E_N=0$ から $\phi_2G_{4\phi}=-2G_4R_2/r_0$。$E_R$ に入れると $E_R=4N_0G_4(D-1)/r_0$ となる。
+(ii) $tt$ 成分と角度成分の差は $F(G^t{}_t-G^\theta{}_\theta)=(k_t-k)F'$ で、$K$ と $V$ を含まない。喉では $G^t{}_t-G^\theta{}_\theta=(D-1)/r_0^2$、$k_t-k\simeq-Dx/r_0^2$ なので、$D\ne0$ なら
+\begin{equation}
+F\propto|x|^{\,1/D-1},
+\end{equation}
+$D=0$ なら左辺だけが零でない。$D\ne1$ では $F$ が喉で零になるか、発散する。
+(iii) $t=\alpha\lambda(2-\lambda)/r_0^2\in(0,1]$ とすると $u_r(r_0)\ge0$、よって $N_2=u_rR_2\ge0$。WH-03A の式から
+\begin{equation}
+r_0R_2=\frac{1-\lambda}4\,\frac{(4-3\lambda)+(2-3\lambda)t}{1+2t}\le\frac{(1-\lambda)(4-3\lambda)}4<1
+\end{equation}
+なので $D\le r_0R_2<1$。
+\end{proof}
+\noindent 基準値では $D=0.0664$ で、1 から遠い。\textbf{E1 は、計量とスカラー場を変えない限り、$X=0$ で正則な、どの beyond Horndeski 理論の真空解にもならない。}動径方程式だけを見ると、ポテンシャルで解決したように見える点に注意が要る。
+
+\section{$X$ の折り返し:特異な関数を許しても残る障害}
+$X$ は喉でも無限遠でも零である。E1 では $r=3.676M$($|\ell|=2.033M$)に折り返し点が一つあり、$X$ の最小値は $-0.001264/M^2$ である。その両側の二つの半径が、同じ理論関数の値を要求する。
+
+シフト対称で $G_2,G_4,F_4$ だけの理論を考える。$\mathcal F=a_2+2a_4(2k_tk+k^2)+2b_4/R^2$、$s=\phi'$ とすると、$\phi$ の方程式は $NR^2\mathcal F_s=Q$(定数)と積分できる。これと $E_A=0$、$E_N=0$ から $a_2,b_4$ を消すと
+\begin{equation}
+\Bigl(\frac{R'}{N}a_4\Bigr)'=\frac{Q\,s}{4N^2R}\qquad\Longrightarrow\qquad a_4=\frac N{R'}\Bigl[c+\frac Q4\int_0^x\frac{s\,dx}{N^2R}\Bigr]\label{e:a4}
+\end{equation}
+を得る。この導出で割ったのは $R'$ だけで、$dX/dx$ では割っていない。
+
+\begin{thm}[一価性による不成立]\label{t:fold}
+$s(0)=0$ とする。$G_2,G_4,F_4$ が $X<0$ で定義された $X$ だけの一価関数なら、$X\to0^-$ で特異であってもよいとしても、喉を通り、遠方で一般相対論を回復する($a_4\to$ 零でない定数)真空解はない。
+\end{thm}
+\begin{proof}
+$c\ne0$ なら、喉へ近づくと $a_4\to\pm\infty$。$c=0$ なら $s=O(x)$ から角括弧は $O(x^2)$ で、$a_4=O(x)\to0$。どちらでも、喉での極限 $\lim_{X\to0^-}a_4$ は遠方での極限と異なる。一価関数ではあり得ない。
+\end{proof}
+\noindent E1 の $X$ で $Q=0$ として計算すると、同じ $X$ で要求される $a_4$ の値は、喉側が遠方側の 2.7 倍から 144 倍になる(図\ref{f:obs}(b))。もとの理論がこれを避けているのは、理論関数を与える変数 $y$ が $X$ の2価関数で、喉側と遠方側で別の枝を使うからである。$G_3,G_5,F_5$ に特異な関数を許す場合は調べていない。
+
+\begin{figure}[htb]\centering\includegraphics[width=.97\linewidth]{figures/fig1_obstruction.pdf}
+\caption{(a) 定理\ref{t:id}の条件。黄色は喉では $D>0$ だが外側で条件が破れる領域。1323 点の格子で計算。(b) E1 の折り返しの両側で要求される $a_4$。計算値。}\label{f:obs}\end{figure}
+
+\section{計量だけで決まる制限}
+\begin{thm}[異方性の恒等式]\label{t:id}
+式(\ref{e:adm})の理論(係数は $\phi,X$ の任意関数)の真空解は
+\begin{equation}
+\bigl[NR^2a_4(k-k_t)\bigr]'=N\,b_4\label{e:aniso}
+\end{equation}
+を満たす。計量(\ref{e:bg})の喉を係数が滑らかに通るとき、
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(a)] $b_4(0)=D\,a_4(0)$。
+\item[(b)] 至るところ $a_4>0$、$b_4>0$ となるには、$r>r_0$ のすべてで $rS>3M$、つまり種の計量の光球が喉の外にないことが必要である。
+\end{itemize}
+\end{thm}
+\begin{proof}
+$R\,E_R-2NE_N$ を作ると $a_2$ が消える。$a_3K$ は等方的なので落ちる。$k-k_t=(w/ru)(u^2-ruu_r)$ で、直接の計算から $u^2-ruu_r=1-3M/rS$。(\ref{e:aniso})の左辺の括弧は喉で零で、$b_4>0$ なら単調に増えるから、$x>0$ で正でなければならない。喉での展開が(a)を与える。
+\end{proof}
+\noindent $a_4$ と $b_4$ は、それぞれ奇パリティの摂動の時間方向と動径方向の係数で、重力波の動径方向の速さは $c_r^2=a_4/b_4$ である(\ref{s:stab}節)。したがって次の二つが、理論の選び方によらずに成り立つ。
+
+\begin{cor}\label{c:super}
+この計量を真空解にもつ(\ref{e:adm})の理論で、奇パリティが安定なら、喉で $c_r^2=1/D>1$ である。基準値では $c_r^2=15.1$、速さは光速の 3.9 倍になる。
+\end{cor}
+\noindent ここでの光速は、物質が最小結合する計量 $g_{\mu\nu}$ のものである。また、$\alpha\to0$ では(b)は $\lambda<1-1/\sqrt3=0.423$ となる。基準値 $\lambda=0.4$ は境界に近い(図\ref{f:obs}(a))。格子 1323 点のうち、(b)を満たすのは 710 点である。
+
+\section{候補C:シフト対称のまま、$\phi$ を単調にする}
+変える仮定は「スカラー場が喉で偶関数」の一つだけである。これは新しい作用での別の背景で、WH-03A の E2(もとの右側の解を奇関数に延ばしたもの)ではない。$\phi'=s(R)>0$ を偶関数にとると、式(\ref{e:a4})は $c=0$ で喉を滑らかに通り、
+\begin{equation}
+a_4(0)=\frac{Q\,s(0)}{4N_0R_2r_0},\qquad b_4=\frac{\bigl[NR^2a_4(k-k_t)\bigr]'}N,\qquad a_2=2a_4(2k_tk+k^2)-\frac{2b_4}{R^2}+\frac{Q\,s}{NR^2}\label{e:C}
+\end{equation}
+となる。$s$ が $R$ の単調関数なら $X$ は喉で最小になり、無限遠まで単調に零へ近づく。\textbf{左右の同じ $R$ は同じ $X$ で同じ値を要求するので、折り返しの問題は起きない。}
+
+具体例は $\phi'=1/(R^2+b)$ である。このとき $R^2=1/\sqrt{-2X}-b$ なので、$a_2,a_4,b_4$ は $X$ の明示的な関数になり、
+\begin{equation}
+G_2=a_2,\quad G_4=b_4,\quad G_3=G_5=F_5=0,\quad F_4=\frac{a_4-b_4+2Xb_{4X}}{4X^2}
+\end{equation}
+が理論を与える。$Q$ は $a_4(\infty)=1$ で決まり、$b=0$ の基準値で $Q=12.09M$。喉での値は $G_2=0.210/M^2$、$a_4=1.324$、$b_4=0.0879$ である。
+
+\textbf{残差。}構成に使っていない $E_R$ と、Noether 恒等式から得た $E_\phi$ を含めて、喉、両側、$|\ell|=10^{-6}M$ から $10^3M$ の 10 点で調べた。規格化した残差の最大値は、20、35、50桁の計算で $1\times10^{-8}$、$7\times10^{-24}$、$5\times10^{-38}$ と、精度とともに減る。
+
+\textbf{何が残るか。}
+\begin{prop}\label{p:Cghost}
+候補Cで $s\simeq q/r^2$($q>0$)とする。$\ell=0$ の摂動の運動項は、遠方で $-Qq/4r^2<0$ に比例する。$a_4(\infty)=1$ なら $Q>0$ なので、無限遠の近くに必ずゴーストがある。
+\end{prop}
+\begin{proof}
+ゴーストのない条件は $(Na_4B_1/\Gamma k)'>Nb_4$ である(\ref{s:stab}節)。$\rho=r_0M/2\lambda$ として $w=1-\rho/r^2+\cdots$、$a_4=1+a_{4s}s+\cdots$ と展開する。$s$ について一次までで $\Gamma=1+2a_{4s}s$、$B_1=1$ となる。(\ref{e:aniso})を使うと、左辺と右辺の差は $[(2\rho-2a_{4s}q)/r]'$ に等しい。式(\ref{e:a4})から $a_{4s}q=\rho-Qq/8$ なので、差は $-Qq/4r^2$。$Q>0$ は、$a_4(\infty)=1$ と $s>0$ による。
+\end{proof}
+\noindent 調べた5組のパラメータと5つの半径のすべてで、有限の半径でも運動行列の行列式は負だった。スカラー場は、遠方で符号が逆の運動項をもつ「ファントム」に近づく。遠方で運動項の符号を正しくすることと、喉を支えることが、シフト対称な流束の保存によって両立しない。
+
+\begin{prop}\label{p:Canal}
+$M\ne0$、$s\simeq qr^{-p}$ とする。候補Cの $a_4$ と $b_4$ が、両方とも $X=0$ で $X$ の微分可能な関数になることはない。
+\end{prop}
+\begin{proof}
+微分可能なら $a_4-1,b_4-1=O(r^{-2p})$。(\ref{e:a4})から $wa_4=1-\frac Q4\int_x^\infty s\,dx/N^2R$ で、$w-1\simeq-\rho/r^2$ と積分の $r^{-p}$ が釣り合うには $p=2$ でなければならない。すると $r^{-2}$ と $r^{-3}$ の係数はともに零になる。ところが $b_4=w\,\pd_r[(r-3M)a_4w+\cdots]$ の $r^{-3}$ の係数は、このとき $-\frac{11}2M\rho\ne0$ で、$O(r^{-4})$ に反する。
+\end{proof}
+\noindent $b=0$ では $a_4-1$、$1-b_4\simeq2.32M\,(-2X)^{1/2}$ で、$F_4$ は $|X|^{-3/2}$ で発散する。$X^2F_4\to0$ なので背景の方程式は一般相対論に近づくが、$X=0$ のまわりの場の理論としては滑らかでない。
+
+指示書の例 $\phi=v\tanh(x/L)$ も、式(\ref{e:C})の $s$ に使える。しかし $s$ が指数関数的に小さくなるのに $a_4-1$ は $r^{-2}$ でしか減らないので、理論関数は $1/\ln^2|X|$ 型の、さらに弱い滑らかさになる。
+
+\section{候補D:$\phi$ と $X$ に依存する理論}\label{s:D}
+$\phi$ を単調にしたうえで、シフト対称性も外す。$\phi$ の値で位置が区別できるので、係数の背景値と、$X$ についての傾きを独立に選べる。背景の値 $X_0(\phi)$ で規格化した $\nu=X/X_0(\phi)$ を使い、
+\begin{equation}
+\boxed{\;S=\int\!\sqrt{-g}\,\Bigl\{\alpha_0+\alpha_1(\nu-1)+\tfrac12\alpha_2(\nu-1)^2+(K^2-K_{ij}K^{ij})+[\,\bar b+\beta(\nu-1)]\RR\Bigr\}\;}\label{e:D}
+\end{equation}
+とする。$\alpha_i,\bar b,\beta$ は $\phi$ の関数で、次のように決める。
+\begin{align}
+W&=NR^2(k-k_t),\qquad \bar b=\frac{W'}N,\qquad \alpha_0=-\frac{2\bar b+2R'^2-4(RR')'}{R^2},\label{e:D1}\\
+B_1&=\bar b-2\beta=\frac kN\Bigl[W+\frac{6M}\pi\arctan\frac WL-\frac mW\Bigr],\label{e:D2}\\
+\Sigma&=4k^2+8kk_t-\frac{4k^2}N\frac{d}{dx}\Bigl[\frac{6M}\pi\arctan\frac WL-\frac mW\Bigr].\label{e:D3}
+\end{align}
+$\alpha_1$ は動径方程式から $\alpha_0-2\alpha_1=2(2kk_t+k^2)-2B_1/R^2$、$\alpha_2$ は $\Sigma=2\alpha_1+4\alpha_2+4\beta/R^2+4(2kk_t+k^2)$ で決まる。(\ref{e:D1})は背景の方程式、(\ref{e:D2})と(\ref{e:D3})は摂動の条件から選んだもので、$L$ と $m$ が自由な定数である。$\phi$ の目盛は任意で、$\phi=v\tanh(x/L_\phi)$ なら $X_0=-(v^2/2L_\phi^2)(1-\phi^2/v^2)^2$ という多項式になる。
+
+遠方で $\bar b,B_1\to1$ となり、一般相対論に近づく。$\bar b=1-\frac{11}2M\rho/r^3+\cdots$ である(計算では係数 $-5.501M\rho$)。喉では $\alpha_0=0.159/M^2$、$\bar b=D$。計量のパラメータ $M,\alpha,\lambda$ と $r_0$ が関数の形に入るので、\textbf{これは一つの解のために作った理論で、質量を変えた解の族は示していない。}残差の最大値は、20、35、50桁で $4\times10^{-16}$、$4\times10^{-31}$、$1\times10^{-45}$ だった。
+
+\begin{figure}[htb]\centering\includegraphics[width=.97\linewidth]{figures/fig2_candidates.pdf}
+\caption{二つの候補の係数(基準値)。右側 $\ell>0$ を示す。左側は偶関数で同じ。計算値。}\label{f:cand}\end{figure}
+
+\section{喉に源はないか}
+理論関数を先に固定し、背景を有限に変形して、二階微分を残した共変な作用(\ref{e:adm})を $|\ell|<1.5M$ で直接積分した。喉に作用は足していない。変形は $N,A,R,\phi$ の値と傾き、および乱数による混合3組(種 20270101)である。
+
+\begin{table}[htb]\centering\small
+\caption{$[S(+s)-S(-s)]/2s$。右端は $s=2\times10^{-3}$ と $10^{-3}$ からの外挿。もとの理論の $N$、$R$ の値は $-15.075238$、$-5.417069$。}\label{t:var}
+\begin{tabular}{llrrr}\toprule 候補 & 変形 & $s=4\times10^{-3}$ & $s=10^{-3}$ & 外挿\\\midrule
+C & $N$ の値 & $-2.2\times10^{-14}$ & $2.3\times10^{-13}$ & $3.3\times10^{-13}$\\
+C & $R$ の値 & $4.7\times10^{-14}$ & $5.4\times10^{-14}$ & $8.6\times10^{-14}$\\
+C & $R$ の傾き & $-7.0\times10^{-15}$ & $-6.1\times10^{-14}$ & $-7.8\times10^{-14}$\\
+C & $A$ の値 & $-3.2\times10^{-5}$ & $-2.0\times10^{-6}$ & $7.3\times10^{-12}$\\
+C & $\phi$ の傾き & $-2.0\times10^{-7}$ & $-1.2\times10^{-8}$ & $-3.5\times10^{-15}$\\
+C & 混合1 & $3.5\times10^{-5}$ & $2.2\times10^{-6}$ & $-6.5\times10^{-12}$\\
+C & 混合3 & $-2.0\times10^{-4}$ & $-1.2\times10^{-5}$ & $1.3\times10^{-11}$\\
+D & $N$ の値 & $2.9\times10^{-15}$ & $1.8\times10^{-13}$ & $2.4\times10^{-13}$\\
+D & $R$ の値 & $4.9\times10^{-14}$ & $5.5\times10^{-14}$ & $7.9\times10^{-14}$\\
+D & $R$ の傾き & $-6.8\times10^{-15}$ & $-1.7\times10^{-14}$ & $-1.7\times10^{-14}$\\
+D & $A$ の値 & $5.5\times10^{-6}$ & $3.4\times10^{-7}$ & $-1.8\times10^{-12}$\\
+D & $\phi$ の傾き & $1.2\times10^{-7}$ & $7.3\times10^{-9}$ & $-3.5\times10^{-13}$\\
+D & 混合1 & $-2.3\times10^{-5}$ & $-1.5\times10^{-6}$ & $3.9\times10^{-12}$\\
+D & 混合3 & $-1.3\times10^{-4}$ & $-8.1\times10^{-6}$ & $3.6\times10^{-12}$\\
+\bottomrule\end{tabular}\end{table}
+\noindent どの方向でも差分商は $s^2$ で零に向かう。もとの理論では $R$ の傾きを変えると作用が発散したが(WH-03B 定理2)、ここでは有限で、一次変化は零である。
+
+境界運動量が零であることだけを根拠にはしない。真空であることは次の三つから従う。(1) 係数と場が喉の両側で同じ滑らかな関数である($R$ と $N$ は $x$ の解析的な偶関数、$\phi$ は奇関数)。(2) 喉を含む全点で4成分の方程式が成り立つ。(3) $X<0$ なので、作用は小さい変形に対して実数で滑らかであり、方向微分は形式的な変分に等しい。背景が静的球対称で作用が滑らかなので、時空にコンパクトな台をもつ一般の変分も、対称性の平均をとれば静的球対称の成分だけが一次で寄与する。したがって、球対称でない変分や時間に依存する変分でも源は零である。もとの理論では、喉で $X=0$ となるためスカラー源の有無を判定できなかった(WH-03B 定理4)。C と D では $\delta\phi$ に制限がなく、この問題はない。
+
+\textbf{有効応力のエネルギー条件は、別の問題である。}計量を保つ限り、動径光線について $R_{\mu\nu}k^\mu k^\nu=-2(R''/R-N'R'/NR)$ は喉で $-0.0866/M^2<0$ となる。どの理論を選んでも、光線の収束条件は破れる。「薄殻が要らない」は「エネルギー条件を破らない」を意味しない。
+
+$N\ge1-\lambda=0.6$ なので地平面はない。曲率の2乗 $R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$ は喉で 0.0657$/M^4$ と有限で、両端で零に近づく。$\ell=-10M$ から $+10M$ まで、光は座標時間 33.3$M$ で通る。
+
+\section{摂動の安定性}\label{s:stab}
+$\phi=\phi(x)$ を摂動しないゲージ($\phi'\ne0$ なので全域で使える)で、式(\ref{e:adm})の偶パリティの二次作用($a_3=0$)を、$\phi$ 一定面の3次元計量から直接導いた。ラプスを $\cN$ とし、
+\begin{equation}
+\Gamma=a_4-\pd_\cN a_4,\qquad B_1=\pd_\cN(\cN b_4)=b_4-2Xb_{4X}
+\end{equation}
+とする。角運動量への依存は $\ell=1,2,3$ から決め、$\ell=4$ で検査した。拘束を消去して2自由度の作用にし、高周波の速さを求めた。
+
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item 奇パリティ:$a_4>0$、$b_4>0$。動径の速さ $c_r^2=a_4/b_4$、角度の速さ 1。これは文献\cite{mironov2022}の式(9)、(11)、(12)に $\mathcal H=\mathcal G=2a_4$、$\mathcal F=2b_4$ を入れたもので、奇パリティの二次作用は独自には導いていない。偶パリティのテンソルが同じ動径の速さをもつことは、本稿の縮約で確かめた。
+\item 偶パリティのゴースト:$(Na_4B_1/\Gamma k)'>Nb_4$。
+\item 偶パリティの動径の勾配:テンソルは $a_4/b_4$、スカラーは $2a_4(1+2k_t/k)-\frac12\Sigma a_4^2/\Gamma^2k^2>0$。
+\item 偶パリティの角度の勾配:2つの速さの2乗がともに実数で正。
+\end{itemize}
+\textbf{検算。}この縮約は文献の式を使わずに行った。文献\cite{mironov2022}の式(36)、(61)、(65)に本稿の係数を入れた値とは、候補C、Dの6点で相対 $10^{-10}$ 以内で一致した。一般相対論にファントム場を加えた Ellis のワームホールでは、ゴーストが現れ、すべての速さが1になった。
+
+\begin{table}[htb]\centering\small
+\caption{候補Dの高周波の速さの2乗($L=3M$、$m=0.1M^2$)。どの行もゴーストなし。}\label{t:D}
+\begin{tabular}{rrrrrrr}\toprule $\ell/M$ & $b_4$ & $B_1$ & 動径:スカラー & 動径:テンソル & 角度:小 & 角度:大\\\midrule
+0.001 & 0.0664 & $-$0.1811 & 1.000 & 15.065 & 0.695 & 1.000\\
+0.3 & 0.0796 & $-$0.1669 & 1.000 & 12.564 & 0.723 & 1.001\\
+1 & 0.1979 & $-$0.0782 & 1.000 & 5.052 & 0.787 & 1.016\\
+2 & 0.4550 & 0.0685 & 1.000 & 2.198 & 0.849 & 1.187\\
+4 & 0.7987 & 0.4194 & 1.000 & 1.252 & 0.872 & 1.391\\
+10 & 0.9795 & 0.8661 & 1.000 & 1.021 & 0.946 & 1.504\\
+100 & 1.0000 & 0.9986 & 1.000 & 1.000 & 0.999 & 2.059\\
+1000 & 1.0000 & 1.0000 & 1.000 & 1.000 & 1.000 & 2.147\\
+\bottomrule\end{tabular}\end{table}
+
+\textbf{拘束の分母が零になる点。}喉では $k=0$、$\ell\approx1.6M$ では $B_1=0$ となり、縮約した作用の係数に見かけの特異点が出る。元の系を、拘束を解いた一階の微分方程式 $y'=\mathsf M(x)y$ に直して調べると、$\mathsf M$ は両方の点で有界で、解も拘束変数も正則だった。$m=0$ とすると喉で $\Gamma k$ と $\Sigma$ が同時に零になり、$\ell=0$ のラプスの摂動 $n=a_4[\zeta'+(k-k_t)\zeta]/\Gamma k$ が発散する。速さだけを見れば $m=0$ も合格するので、この検査は省けない。
+
+\textbf{パラメータへの依存。}調べた 6 組のうち、$m=1M^2$ の1組では喉の近くで角度の速さの2乗が $-1.31$ と負になり、不安定だった。残り 5 組は、調べた16点すべてで合格した。格子の間での連続的な証明はない。
+
+\subsection{低周波:球対称の不安定モード}
+$\ell=0$ では、摂動は一つの方程式 $(\mathcal B\zeta')'-\mathcal V\zeta+\omega^2\mathcal A\zeta=0$ に従う。候補Dでは調べた全点で $\mathcal A,\mathcal B>0$ だが、$\mathcal V<0$ だった。$\omega^2=-\Omega^2$ で両端が減衰し、喉で正則な解を探した。喉での指数は0と3で、両方とも正則である。
+
+検査として Ellis 解を計算すると $\Omega^2=1.39/r_0^2$ の不安定モードが一つ見つかった。候補Dでは、試した4組のすべてに複数の不安定モードがあった(図\ref{f:stab}(b))。基準の設定($L=3M$)で最も速いものは $\Omega=0.30/M$ で、成長時間は 約$3.3M$ である。格子を半分にしたときの最速のモードの $\Omega^2$ の変化は 0.8\% 以下だった。探索範囲は $3\times10^{-3}<\Omega^2M^2<10^2$ である。
+
+したがって、\textbf{式(\ref{e:D1})–(\ref{e:D3})の候補Dは、高周波の条件を満たすが不安定である。}$\alpha_2$、$\Gamma$、$a_4$ の選び方には自由度が残る。これを使って低周波のモードも除けるかは分かっていない。
+
+\begin{figure}[htb]\centering\includegraphics[width=.97\linewidth]{figures/fig3_stability.pdf}
+\caption{候補Dの摂動。(a) 高周波の速さの2乗。(b) 見つかった $\ell=0$ の不安定モード。「別の計量」は $\alpha=0.05M^2$、$\lambda=0.2$。計算値。}\label{f:stab}\end{figure}
+
+\textbf{強結合の兆候。}喉で $b_4=D=0.0664$ と小さい。奇パリティの動径の勾配項が遠方の約1/15になり、テンソルの非線形な相互作用が相対的に強くなる可能性がある。カットオフの評価はしていない。
+
+\section{既存稿の点検}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item もとの理論で $N$ と $R$ の値を変えた作用差を再計算し、$-15.075238$ と $-5.417069$ を得た。指示書の値と一致する。
+\item $F_5$ の分母は、縮退条件 $XG_{5X}F_4=3F_5(G_4-2XG_{4X})$ から $y^3$ に決まる。$y^3$ では両辺が $10^{-14}$ 以内で一致し、印刷式の $y^5$ では比が約200倍ずれる。$F_4$ の規約は WH-03B のもので、本稿の $F_4$ とは符号が逆である。
+\item \textbf{WH-03B 定理3の証明の式(15)には誤りがある。}$N\to N+\varepsilon\ell\chi$ では喉で $N'\ne0$ なので、$\nabla_t\nabla_t\phi=-NN'\phi'/A^2$ は $O(\ell^2)$ でなく $O(\ell)$ である。式(15)は「喉に沿う成分はすべて $O(\ell^2)$」としていた。直した次数は表\ref{t:ord}のとおりで、$O(\ell)$ と書かれた項が $O(1)$ になる。
+\end{itemize}
+\begin{table}[htb]\centering\small
+\caption{各項の $|\ell|$ の次数。$\ell=10^{-4}M$ と $10^{-3}M$ の比から計算。}\label{t:ord}
+\begin{tabular}{lrrrrrrr}\toprule 配位 & $\nabla_t\nabla_t\phi$ & $\nabla_\theta\nabla^\theta\phi$ & $G_{4X}$($t\ell$) & $G_{5X}$ & $F_4$($t\ell$) & $F_4$($\theta\varphi$) & $F_5$\\\midrule
+E1 & 2 & 2 & 1 & 3 & 1 & 1 & 1\\
+$N\to N+0.1\ell$ & 1 & 2 & 0 & 2 & 0 & 1 & 0\\
+\bottomrule\end{tabular}\end{table}
+\noindent \textbf{定理3の結論は変わらない。}反対称化した各項は時間成分を高々一度しか含まないので、$F_4$ の項も $F_5$ の項も $O(1)$ にとどまり、有界である。差分商の絶対値の上限は $s=0.2$ から $10^{-3}$ で 70.95 のまま変わらず、極限と積分を交換できる。この変分での差分商は $10^{-14}$ 以下で、予測 $-2P_N\eta(0)=0$ と合う。4次元の定理5は、外的曲率を保つ変分に限っているので影響を受けない。E1 が停留点でないという定理1は、式(15)を使わない独立な議論である。既存稿は書き換えていない。
+
+\section{棄却できた範囲と、次に緩める仮定}
+\begin{table}[H]\centering\small
+\caption{どの仮定を外すと、どの障害が消えるか。}\label{t:next}
+\begin{tabularx}{\linewidth}{P{40mm}P{45mm}L}\toprule 外す仮定 & 消える障害 & 残るもの\\\midrule
+$G_2(0)=0$、シフト対称性 & 動径方向の不足(定理\ref{t:H}) & 喉の形の条件 $D=1$(定理\ref{t:shape})\\
+$F_4$ の $X=0$ での正則性 & $F_4\simeq(1-D)b_4/4DX^2$ なら $b_4(0)=Da_4(0)$ と合う & 形式的な打ち消しで、$X=0$ の喉で作用が滑らかでない。候補に数えない\\
+$\phi'(0)=0$ & 定理\ref{t:H}、\ref{t:shape}(i)、\ref{t:fold} & シフト対称なら無限遠のゴースト(命題\ref{p:Cghost})\\
+$\phi'(0)=0$ とシフト対称性 & 高周波のゴーストと勾配 & $c_r^2=1/D>1$、低周波の不安定性\\
+計量 & $D\ge1$ なら喉で光速を超えない & 計量(\ref{e:bg})では不可能(定理\ref{t:shape}(iii))\\\bottomrule
+\end{tabularx}\end{table}
+次に緩めるなら計量である。系\ref{c:super}の光速超えは、2次の理論のどれを選んでも消えない。$D=r_0^2(R_2/r_0-N_2/N_0)\ge1$、つまり喉がより急に開くか、$N$ が喉で極小にならない計量が要る。
+
+\section{証明・数値・未検証の区別}
+\textbf{証明}:定理\ref{t:H}–\ref{t:id}、系\ref{c:super}、命題\ref{p:Cghost}、\ref{p:Canal}(後の二つは、書いた冪の漸近形を仮定)。\\
+\textbf{数値的支持}:候補C、Dの残差、有限変形での停留性、候補Cの有限の半径でのゴースト、候補Dの高周波の条件、$\ell=0$ の不安定モード。いずれも有限個の点とパラメータによる。\\
+\textbf{仮説}:候補Dの形の自由度を使えば低周波の不安定性も除ける、という可能性。支持する結果はない。\\
+\textbf{未検証}:$\ell\ge1$ の低周波モード、強結合の尺度、非線形の時間発展、量子補正、$G_5,F_5$ を含む候補、3次以上の理論での系\ref{c:super}、候補Dの解族、生成可能性(このワームホールを初期状態から作れるか)。\\
+\textbf{計算の独立性}:縮約式と4次元の成分計算、自前の安定性の式と文献の式は、別の経路である。ただし、すべて同じ著者(AI)が書いた。
+
+\section{候補の判定}
+\begin{table}[H]\centering\small
+\caption{候補ごとの判定。計量はすべて同じで、有効応力はどの候補でも光線の収束条件を破る。}\label{t:judge}
+\begin{tabularx}{\linewidth}{P{37mm}P{24mm}P{29mm}P{24mm}L}\toprule
+候補(スカラー場) & 局所解(喉の近く) & 大域解 & 真空接合 & 安定性\\\midrule
+A:シフト対称、$X=0$ で正則(E1) & 不成立(定理\ref{t:H}) & 不成立 & --- & ---\\
+A$'$:$G_2,G_4,F_4$ は $X$ の任意関数、特異も可(E1) & $a_4\sim1/\sqrt{-X}$ など特異なら可 & 不成立。$X$ の一価性(定理\ref{t:fold}) & --- & ---\\
+B:$F(\phi)\mathcal R+K(\phi)X-V(\phi)$(任意の $\phi$) & 不成立(定理\ref{t:shape}) & 不成立 & --- & ---\\
+B$'$:$\phi,X$ の正則な beyond Horndeski(E1) & 不成立(定理\ref{t:shape}) & 不成立 & --- & ---\\
+C:シフト対称、$\phi$ は単調 & 成立 & 成立。ただし無限遠($X\to0$)で理論関数が $X$ について滑らかでない & 薄殻なし & 不安定。ゴーストが無限遠まで残る\\
+D:$\phi,X$ に依存、$\phi$ は単調 & 成立 & 成立。ただし $M$、$r_0$ が理論に入る & 薄殻なし & 調べた高周波条件は合格。$\ell=0$ の低周波で不安定(試した4組)\\\bottomrule
+\end{tabularx}\end{table}
+候補Dの低周波の不安定性の原因と、残る自由度で除けるかどうかの判定は、WH-05 に引き継ぐ。
+
+\section{再現方法}
+\texttt{WH04B/} で \texttt{uv sync} の後、\texttt{uv run python -X utf8 code/build\_paper.py --all} を実行する。計算、検査、図、数値の差し込み、PDF の作成までを行う。本文の主張は結果と照合し、合わなければ止まる。文献の確認範囲は \texttt{references.md} に記した。
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}
